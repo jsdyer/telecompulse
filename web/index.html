@@ -12,21 +12,31 @@
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 <link rel="canonical" href="https://coolcode.ca/telecompulse/">
 </head>
-<body>
+<body data-tool-id="telecompulse">
 <header><div class="wrap mast"><a href="../">CoolCode.ca</a><span>Canadian telecom data</span></div></header>
 <section class="hero"><div class="wrap">
   <h1>Telecom Pulse</h1>
-  <p>Check reported network availability near a community, then put it alongside the province’s historical plan prices.</p>
+  <p>Compare internet and mobile coverage in two Canadian communities. Then see what providers quoted in provincial price surveys and how those prices compare across Canada.</p>
 </div></section>
 <main class="wrap">
   <article aria-labelledby="location-title" class="panel">
-    <h2 id="location-title">Choose a coverage area</h2>
+    <h2 id="location-title">Where did coverage change?</h2>
+    <div class="examples">
+      <a href="?province=NS&amp;area=1209034-rural&amp;other=NS&amp;compare=1209034-large&amp;metric=gigabit">Rural and urban Halifax<small>Compare gigabit availability</small></a>
+      <a href="?province=BC&amp;area=5915001-large&amp;other=NS&amp;compare=1209034-large&amp;metric=nr&amp;service=Mobile">Langley and Halifax<small>Follow 5G coverage on two coasts</small></a>
+      <a href="?example=oxford">Oxford, Nova Scotia<small>Investigate a gap in the records</small></a>
+    </div><h3>First area</h3>
     <div class="controls">
       <label>Province or territory<select id="province" disabled></select></label>
       <label>Find a subdivision<input id="search" type="search" placeholder="Try Langley or Halifax" disabled></label>
       <label class="wide">Census subdivision and area<select id="place" disabled></select></label>
     </div>
-    <p class="small"><a href="?example=oxford">Explore Oxford’s gigabit estimates and Nova Scotia’s rural survey prices</a></p>
+    <h3>Compare with</h3><div class="controls">
+    <label>Second province or territory<select id="other"></select></label>
+    <label>Search second area<input id="search-other" type="search" placeholder="Name or census code"></label>
+    <label class="wide">Second subdivision and area<select id="compare"></select></label></div>
+    <p id="other-status" role="status" class="small"></p>
+    <p><a href="./areas/">Browse all coverage histories</a> · <a id="share">Link to this comparison</a></p>
     <p class="status" id="status" role="status">Loading the latest data snapshot…</p>
   </article>
   <section id="results" aria-label="Coverage and pricing evidence" hidden>
@@ -36,18 +46,15 @@
         <h2 id="coverage-title">Network availability</h2>
         <p id="coverage-scope" class="muted"></p>
         <label>Availability measure<select id="metric">
-          <option value="fixed">50/10 Mbps with unlimited data</option>
-          <option value="gigabit">Gigabit broadband</option>
-          <option value="lte">LTE mobile</option>
-          <option value="nr">5G mobile</option>
-        </select></label>
+          </select></label>
+        <div id="coverage-chart" class="chart"></div><p id="difference"></p>
         <div class="table-wrap" tabindex="0" role="region" aria-label="Availability by year">
-          <table><thead><tr><th scope="col">Year</th><th scope="col">Reported coverage</th><th scope="col">Estimated covered / total</th></tr></thead><tbody id="coverage"></tbody></table>
+          <table><thead><tr><th scope="col">Year</th><th scope="col">First area</th><th scope="col">Second area</th></tr></thead><tbody id="coverage"></tbody></table>
         </div>
-        <p class="muted small">CRTC combines provider coverage with population and dwelling estimates assigned to geographic points. This produces fractional counts. A missing estimate leaves coverage unknown for that year.</p>
+        <p class="muted small">Cells show the estimated share and the covered / total counts. A dash means unavailable. Lines stop at missing years. CRTC combines provider coverage with population and dwelling estimates assigned to geographic points. This produces fractional counts. A missing estimate leaves coverage unknown for that year.</p>
         <p id="oxford-note" hidden>The Oxford series has a break. Table 9 includes the dwelling base in 2022 and 2023 and has no gigabit row for either year. The table gives no reason for the difference between 2021 and 2024.</p>
         <p class="muted small">CRTC identifies its 2025 high-speed broadband figures as preliminary. <a href="https://crtc.gc.ca/eng/publications/reports/policymonitoring/chg.htm">Release notes</a></p>
-        <a id="availability-download" href="https://open.canada.ca/data/en/dataset/bd41f23a-6dbc-45ee-9419-422153aff567">CRTC coverage data</a>
+        <p><a id="local-history">All areas in the first subdivision</a> · <a id="census">Look up both subdivision codes in Census Lens</a></p><p class="small muted">Census Lens uses whole 2021 subdivisions. Verify names and boundaries, which can change across releases.</p><a id="availability-download" href="https://open.canada.ca/data/en/dataset/bd41f23a-6dbc-45ee-9419-422153aff567">CRTC coverage data</a>
       </section>
       <section class="panel" aria-labelledby="pricing-title">
         <h2 id="pricing-title">Reported plan prices</h2>
@@ -58,7 +65,7 @@
           <label>Plan<select id="plan"></select></label>
           <label id="speed-field" hidden>Mobile speed<select id="speed"></select></label>
         </div>
-        <div class="table-wrap" tabindex="0" role="region" aria-label="Reported monthly plan prices by year">
+        <div id="price-chart" class="chart"></div><p id="price-gap"></p><p class="small">Select a linked year to inspect provider offers and compare regional prices for that year.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Reported monthly plan prices by year">
           <table><thead><tr><th scope="col">Year</th><th scope="col" id="price-province">Province</th><th scope="col">Canada</th></tr></thead><tbody id="pricing"></tbody></table>
         </div>
         <p class="muted small">Providers report prices available on December 1 of the survey year. The mix of providers and communities can change each year. The Canada rural figure combines provincial and northern averages. Extra fees and certain discounts are excluded.</p>
@@ -70,16 +77,26 @@
         <a id="pricing-download" href="https://open.canada.ca/data/en/dataset/8bde476f-49e1-455d-9705-77e6ffab72ca">CRTC pricing data</a>
       </section>
     </div>
+    <section class="panel">
+      <h2>What did the same plan cost across Canada?</h2>
+      <label>Survey year for regional comparison<select id="rank-year"></select></label>
+      <p id="rank-scope"></p><div id="ranking"></div>
+      <p class="small muted">Bars start at zero and scale to the largest reported average. Missing regions have no matching published average. Prices are historical survey figures and may differ from offers at your address.</p>
+    </section>
+    <section class="panel related"><h2>Follow the records</h2>
+      <p><a href="/broadbandatlas/">Explore broadband geography</a> · <a href="/connections/internet-providers/">Compare providers, complaints and plan costs</a> · <a href="/plancost/">Calculate a plan’s full cost</a> · <a href="/spectrum-explorer/">Explore spectrum allocations</a></p>
+      <p class="small muted">Coverage estimates cannot establish actual speeds, provider quality or individual plan eligibility.</p>
+    </section>
     <section class="panel source">
       <div>
         <h2>Use the evidence</h2>
-        <p class="muted">Coverage describes the selected local area. Prices describe the larger province and survey market. Each series keeps its own dates and missing values.</p>
+        <p class="muted">The CSV includes both local coverage series and the first province’s survey prices alongside the national benchmark. Each series keeps its own dates and missing values.</p>
       </div>
       <button type="button" id="export">Download selected series CSV</button>
     </section>
   </section>
   <noscript>Enable JavaScript to explore the published data snapshot.</noscript>
 </main>
-<footer><div class="wrap foot"><span id="build-date">CRTC Communications Market Reports</span><a href="https://crtc.gc.ca/eng/publications/reports/PolicyMonitoring/fac.htm">Coverage methodology</a><a href="https://crtc.gc.ca/eng/publications/reports/PolicyMonitoring/comm.htm">Survey methodology</a><a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence</a><a href="../broadbandatlas/">Broadband Atlas</a><a href="https://github.com/jsdyer/telecompulse">Source code</a> <a href="https://coolcode.ca/report/?tool=telecompulse" referrerpolicy="no-referrer">Report an issue</a></div></footer>
+<footer><div class="wrap foot"><span id="build-date">CRTC Communications Market Reports</span><a href="https://crtc.gc.ca/eng/publications/reports/PolicyMonitoring/fac.htm">Coverage methodology</a><a href="https://crtc.gc.ca/eng/publications/reports/PolicyMonitoring/comm.htm">Survey methodology</a><a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence</a><a href="./data/missing-province.json">Excluded rows with missing province labels</a><a href="../broadbandatlas/">Broadband Atlas</a><a href="https://github.com/jsdyer/telecompulse">Source code</a> <a href="https://coolcode.ca/report/?tool=telecompulse" referrerpolicy="no-referrer">Report an issue</a></div></footer>
 </body>
 </html>

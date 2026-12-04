@@ -3,7 +3,7 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 
 def main():
@@ -12,13 +12,16 @@ def main():
     Thread(target=server.serve_forever, daemon=True).start()
     try:
         with sync_playwright() as play:
-            browser = play.chromium.launch(channel="chrome")
+            import os
+            path=os.getenv('CHROMIUM_PATH')
+            browser = play.chromium.launch(executable_path=path) if path else play.chromium.launch(channel="chrome")
             page = browser.new_page(viewport={"width": 390, "height": 844})
             page.goto(f"http://127.0.0.1:{server.server_port}/?example=oxford")
             page.locator("#oxford-note").wait_for()
             assert "1211012" in page.locator("#place option:checked").inner_text()
             assert "Gigabit" in page.locator("#stats").inner_text()
-            page.locator("#report-details summary").click()
+            page.get_by_role('button',name='Inspect 2024 provider offers and regional prices').click()
+            assert page.locator('#rank-year').input_value()=='2024'
             page.locator("#report-year").select_option("2024")
             page.get_by_text("Starlink", exact=True).wait_for()
             assert "Wedgeport" in page.locator("#report-rows").inner_text()
@@ -28,6 +31,39 @@ def main():
             page.locator("#metric").select_option("lte")
             page.locator("#oxford-note").wait_for(state="hidden")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+            assert page.locator('#metric option').count()==17
+            assert page.locator('#coverage-chart svg').count()==1
+            assert page.locator('#price-chart svg').count()==1
+            assert page.locator('#ranking progress').count()>1
+            page.locator('#metric').select_option('any50')
+            page.locator('#other').select_option('BC')
+            page.locator('#search-other').fill('5915001')
+            page.locator('#compare').select_option('5915001-rural')
+            page.locator('#rank-year').select_option('2024')
+            href=page.locator('#share').get_attribute('href')
+            assert 'compare=5915001-rural' in href
+            page.goto(f"http://127.0.0.1:{server.server_port}/"+href)
+            page.locator('#coverage-chart svg').wait_for()
+            expect(page.locator('#compare')).to_have_value('5915001-rural')
+            assert page.locator('#metric').input_value()=='any50'
+            assert page.locator('#rank-year').input_value()=='2024'
+            assert '2021A00055915001' in page.locator('#census').get_attribute('href')
+            with page.expect_download() as dl:
+                page.locator('#export').click()
+            import csv
+            with open(dl.value.path()) as f:
+                records=list(csv.DictReader(f))
+            assert records and all(r['Second code']=='5915001' for r in records)
+            page.set_viewport_size({'width':320,'height':800})
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+            page.locator('#local-history').click()
+            assert '/areas/ns/1211012/' in page.url
+            page.get_by_role('link',name='Compare this area, more speeds and survey prices').first.click()
+            expect(page.locator('#place option:checked')).to_contain_text('1211012')
+            page.set_viewport_size({'width':1280,'height':900})
+            page.get_by_role('link',name='Rural and urban Halifax',exact=False).click()
+            expect(page.locator('#compare')).to_have_value('1209034-large')
+            assert '2025' in page.inner_text('#difference')
             browser.close()
     finally:
         server.shutdown()

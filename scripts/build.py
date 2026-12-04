@@ -1,5 +1,6 @@
 """Download CRTC pricing and availability tables and build static Pages assets."""
 import argparse
+from directories import publish
 from collections import defaultdict
 import csv
 from datetime import datetime, timezone
@@ -23,7 +24,18 @@ PROVINCES = {
     'NU': 'Nunavut', 'ON': 'Ontario', 'PE': 'Prince Edward Island', 'QC': 'Quebec',
     'SK': 'Saskatchewan', 'YT': 'Yukon',
 }
-METRICS = {'AllDemographics': 0, '50/10/U': 2, 'Gigabit': 3, 'LTE': 4, 'NR': 5}
+# Preserve the original four column offsets for existing clients.
+MEASURES = [
+    ('fixed','50/10/U','50/10 Mbps with unlimited data',1),
+    ('gigabit','Gigabit','Gigabit broadband',1),
+    ('lte','LTE','LTE mobile',2), ('nr','NR','5G mobile',2),
+    ('any50','50/10/Any','50/10 Mbps with any data allowance',1),
+    *[(speed+'plus',speed+'+',speed+' Mbps or faster',1) for speed in ('1.5','5','10','16','25','50','100','150','200')],
+    ('allmobile','AllMobile','Any mobile service',2), ('hspa','HSPA+','HSPA+ mobile',2),
+    ('ltea','LTEA','LTE Advanced mobile',2),
+]
+METRICS = {'AllDemographics':0, **{m[1]:i+2 for i,m in enumerate(MEASURES)}}
+
 AREAS = {'Rural': 'Rural', 'Small': 'Small population centre', 'Medium': 'Medium population centre', 'Large': 'Large urban population centre'}
 
 
@@ -52,6 +64,7 @@ def values(raw):
 
 def availability(path, data):
     locations = {}
+    unassigned = []
     with ZipFile(path) as archive, archive.open('C-T9.csv') as member:
         rows = csv.reader(io.TextIOWrapper(member, encoding='cp1252', newline=''))
         header = next(row for row in rows if row[0] == 'ProvinceID')
@@ -61,6 +74,8 @@ def availability(path, data):
             if len(row) < 16:
                 continue
             province, code, name, area, reserve, metric, year = row[1:8]
+            if not province and code.isdigit() and year.isdigit():
+                unassigned.append([row[0],code,year,metric,area,reserve])
             if metric not in METRICS or province not in PROVINCES or not code.isdigit() or not year.isdigit():
                 continue
             if reserve not in ('TRUE', 'FALSE'):
@@ -70,9 +85,9 @@ def availability(path, data):
                 raise ValueError(f'Unexpected population centre category: {area}')
             key = (province, code, area_key, reserve == 'TRUE')
             location = locations.setdefault(key, [name, {}])
-            series = location[1].setdefault(int(year), [None] * 6)
+            series = location[1].setdefault(int(year), [None] * (len(MEASURES)+2))
             index = METRICS[metric]
-            measure = [values(row[9]), values(row[13])] if index == 0 else [values(row[9 if index < 4 else 13])]
+            measure = [values(row[9]), values(row[13])] if index == 0 else [values(row[9 if MEASURES[index-2][3] == 1 else 13])]
             for offset, value in enumerate(measure, index):
                 if series[offset] is not None and series[offset] != value:
                     raise ValueError(f'Different estimates for a single availability series: {key} {year} {metric}')
@@ -86,6 +101,7 @@ def availability(path, data):
         raise ValueError('Availability archive did not produce the expected geographic coverage.')
     for province, records in shards.items():
         write(data / f'{province}.json', sorted(records, key=lambda row: (row[0].casefold(), row[1], row[2], row[3])))
+    write(data/'missing-province.json',unassigned)
     return sum(len(records) for records in shards.values())
 
 
@@ -160,8 +176,9 @@ def main():
         prices = pricing(pricing_zip, data)
         write(data / 'manifest.json', {
             'built': datetime.now(timezone.utc).isoformat(), 'provinces': PROVINCES,
-            'availability': AVAILABILITY, 'pricing': PRICING, 'places': regions, 'prices': prices,
+            'availability': AVAILABILITY, 'pricing': PRICING, 'places': regions, 'prices': prices, 'measures': MEASURES,
         })
+        publish(staged,PROVINCES,MEASURES)
         dest = ROOT / 'dist'
         if dest.exists():
             shutil.rmtree(dest)

@@ -1,7 +1,7 @@
 {
   "id": "telecompulse",
   "title": "Telecom Pulse",
-  "description": "Compare local broadband coverage with the provider offers behind each provincial price average.",
+  "description": "Compare broadband and mobile coverage in two Canadian communities, rank historical plan prices across provinces and territories, and inspect the underlying offers.",
   "category": "liminal-tools",
   "tags": [
     "crtc",
@@ -11,7 +11,13 @@
     "wireless",
     "regulators",
     "statistics",
-    "canada"
+    "canada",
+    "5G",
+    "LTE",
+    "gigabit",
+    "internet prices",
+    "rural coverage",
+    "census subdivisions"
   ],
   "icon": "chart-no-axes-combined",
   "url": "/telecompulse/",
@@ -37,5 +43,23 @@
         }
       }
     ]
-  }
+  },
+  "result_directory": {
+    "path": "areas/",
+    "title": "Broadband and mobile coverage histories by Canadian census subdivision"
+  },
+  "use_cases": [
+    {
+      "path": "areas/ns/1209034/",
+      "title": "Halifax rural and urban broadband and mobile coverage"
+    },
+    {
+      "path": "areas/bc/5915001/",
+      "title": "Langley coverage by population centre and rural area"
+    },
+    {
+      "path": "areas/ns/1211012/",
+      "title": "Oxford broadband and mobile coverage history"
+    }
+  ]
 }

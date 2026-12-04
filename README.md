@@ -1,12 +1,22 @@
 # Telecom Pulse
 
-[Open on CoolCode.ca](https://coolcode.ca/telecompulse/). Compare network availability for a Canadian census subdivision area with the historical pricing for the same province and a national benchmark. Start with Langley in BC or select Nova Scotia to browse Halifax. Change the area type, availability measure, service, survey market, plan, and mobile speed independently. The CSV keeps the local and provincial scope in separate columns.
+[Open on CoolCode.ca](https://coolcode.ca/telecompulse/). Compare two Canadian coverage areas and inspect historical provincial plan prices alongside a national benchmark. Start with Langley in BC or select Nova Scotia to browse Halifax. Change the area type, availability measure, service, survey market, plan, and mobile speed independently. The CSV keeps the local and provincial scope in separate columns.
 
 <!-- coolcode:guide -->
-Open the Oxford example, then expand the provider offers and switch between 2024 and 2025. The province’s survey average changes with the mix of offers in Bear River, Mahone Bay and Wedgeport.
+Compare two areas on any of 17 CRTC measures. Try rural and urban Halifax, then open the provincial price rankings for the same plan and survey year. The Oxford example shows why missing gigabit estimates and a change in surveyed offers matter. Share a comparison or download both local histories.
 <!-- /coolcode:guide -->
 
 [Open the Oxford coverage and price example](https://coolcode.ca/telecompulse/?example=oxford).
+
+## Compare areas and prices
+
+The [coverage directory](https://coolcode.ca/telecompulse/areas/) groups the source by province and census subdivision. Each history keeps population-centre classes and reserve flags separate. Areas without any usable rate stay searchable and link to the explorer instead of generating an empty history. The weekly build generates these pages and their sitemap from the same records as the charts.
+
+The two-area chart uses the latest common year for its percentage-point difference. Gaps break the lines. Coverage measures follow all 17 Table 9 service and speed labels. Broadband uses usual-resident dwellings and mobile uses residents. Rows with no province abbreviation stay excluded. See `data/missing-province.json` for their numeric province, subdivision, year, measure, area and reserve flag. In this edition they include duplicate demographic keys with zero values, so inferring the province could replace valid denominators.
+
+Price history and provider details follow the first province. The ranking holds service, plan, market, tier and year fixed across the country. Coverage and survey prices can refer to different years and geographic areas. Prices are nominal monthly CAD. A coverage threshold does not identify the provider or the plan someone can buy. Census Lens links use subdivision codes to suggest whole 2021 census areas. Check boundaries and names before comparing them with a CRTC subarea.
+
+The share link carries public area codes, measure and survey filters. It reopens the currently published edition. The CSV includes the raw numerators and denominators for both areas. Search text stays local.
 
 ## What happened in Oxford?
 
@@ -26,8 +36,12 @@ The location influences the default pricing market (urban or rural), which can b
 
 ```sh
 python3 scripts/build.py
+node --test tests/*.test.mjs
+python3 scripts/check_browser.py
 python3 -m http.server --directory dist 8000
 ```
+
+The browser check requires Playwright and Chrome, or set CHROMIUM_PATH to a Chromium executable. Edit MEASURES in scripts/build.py to change the published Table 9 columns. Preserve the first four offsets used by the static histories and update tests for any source changes. Edit the linked examples in web/index.html. Push to main to publish through the existing Pages workflow. No new collector is needed.
 
 The Python build accepts `--availability-zip` and `--pricing-zip` to reproduce a local snapshot. It downloads both CRTC ZIPs by default. GitHub Pages builds on pushes to main, on demand, and weekly.
 
