@@ -18,6 +18,8 @@ def main():
             page = browser.new_page(viewport={"width": 390, "height": 844})
             page.goto(f"http://127.0.0.1:{server.server_port}/?example=oxford")
             page.locator("#oxford-note").wait_for()
+            assert page.locator('link[rel=icon]').get_attribute('href') == './phone.svg'
+            assert page.locator('.identity img').evaluate('img => img.naturalWidth > 0')
             assert "1211012" in page.locator("#place option:checked").inner_text()
             assert "Gigabit" in page.locator("#stats").inner_text()
             page.get_by_role('button',name='Inspect 2024 provider offers and regional prices').click()
@@ -58,6 +60,8 @@ def main():
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
             page.locator('#local-history').click()
             assert '/areas/ns/1211012/' in page.url
+            assert page.locator('link[rel=icon]').get_attribute('href') == '../../../phone.svg'
+            assert page.locator('.identity img').evaluate('img => img.naturalWidth > 0')
             page.get_by_role('link',name='Compare this area, more speeds and survey prices').first.click()
             expect(page.locator('#place option:checked')).to_contain_text('1211012')
             page.set_viewport_size({'width':1280,'height':900})

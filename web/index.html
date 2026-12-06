@@ -1,42 +1,51 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#152720">
-  <meta name="description" content="Explore Canadian broadband and mobile availability and compare CRTC plan pricing over time.">
+  <meta name="theme-color" content="#152d47">
+  <link rel="icon" type="image/svg+xml" href="./phone.svg">
+  <meta name="description" content="Compare internet, 5G and mobile coverage in two Canadian communities. See provincial plan prices, the providers behind them and which towns the CRTC surveyed.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-src 'self'">
-  <title>Canadian Broadband Availability and Plan Prices · CoolCode</title>
-  <link rel="stylesheet" href="./style.css?v=4">
-  <script type="module" src="./app.mjs?v=4"></script>
+  <title>Telecom Pulse · Canadian Internet Coverage and Plan Prices · CoolCode</title>
+  <link rel="stylesheet" href="./style.css?v=5">
+  <script type="module" src="./app.mjs?v=5"></script>
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 <link rel="canonical" href="https://coolcode.ca/telecompulse/">
 </head>
 <body data-tool-id="telecompulse">
-<header><div class="wrap mast"><a href="../">CoolCode.ca</a><span>Canadian telecom data</span></div></header>
+<header><div class="wrap mast"><a href="../">CoolCode.ca</a><a href="./areas/">All coverage histories →</a></div></header>
 <section class="hero"><div class="wrap">
-  <h1>Telecom Pulse</h1>
-  <p>Compare internet and mobile coverage in two Canadian communities. Compare prices in their provinces or territories and see which towns providers actually quoted.</p>
+  <div class="identity"><img src="./phone.svg" alt="" width="88" height="88"><div>
+    <small>Internet and mobile service in Canada</small>
+    <h1>Telecom Pulse</h1>
+  </div></div>
+  <p>Where can you get faster internet, and what does it cost? Compare two communities using CRTC records.</p>
 </div></section>
 <main class="wrap">
   <article aria-labelledby="location-title" class="panel">
-    <h2 id="location-title">Where did coverage change?</h2>
+    <h2 id="location-title">Choose two places to compare</h2>
     <div class="examples">
       <a href="?province=NS&amp;area=1209034-rural&amp;other=NS&amp;compare=1209034-large&amp;metric=gigabit">Rural and urban Halifax<small>Compare gigabit availability</small></a>
       <a href="?province=BC&amp;area=5915001-large&amp;other=NS&amp;compare=1209034-large&amp;metric=nr&amp;service=Mobile">Langley and Halifax<small>Follow 5G coverage on two coasts</small></a>
       <a href="?example=oxford">Oxford, Nova Scotia<small>Investigate a gap in the records</small></a>
-    </div><h3>First area</h3>
+    </div>
+    <div class="pair">
+    <section class="area"><h3>First area</h3>
     <div class="controls">
       <label>Province or territory<select id="province" disabled></select></label>
       <label>Find a subdivision<input id="search" type="search" placeholder="Try Langley or Halifax" disabled></label>
       <label class="wide">Census subdivision and area<select id="place" disabled></select></label>
     </div>
-    <h3>Compare with</h3><div class="controls">
+    </section>
+    <section class="area"><h3>Compare with</h3><div class="controls">
     <label>Second province or territory<select id="other"></select></label>
     <label>Search second area<input id="search-other" type="search" placeholder="Name or census code"></label>
     <label class="wide">Second subdivision and area<select id="compare"></select></label></div>
+    </section></div>
     <p id="other-status" role="status" class="small"></p>
-    <p><a href="./areas/">Browse all coverage histories</a> · <a id="share">Link to this comparison</a></p>
+    <p class="scope-guide"><strong>Coverage</strong> follows the selected local areas. <strong>Prices</strong> are regional survey averages. You can see the towns, providers and offers behind each average below.</p>
+    <p><a id="share">Link to this comparison</a></p>
     <p class="status" id="status" role="status">Loading the latest data snapshot…</p>
   </article>
   <section id="results" aria-label="Coverage and pricing evidence" hidden>

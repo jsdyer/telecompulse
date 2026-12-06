@@ -23,8 +23,9 @@ def publish(stage,provinces,measures):
         (folder/'index.html').write_text(f'''<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} · Telecom Pulse</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{BASE+path}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{BASE+path}">
-<link rel="stylesheet" href="{back}style.css"><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
-<body data-tool-id="telecompulse" class="directory"><header><div class="wrap mast"><a href="{back}">Telecom Pulse</a><a href="{back}areas/">All coverage areas</a></div></header><main class="wrap"><h1>{e(title)}</h1><p>{e(desc)}</p>{body}
+<meta name="theme-color" content="#152d47"><link rel="icon" href="{back}phone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{back}style.css?v=5"><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
+<body data-tool-id="telecompulse" class="directory"><header><div class="wrap mast"><a href="{back}" class="identity"><img src="{back}phone.svg" alt="" width="42" height="42">Telecom Pulse</a><a href="{back}areas/">All coverage areas</a></div></header><main class="wrap"><h1>{e(title)}</h1><p>{e(desc)}</p>{body}
 <p>CRTC Table 9 estimates service availability. Broadband percentages use usual-resident dwellings. Mobile percentages use residents. Each area type and reserve flag stays separate. A dash means there is no usable estimate. The CRTC describes 2025 high-speed broadband figures as preliminary.</p>
 <p><a href="https://open.canada.ca/data/en/dataset/bd41f23a-6dbc-45ee-9419-422153aff567">CRTC source tables</a> · <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a> · By Jeffrey Dyer</p></main></body></html>''',encoding='utf-8')
     links=[]

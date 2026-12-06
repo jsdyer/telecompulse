@@ -69,12 +69,12 @@ export function chart(container,rows,labels,price=false,zoom=false) {
   const x=i=>rows.length===1?251:60+i*386/(rows.length-1),y=v=>177-155*(v-bottom)/(top-bottom);
   const format=v=>price?'$'+v.toFixed(2):(v*100).toFixed(2)+'%';
   for(const v of [bottom,(bottom+top)/2,top]) {
-    g.append(svg('line',{x1:60,y1:y(v),x2:446,y2:y(v),stroke:'#c2ccc6'}),
+    g.append(svg('line',{x1:60,y1:y(v),x2:446,y2:y(v),stroke:'#cbd8e3'}),
       svg('text',{x:54,y:y(v)+5,'text-anchor':'end','font-size':zoom?13:15},price?'$'+Math.round(v):(v*100).toFixed(zoom?2:0)+'%'));
   }
   rows.forEach((r,i)=>{if(i===0||i===rows.length-1||(i%Math.ceil(rows.length/5)===0&&i<rows.length-1))g.append(svg('text',{x:x(i),y:203,'text-anchor':'middle'},r.year));});
   for(const [idx,key] of keys.entries()) {
-    const colour=['#176749','#ae5023','#575d90'][idx];
+    const colour=['var(--first)','var(--second)','var(--national)'][idx];
     const legend=document.createElement('span');legend.className='series s'+idx;legend.textContent=labels[idx];container.append(legend);
     rows.forEach((r,i)=>{
       const v=r[key];if(!Number.isFinite(v))return;

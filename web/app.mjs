@@ -1,4 +1,4 @@
-import {areaID,nameOf,fold,coverageFor,pair,markets,chart,locality,defaultMarket,marketLabel,priceHistory,offersFor} from './compare.mjs?v=4';
+import {areaID,nameOf,fold,coverageFor,pair,markets,chart,locality,defaultMarket,marketLabel,priceHistory,offersFor} from './compare.mjs?v=5';
 const $ = id => document.getElementById(id);
 const counts = new Intl.NumberFormat('en-CA', { maximumFractionDigits: 2 });
 const percent = new Intl.NumberFormat('en-CA', { style: 'percent', maximumFractionDigits: 2 });
@@ -18,7 +18,7 @@ function updateOther(wanted) {
   choose('compare',typeof wanted==='string'?wanted:previous);
   $('compare').disabled=!matches.length;
   second=matches.find(p=>areaID(p)===$('compare').value)||null;
-  $('other-status').textContent=second?'Coverage follows the selected areas. Prices come from regional surveys. See the communities behind each average below.':'No second area matches. Try a different name or code.';
+  $('other-status').textContent=second?'':'No second area matches. Try a different name or code.';
   if(place)updatePriceChoices();
 }
 async function loadOther(wanted) {
