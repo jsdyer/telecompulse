@@ -1,7 +1,7 @@
 {
   "id": "telecompulse",
   "title": "Telecom Pulse",
-  "description": "Compare broadband and mobile coverage in two Canadian communities, rank historical plan prices across provinces and territories, and inspect the underlying offers.",
+  "description": "Compare local broadband and mobile coverage, then compare regional prices for the same plan. See which communities supplied the offers behind each CRTC average.",
   "category": "liminal-tools",
   "tags": [
     "crtc",
@@ -17,7 +17,12 @@
     "gigabit",
     "internet prices",
     "rural coverage",
-    "census subdivisions"
+    "census subdivisions",
+    "Langley Township",
+    "Langley City",
+    "Halifax",
+    "survey prices",
+    "internet plan comparison"
   ],
   "icon": "chart-no-axes-combined",
   "url": "/telecompulse/",

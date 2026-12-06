@@ -1,4 +1,4 @@
-"""Check the Oxford coverage example and survey offers in Chrome."""
+"""Check paired regional surveys, coverage and detailed offers in Chrome."""
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -23,10 +23,10 @@ def main():
             page.get_by_role('button',name='Inspect 2024 provider offers and regional prices').click()
             assert page.locator('#rank-year').input_value()=='2024'
             page.locator("#report-year").select_option("2024")
-            page.get_by_text("Starlink", exact=True).wait_for()
+            page.get_by_text("Starlink", exact=True).first.wait_for()
             assert "Wedgeport" in page.locator("#report-rows").inner_text()
             page.locator("#report-year").select_option("2025")
-            page.get_by_text("Xplore", exact=True).wait_for()
+            page.get_by_text("Xplore", exact=True).first.wait_for()
             assert "City Wide" in page.locator("#report-rows").inner_text()
             page.locator("#metric").select_option("lte")
             page.locator("#oxford-note").wait_for(state="hidden")
@@ -64,6 +64,37 @@ def main():
             page.get_by_role('link',name='Rural and urban Halifax',exact=False).click()
             expect(page.locator('#compare')).to_have_value('1209034-large')
             assert '2025' in page.inner_text('#difference')
+            expect(page.locator('#price-chart .series')).to_have_count(3)
+            assert 'Nova Scotia · Rural' in page.inner_text('#price-chart')
+            page.select_option('#peer-market','same')
+            expect(page.locator('#price-chart .series')).to_have_count(2)
+            page.goto(f"http://127.0.0.1:{server.server_port}/?province=BC&area=5915001-large&other=NS&compare=1209034-large&market=Urban&plan=50%2F10+Mbps&report-year=2025")
+            expect(page.locator('#sample')).to_contain_text('Victoria')
+            expect(page.locator('#sample')).to_contain_text('Halifax')
+            assert 'Langley Township' in page.inner_text('#first-name')
+            assert 'Halifax' in page.inner_text('#second-name')
+            assert 'Nova Scotia' in page.inner_text('#price-head')
+            row=page.locator('#pricing tr').filter(has_text='2025')
+            assert row.locator('td').all_text_contents()==['$59.80','$74.97','$76.79']
+            assert '$15.17' in page.inner_text('#price-gap')
+            page.check('#zoom')
+            assert 'zoom=1' in page.locator('#share').get_attribute('href')
+            page.click('#sample a')
+            expect(page.locator('#report-rows')).to_contain_text('Bell Canada')
+            expect(page.locator('#report-rows')).to_contain_text('TekSavvy')
+            with page.expect_download() as dl: page.click('#export')
+            with open(dl.value.path()) as f:
+                obs=next(r for r in csv.DictReader(f) if r['Year']=='2025')
+            assert obs['Second province CAD/month']=='74.97' and obs['Canada CAD/month']=='76.79'
+            page.fill('#search-other','nonexistent-area')
+            expect(page.locator('#price-chart .series')).to_have_count(2)
+            assert 'Nova Scotia' not in page.inner_text('#price-head')
+            page.fill('#search-other','1209034')
+            page.select_option('#compare','1209034-large')
+            page.select_option('#service','Mobile')
+            expect(page.locator('#price-chart .series')).to_have_count(3)
+            page.set_viewport_size({'width':320,'height':800})
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
             browser.close()
     finally:
         server.shutdown()

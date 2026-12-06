@@ -7,8 +7,8 @@
   <meta name="description" content="Explore Canadian broadband and mobile availability and compare CRTC plan pricing over time.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-src 'self'">
   <title>Canadian Broadband Availability and Plan Prices · CoolCode</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
+  <link rel="stylesheet" href="./style.css?v=4">
+  <script type="module" src="./app.mjs?v=4"></script>
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 <link rel="canonical" href="https://coolcode.ca/telecompulse/">
 </head>
@@ -16,7 +16,7 @@
 <header><div class="wrap mast"><a href="../">CoolCode.ca</a><span>Canadian telecom data</span></div></header>
 <section class="hero"><div class="wrap">
   <h1>Telecom Pulse</h1>
-  <p>Compare internet and mobile coverage in two Canadian communities. Then see what providers quoted in provincial price surveys and how those prices compare across Canada.</p>
+  <p>Compare internet and mobile coverage in two Canadian communities. Compare prices in their provinces or territories and see which towns providers actually quoted.</p>
 </div></section>
 <main class="wrap">
   <article aria-labelledby="location-title" class="panel">
@@ -41,15 +41,17 @@
   </article>
   <section id="results" aria-label="Coverage and pricing evidence" hidden>
     <div class="stats" id="stats"></div>
+    <nav class="jump"><a href="#coverage-title">Compare local coverage ↓</a> · <a href="#pricing-title">Compare regional prices and see surveyed towns ↓</a></nav>
     <div class="grid">
       <section class="panel" aria-labelledby="coverage-title">
         <h2 id="coverage-title">Network availability</h2>
         <p id="coverage-scope" class="muted"></p>
         <label>Availability measure<select id="metric">
           </select></label>
+        <label class="zoom"><input type="checkbox" id="zoom"> Zoom in on coverage differences</label>
         <div id="coverage-chart" class="chart"></div><p id="difference"></p>
         <div class="table-wrap" tabindex="0" role="region" aria-label="Availability by year">
-          <table><thead><tr><th scope="col">Year</th><th scope="col">First area</th><th scope="col">Second area</th></tr></thead><tbody id="coverage"></tbody></table>
+          <table><thead><tr><th scope="col">Year</th><th scope="col"><span id="first-name">First area</span></th><th scope="col"><span id="second-name">Second area</span></th></tr></thead><tbody id="coverage"></tbody></table>
         </div>
         <p class="muted small">Cells show the estimated share and the covered / total counts. A dash means unavailable. Lines stop at missing years. CRTC combines provider coverage with population and dwelling estimates assigned to geographic points. This produces fractional counts. A missing estimate leaves coverage unknown for that year.</p>
         <p id="oxford-note" hidden>The Oxford series has a break. Table 9 includes the dwelling base in 2022 and 2023 and has no gigabit row for either year. The table gives no reason for the difference between 2021 and 2024.</p>
@@ -57,22 +59,26 @@
         <p><a id="local-history">All areas in the first subdivision</a> · <a id="census">Look up both subdivision codes in Census Lens</a></p><p class="small muted">Census Lens uses whole 2021 subdivisions. Verify names and boundaries, which can change across releases.</p><a id="availability-download" href="https://open.canada.ca/data/en/dataset/bd41f23a-6dbc-45ee-9419-422153aff567">CRTC coverage data</a>
       </section>
       <section class="panel" aria-labelledby="pricing-title">
-        <h2 id="pricing-title">Reported plan prices</h2>
+        <h2 id="pricing-title">Regional plan prices</h2>
         <p class="muted" id="pricing-scope"></p>
         <div class="controls">
           <label>Service<select id="service"><option>Internet</option><option>Mobile</option></select></label>
-          <label>Survey market<select id="market"><option value="National">All survey areas</option><option>Urban</option><option>Rural</option></select></label>
+          <label>First survey market<select id="market"><option value="National">All survey areas</option><option>Urban</option><option>Rural</option></select></label>
+          <label id="peer-field">Second survey market<select id="peer-market"><option value="auto">Follow second area</option><option value="same">Same as first</option><option>Urban</option><option>Rural</option><option value="National">All survey areas</option></select></label>
           <label>Plan<select id="plan"></select></label>
           <label id="speed-field" hidden>Mobile speed<select id="speed"></select></label>
         </div>
-        <div id="price-chart" class="chart"></div><p id="price-gap"></p><p class="small">Select a linked year to inspect provider offers and compare regional prices for that year.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Reported monthly plan prices by year">
-          <table><thead><tr><th scope="col">Year</th><th scope="col" id="price-province">Province</th><th scope="col">Canada</th></tr></thead><tbody id="pricing"></tbody></table>
+        <p id="price-gap" class="gap"></p>
+        <label id="year-field">Inspect survey year<select id="report-year"></select></label>
+        <div id="sample" aria-live="polite"></div>
+        <div id="price-chart" class="chart"></div><p class="small">Choose a linked year to inspect the offers. The regional ranking below uses the first survey market. A dash means no published average.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Reported monthly plan prices by year">
+          <table><thead><tr id="price-head"></tr></thead><tbody id="pricing"></tbody></table>
         </div>
         <p class="muted small">Providers report prices available on December 1 of the survey year. The mix of providers and communities can change each year. The Canada rural figure combines provincial and northern averages. Extra fees and certain discounts are excluded.</p>
-        <details id="report-details"><summary>Which offers went into this survey?</summary>
-          <label>Survey year<select id="report-year"></select></label>
+        <details id="report-details"><summary>See providers, prices and survey communities</summary>
+
           <p id="report-summary" class="muted small"></p>
-          <div class="table-wrap" role="region" aria-label="Provincial survey offers" tabindex="0"><table><thead><tr><th>Provider or brand</th><th>Monthly CAD</th><th>Survey communities</th></tr></thead><tbody id="report-rows"></tbody></table></div>
+          <div id="report-rows"></div>
         </details>
         <a id="pricing-download" href="https://open.canada.ca/data/en/dataset/8bde476f-49e1-455d-9705-77e6ffab72ca">CRTC pricing data</a>
       </section>
@@ -90,7 +96,7 @@
     <section class="panel source">
       <div>
         <h2>Use the evidence</h2>
-        <p class="muted">The CSV includes both local coverage series and the first province’s survey prices alongside the national benchmark. Each series keeps its own dates and missing values.</p>
+        <p class="muted">The CSV includes both local coverage histories, both regional price histories and the Canadian average for the first survey market. Each series keeps its own dates and missing values.</p>
       </div>
       <button type="button" id="export">Download selected series CSV</button>
     </section>

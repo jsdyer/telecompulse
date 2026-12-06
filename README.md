@@ -1,9 +1,9 @@
 # Telecom Pulse
 
-[Open on CoolCode.ca](https://coolcode.ca/telecompulse/). Compare two Canadian coverage areas and inspect historical provincial plan prices alongside a national benchmark. Start with Langley in BC or select Nova Scotia to browse Halifax. Change the area type, availability measure, service, survey market, plan, and mobile speed independently. The CSV keeps the local and provincial scope in separate columns.
+[Open on CoolCode.ca](https://coolcode.ca/telecompulse/). Compare coverage in two Canadian communities and see how both regional price histories compare with Canada. Start with Langley in BC or select Nova Scotia to browse Halifax. Change the area type, availability measure, service, survey market, plan, and mobile speed independently. The CSV keeps local coverage and regional prices in separate columns.
 
 <!-- coolcode:guide -->
-Compare two areas on any of 17 CRTC measures. Try rural and urban Halifax, then open the provincial price rankings for the same plan and survey year. The Oxford example shows why missing gigabit estimates and a change in surveyed offers matter. Share a comparison or download both local histories.
+Compare Langley Township with Halifax. Zoom in to see small coverage differences. For the 2025 urban 50/10 Mbps plan, the BC offers came from Victoria and the Nova Scotia offers came from Halifax. Choose a survey year and open the offers to see who quoted each price.
 <!-- /coolcode:guide -->
 
 [Open the Oxford coverage and price example](https://coolcode.ca/telecompulse/?example=oxford).
@@ -14,7 +14,11 @@ The [coverage directory](https://coolcode.ca/telecompulse/areas/) groups the sou
 
 The two-area chart uses the latest common year for its percentage-point difference. Gaps break the lines. Coverage measures follow all 17 Table 9 service and speed labels. Broadband uses usual-resident dwellings and mobile uses residents. Rows with no province abbreviation stay excluded. See `data/missing-province.json` for their numeric province, subdivision, year, measure, area and reserve flag. In this edition they include duplicate demographic keys with zero values, so inferring the province could replace valid denominators.
 
-Price history and provider details follow the first province. The ranking holds service, plan, market, tier and year fixed across the country. Coverage and survey prices can refer to different years and geographic areas. Prices are nominal monthly CAD. A coverage threshold does not identify the provider or the plan someone can buy. Census Lens links use subdivision codes to suggest whole 2021 census areas. Check boundaries and names before comparing them with a CRTC subarea.
+The two local selections now drive both regional price histories. By default each area uses its urban or rural market. Choose “Same as first” to hold the market constant. Shared links from the earlier version with an explicit market apply it to both sides. Identical regional surveys share one line. Canada and the ranking use the first market. The summary compares the latest common year when available. The offer inspector can show a different year. A missing average stays blank in the CSV.
+
+In the [Langley and Halifax example](https://coolcode.ca/telecompulse/?province=BC&area=5915001-large&other=NS&compare=1209034-large&market=Urban&plan=50%2F10+Mbps), the 2025 monthly averages were $59.80 in urban BC, $74.97 in urban Nova Scotia and $76.79 nationally for urban markets. The detailed rows name Victoria and Halifax. A town name in the offer file does not identify a census boundary or prove availability at a particular address. CoolCode shows the CRTC averages directly. The [2021 Standard Geographical Classification](https://www.statcan.gc.ca/sites/default/files/12-571-x2021001-fra.pdf) distinguishes the two Langley codes. The display calls 5915001 Langley Township and 5915002 Langley City while retaining the source labels in exports.
+
+The ranking holds service, plan, market, tier and year fixed across the country. Coverage and survey prices can refer to different years and geographic areas. Prices are nominal monthly CAD. A coverage threshold does not identify the provider or the plan someone can buy. Census Lens links use subdivision codes to suggest whole 2021 census areas. Check boundaries and names before comparing them with a CRTC subarea.
 
 The share link carries public area codes, measure and survey filters. It reopens the currently published edition. The CSV includes the raw numerators and denominators for both areas. Search text stays local.
 
@@ -30,7 +34,7 @@ The pricing archive's `Moyennes-Averages Internet.csv` gives $189.00 for rural N
 - [CRTC reported prices](https://open.canada.ca/data/en/dataset/8bde476f-49e1-455d-9705-77e6ffab72ca) published Internet and Mobile Averages tables. These compare the same plan, speed and survey market by province and nationally. The archive includes newer rows than the catalogue title. The app shows each observation’s actual survey year. Survey prices are reported for December 1.
 - Data is provided under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada). See the CRTC [facilities survey methodology](https://crtc.gc.ca/eng/publications/reports/PolicyMonitoring/fac.htm) and [pricing survey methodology](https://crtc.gc.ca/eng/publications/reports/PolicyMonitoring/comm.htm).
 
-The location influences the default pricing market (urban or rural), which can be changed. Prices describe the survey market and province. Coverage describes the local statistical area. These geographic scopes stay visible in the interface and download.
+Each location suggests a survey market that you can change. Prices describe the survey market and province. Coverage describes the local statistical area. These geographic scopes stay visible in the interface and download.
 
 ## Build
 

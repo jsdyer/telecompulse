@@ -1,4 +1,4 @@
-import {areaID,nameOf,fold,coverageFor,pair,markets,chart} from './compare.mjs';
+import {areaID,nameOf,fold,coverageFor,pair,markets,chart,locality,defaultMarket,marketLabel,priceHistory,offersFor} from './compare.mjs?v=4';
 const $ = id => document.getElementById(id);
 const counts = new Intl.NumberFormat('en-CA', { maximumFractionDigits: 2 });
 const percent = new Intl.NumberFormat('en-CA', { style: 'percent', maximumFractionDigits: 2 });
@@ -18,8 +18,8 @@ function updateOther(wanted) {
   choose('compare',typeof wanted==='string'?wanted:previous);
   $('compare').disabled=!matches.length;
   second=matches.find(p=>areaID(p)===$('compare').value)||null;
-  $('other-status').textContent=second?'The first area determines the provincial price survey below.':'No second area matches. Try a different name or code.';
-  render();
+  $('other-status').textContent=second?'Coverage follows the selected areas. Prices come from regional surveys. See the communities behind each average below.':'No second area matches. Try a different name or code.';
+  if(place)updatePriceChoices();
 }
 async function loadOther(wanted) {
   const version=++otherVersion,province=$('other').value;
@@ -119,16 +119,14 @@ async function selectProvince(oxford = false) {
 
 function pickPlace() {
   place = places[Number($('place').value)];
-  $('market').value = place[2] === 'Rural' ? 'Rural' : 'Urban';
+  $('market').value = defaultMarket(place);
   if(opening)choose('market',query.get('market'));
   updatePriceChoices();
 }
 
 function updatePriceChoices() {
   const service = $('service').value;
-  const province = $('province').value;
-  const market = $('market').value;
-  const series = prices.filter(row => row[0] === service && [province, 'Canada'].includes(row[1]) && row[2] === market);
+  const series = baskets(service);
   const plans = [...new Set(series.map(row => row[3]))].sort(collator.compare);
   const current = $('plan').value;
   const preferred = service === 'Mobile' ? '20GB' : '50/10 Mbps';
@@ -142,10 +140,8 @@ function updatePriceChoices() {
 
 function updateSpeedChoices(filtered) {
   const service = $('service').value;
-  const province = $('province').value;
-  const market = $('market').value;
   const plan = $('plan').value;
-  const series = filtered ?? prices.filter(row => row[0] === service && [province, 'Canada'].includes(row[1]) && row[2] === market);
+  const series = filtered ?? baskets(service);
   const tiers = [...new Set(series.filter(row => row[3] === plan).map(row => row[4]))].sort(collator.compare);
   const speed = $('speed').value;
   $('speed-field').hidden = service !== 'Mobile';
@@ -166,8 +162,9 @@ function coverageRows() {
 function linkSelection() {
   if(!place)return;
   const q=new URLSearchParams({province:$('province').value,area:areaID(place)});
-  if(second){q.set('other',$('other').value);q.set('compare',areaID(second));}
+  if(second){q.set('other',$('other').value);q.set('compare',areaID(second));q.set('peer-market',$('peer-market').value);}
   for(const id of ['metric','service','market','plan','speed','rank-year','report-year'])if($(id).value)q.set(id,$(id).value);
+  if($('zoom').checked)q.set('zoom','1');
   if($('report-details').open)q.set('offers','1');
   if(second)$('share').href='?'+q;else $('share').removeAttribute('href');
   const available=histories.includes(place[1]);
@@ -181,109 +178,178 @@ function rankPrices() {
   const [service,market,plan,tier]=['service','market','plan','speed'].map(id=>$(id).value);
   const ranked=markets(prices,service,market,plan,tier,year);
   $('rank-scope').textContent=[service,plan,tier,$('market').selectedOptions[0].textContent,year||'No year','CAD per month'].filter(Boolean).join(' · ');
+  if(second && peerMarket()!==market)$('rank-scope').textContent+=' · Ranking uses the first survey market. Change it above to rank the other market.';
   const max=Math.max(1,...ranked.map(r=>r[1]));
   const nodes=ranked.map(([code,value])=>{
     const row=node('div'),bar=node('progress');
     const label=manifest.provinces[code]||code;
     if(code==='Canada')row.className='national';
     bar.max=max;bar.value=value;bar.setAttribute('aria-label',label+' '+dollars.format(value));
-    const markers=[code===$('province').value?'first':'',second&&code===$('other').value?'second':''].filter(Boolean);
+    const markers=[code===$('province').value?'first':'',second&&peerMarket()===market&&code===$('other').value?'second':''].filter(Boolean);
     row.append(node('span',label+(markers.length?' · '+markers.join(' and ')+' area':'')),bar,node('strong',dollars.format(value)));
     return row;
   });
   const missing=Object.keys(manifest.provinces).filter(code=>!ranked.some(([c])=>c===code));
-  if(missing.length)nodes.push(node('p','No published average for '+missing.map(c=>manifest.provinces[c]).join(', ')+'.'));
+  if(!ranked.length)nodes.push(node('p','No averages for the first survey market in this year. Choose another year or market.'));
+  else if(missing.length)nodes.push(node('p','No published average for '+missing.map(c=>manifest.provinces[c]).join(', ')+'.'));
   $('ranking').replaceChildren(...nodes);
   linkSelection();
 }
-function priceRows() {
-  const province = $('province').value;
-  const values = new Map();
-  for (const [service, area, market, plan, tier, year, price] of prices) {
-    if (service !== $('service').value || market !== $('market').value || plan !== $('plan').value || tier !== $('speed').value) continue;
-    if (area !== province && area !== 'Canada') continue;
-    const observation = values.get(year) ?? { year };
-    observation[area === province ? 'province' : 'canada'] = price;
-    values.set(year, observation);
+const priced = value => value == null ? '—' : dollars.format(value);
+const regionName = r => manifest.provinces[r.code] || r.code;
+const regionLabel = r => regionName(r)+' · '+marketLabel(r.market);
+function peerMarket() {
+  const choice=$('peer-market').value;
+  return choice==='auto'?defaultMarket(second):choice==='same'?$('market').value:choice;
+}
+function baskets(service) {
+  const markets=new Set([$('market').value]);
+  if(second)markets.add(peerMarket());
+  return prices.filter(r=>r[0]===service && markets.has(r[2]));
+}
+function shortArea(p,other) {
+  const name=locality(p);
+  return other && name===locality(other)?name+' · '+p[2]+(p[3]?' · reserve':'')+(p[1]!==other[1]?' · '+p[1]:''):name;
+}
+
+function offerTable(rows) {
+  const grouped=new Map();
+  for(const [,,,,community,brand,price] of rows) {
+    const key=JSON.stringify([brand,price]);
+    if(!grouped.has(key))grouped.set(key,{brand,price,towns:new Set()});
+    grouped.get(key).towns.add(community);
   }
-  return [...values.values()].sort((a, b) => a.year - b.year);
+  const wrap=node('div'),table=node('table'),head=table.createTHead().insertRow(),body=table.createTBody();
+  wrap.className='table-wrap';wrap.tabIndex=0;
+  for(const title of ['Provider or brand','Monthly CAD','Survey communities'])head.append(node('th',title));
+  for(const offer of [...grouped.values()].sort((a,b)=>a.price-b.price||collator.compare(a.brand,b.brand))){
+    body.insertRow().append(node('th',offer.brand),node('td',priced(offer.price)),node('td',[...offer.towns].sort(collator.compare).join(', ')));
+  }
+  wrap.append(table);return wrap;
 }
 
-function emptyRow(message) {
-  const row = node('tr');
-  const cell = node('td', message);
-  cell.colSpan = 3;
-  row.append(cell);
-  return row;
-}
-
+let reportVersion=0;
 async function showReports() {
-  if (!$('report-details').open) return;
-  const province = $('province').value;
-  const market = $('market').value;
-  const plan = $('plan').value;
-  const speed = $('speed').value;
-  const year = Number($('report-year').value);
-  const version = generation;
-  if (!reportCache.has(province)) {
-    reportCache.set(province, data('prices-' + province).catch(error => {
-      reportCache.delete(province);
-      throw error;
-    }));
-  }
-  $('report-summary').textContent = 'Loading provider reports…';
-  $('report-rows').replaceChildren();
-  try {
-    const reports = await reportCache.get(province);
-    if (version !== generation || market !== $('market').value || plan !== $('plan').value ||
-        speed !== $('speed').value || year !== Number($('report-year').value)) return;
-    const selected = reports.filter(row => row[0] === year && (market === 'National' || market === row[1]) && plan === row[2] && speed === row[3]);
-    const offers = new Map();
-    for (const [, , , , community, brand, price] of selected) {
-      const key = JSON.stringify([brand, price]);
-      if (!offers.has(key)) offers.set(key, {brand, price, communities: new Set()});
-      offers.get(key).communities.add(community);
+  const token=++reportVersion;
+  const year=Number($('report-year').value);
+  const plan=$('plan').value,speed=$('speed').value;
+  const sample=$('sample'),body=$('report-rows');
+  body.replaceChildren();sample.replaceChildren();
+  if(!year || !place || !selectedSeries)return;
+  const {regions,rows}=selectedSeries.pricing;
+  const annual=rows.find(r=>r.year===year);
+  sample.append(node('strong','Where did the '+year+' prices come from?'));
+  $('report-summary').textContent='Identical offers are grouped by provider and price. The CRTC publishes the averages separately.';
+  const pending=node('p','Checking the surveyed communities…');sample.append(pending);
+  const results=await Promise.all(regions.map(async region=>{
+    const code=region.code;
+    if(!reportCache.has(code))reportCache.set(code,data('prices-'+code).catch(error=>{reportCache.delete(code);throw error;}));
+    try{return await reportCache.get(code);}
+    catch{return null;}
+  }));
+  if(token!==reportVersion || !place)return;
+  pending.remove();
+  regions.forEach((region,i)=>{
+    const reports=results[i],label=regionLabel(region),amount=priced(i?annual?.b:annual?.a);
+    const offers=reports && offersFor(reports,region.market,plan,speed,year);
+    body.append(node('h3',label+' · '+amount));
+    const line=node('p');line.append(node('b',regionLabel(region)+' · '+amount),document.createElement('br'));
+    if(!offers?.length){
+      const message=offers?'No matching detailed offers in this file.':'The detailed offers could not be loaded.';
+      line.append(message);body.append(node('p',message));
+    } else {
+      const towns=[...new Set(offers.map(r=>r[4]))].sort(collator.compare);
+      const names=towns.slice(0,6).join(', ')+(towns.length>6?' and '+(towns.length-6)+' more':'');
+      line.append(offers.length+' reported '+(offers.length===1?'offer':'offers')+' in '+names+'.');
+      const areas=regions.length===1?[place,second].filter(Boolean):[i?second:place];
+      for(const area of areas) {
+        if(!towns.some(t=>fold(t)===fold(area[0])))line.append(' The survey lists no offer under the name '+area[0]+' for this selection.');
+      }
+      body.append(offerTable(offers));
     }
-    $('report-summary').textContent = selected.length
-      ? selected.length + ' provincial source rows. Identical offers are grouped by provider and price. The averages above come directly from the CRTC averages table.'
-      : 'The detailed price file has no matching provincial offers for this selection.';
-    const rows = [...offers.values()].sort((a, b) => a.price - b.price || collator.compare(a.brand, b.brand)).map(offer => {
-      const tr = node('tr');
-      tr.append(node('th', offer.brand), node('td', dollars.format(offer.price)), node('td', [...offer.communities].sort(collator.compare).join(', ')));
-      return tr;
-    });
-    $('report-rows').replaceChildren(...rows);
-  } catch {
-    if (version === generation) $('report-summary').textContent = 'The detailed price file could not be loaded. The published averages are available above.';
+    const summary=reports && offersFor(reports,region.market,plan,speed,Number($('stats').dataset.priceYear));
+    if(summary?.length){
+      const towns=[...new Set(summary.map(r=>r[4]))].sort(collator.compare);
+      const cards=$('stats').querySelectorAll('.stat');
+      for(const card of (regions.length===1?[...cards]:[cards[i]])){
+        card.querySelector('.towns').textContent='Survey locations · '+(towns.length<=3?towns.join(', '):towns.length+' communities');
+      }
+    }
+    sample.append(line);
+  });
+  const link=node('a','Inspect the '+year+' offers ↓');link.href='#report-details';
+  link.onclick=()=>{$('report-details').open=true;};
+  sample.append(link);
+}
+
+function renderPrices(pricing) {
+  const {regions,series,rows,common}=pricing;
+  const keys=['a','b','c'].slice(0,series.length);
+  const mixed=regions.length===2 && regions[0].market!==regions[1].market;
+  $('peer-field').hidden=!second;
+  $('peer-market').options[0].textContent='Follow second area ('+defaultMarket(second)+')';
+  $('pricing-scope').textContent=(second && regions.length===1
+    ? 'Both areas use the same regional survey, so they share one price line. '
+    : 'The CRTC publishes regional averages in Canadian dollars per month. ')+
+    (mixed?'You are comparing different survey markets. Canada follows the first market. ':'')+
+    'The surveyed towns can differ from your coverage areas.';
+  chart($('price-chart'),rows,series.map(regionLabel),true);
+  const label=r=>r.market==='National'?regionName(r)+' (all survey areas)':r.market.toLowerCase()+' '+regionName(r);
+  const first=label(series[0]),next=label(series[1]);
+  const gap=common?Math.round(common.a*100)-Math.round(common.b*100):null;
+  $('price-gap').textContent=common?'Latest shared year · In '+common.year+', the average in '+first+' was '+(gap===0?'the same as in ':priced(Math.abs(gap)/100)+' per month '+(gap>0?'higher':'lower')+' than in ')+next+'.':'No shared survey year for '+first+' and '+next+'.';
+  const head=node('th','Year');head.scope='col';
+  $('price-head').replaceChildren(head,...series.map(r=>{
+    const th=node('th',regionName(r));th.scope='col';th.append(node('small',marketLabel(r.market)));return th;
+  }));
+  const previous=$('report-year').value;
+  const years=rows.filter(r=>r.a!=null || (regions.length===2 && r.b!=null)).toReversed();
+  $('report-year').replaceChildren(...years.map(r=>option(String(r.year),r.year)));
+  choose('report-year',opening?query.get('report-year'):previous);
+  $('report-details').hidden=!years.length;
+  $('year-field').hidden=$('sample').hidden=!years.length;
+  showReports();
+  const table=rows.toReversed().map(r=>{
+    const tr=node('tr'),year=node('th',r.year);year.scope='row';
+    if(years.includes(r)){
+      const inspect=node('button',r.year);inspect.className='year-link';
+      inspect.setAttribute('aria-label','Inspect '+r.year+' provider offers and regional prices');
+      inspect.onclick=()=>{
+        choose('rank-year',String(r.year));
+        choose('report-year',String(r.year));
+        $('report-details').open=true;rankPrices();showReports();$('report-year').focus();
+      };
+      year.replaceChildren(inspect);
+    }
+    tr.append(year,...keys.map(k=>node('td',priced(r[k]))));return tr;
+  });
+  if(!table.length){
+    const tr=node('tr'),td=node('td','No observations for this plan and market.');
+    td.colSpan=series.length+1;tr.append(td);table.push(tr);
   }
+  $('pricing').replaceChildren(...table);
 }
 
 function render() {
   if (!place) return;
   $('results').hidden = false;
-  const provinceName = manifest.provinces[$('province').value];
-  $('price-province').textContent = provinceName;
   const coverage = coverageRows();
-  const pricing = priceRows();
+  const pricing = priceHistory(prices,$('service').value,$('plan').value,$('speed').value,
+    {code:$('province').value,market:$('market').value},
+    second?{code:$('other').value,market:peerMarket()}:null);
   selectedSeries = { coverage, pricing };
-  const marketName = $('market').selectedOptions[0].textContent;
   const pricePlan = [$('plan').value, $('speed').value].filter(Boolean).join(' · ');
-  $('pricing-scope').textContent = marketName + ' survey averages for ' + provinceName + ' and Canada, in CAD per month. These describe the surveyed communities in each market.';
+  $('first-name').textContent=shortArea(place,second);
+  $('second-name').textContent=second?shortArea(second,place):'Second area';
   const gap = year => coverage.some(row => row.year === year && row.base > 0 && row.covered == null);
   $('oxford-note').hidden = !(place[1] === '1211012' && place[2] === 'Rural' && $('metric').value === 'gigabit' && gap(2022) && gap(2023));
-  const priorYear = $('report-year').value;
-  const yearOptions = pricing.filter(row => row.province != null).map(row => row.year).toReversed();
-  $('report-year').replaceChildren(...yearOptions.map(year => option(String(year), year)));
-  if (yearOptions.includes(Number(priorYear))) $('report-year').value = priorYear;
-  if(opening)choose('report-year',query.get('report-year'));
-  showReports();
   const other=coverageFor(second,metricColumns[$('metric').value]);
   selectedSeries.other=other;
   const paired=pair(coverage,other,'rate');
-  chart($('coverage-chart'),paired,[nameOf(place),second?nameOf(second):'Second area unavailable']);
+  chart($('coverage-chart'),paired,[nameOf(place),second?nameOf(second):'Second area unavailable'],false,$('zoom').checked);
   const common=paired.findLast(r=>r.a!=null&&r.b!=null);
   const delta=common?(common.a-common.b)*100:null;
-  $('difference').textContent=common?common.year+' · The first area was '+(Math.abs(delta)<.005?'within 0.005 percentage points of the second area.':counts.format(Math.abs(delta))+' percentage points '+(delta>0?'above':'below')+' the second area.'):'No year has usable coverage estimates for both areas.';
+  $('difference').textContent=common?common.year+' · '+shortArea(place,second)+' was '+(Math.abs(delta)<.005?'within 0.005 percentage points of '+shortArea(second,place)+'.':counts.format(Math.abs(delta))+' percentage points '+(delta>0?'above':'below')+ ' '+shortArea(second,place)+'.'):'No year has usable coverage estimates for both areas.';
   const coverageTable=paired.toReversed().map(r=>{
     const tr=node('tr');tr.append(node('th',r.year));
     for(const series of [coverage,other]){
@@ -295,49 +361,25 @@ function render() {
     return tr;
   });
   $('coverage').replaceChildren(...coverageTable);
-  const priceChart=pair(pricing.map(r=>({year:r.year,v:r.province})),pricing.map(r=>({year:r.year,v:r.canada})),'v');
-  chart($('price-chart'),priceChart,[provinceName,'Canada'],true);
-  const latest=priceChart.findLast(r=>r.a!=null&&r.b!=null);
-  $('price-gap').textContent=latest?latest.year+' · '+provinceName+' averaged '+(latest.a===latest.b?'the same as Canada.':dollars.format(Math.abs(latest.a-latest.b))+' per month '+(latest.a>latest.b?'above':'below')+' Canada.'):'No matching year for both price averages.';
+  renderPrices(pricing);
   const previous=$('rank-year').value;
-  const available=[...new Set(prices.filter(r=>r[0]===$('service').value&&r[2]===$('market').value&&r[3]===$('plan').value&&r[4]===$('speed').value).map(r=>r[5]))].sort((a,b)=>b-a);
+  const available=[...new Set(prices.filter(r=>r[0]===$('service').value&&(r[2]===$('market').value || (second && r[2]===peerMarket()))&&r[3]===$('plan').value&&r[4]===$('speed').value).map(r=>r[5]))].sort((a,b)=>b-a);
   $('rank-year').replaceChildren(...available.map(y=>option(String(y),y)));
   choose('rank-year',opening?query.get('rank-year'):previous);
   rankPrices();
-  const priced = value => value == null ? '—' : dollars.format(value);
-  const pricingTable = pricing.toReversed().map(row => {
-    const tr = node('tr');
-    const year=node('th',row.year);
-    if(row.province!=null){
-      const inspect=node('button',row.year);
-      inspect.className='year-link';
-      inspect.setAttribute('aria-label','Inspect '+row.year+' provider offers and regional prices');
-      inspect.onclick=()=>{
-        choose('rank-year',String(row.year));choose('report-year',String(row.year));
-        $('report-details').open=true;
-        rankPrices();showReports();
-        $('report-year').focus();
-      };
-      year.replaceChildren(inspect);
-    }
-    tr.append(year,node('td', priced(row.province)),node('td', priced(row.canada)));
-    tr.firstChild.scope = 'row';
-    return tr;
-  });
-  $('pricing').replaceChildren(...(pricingTable.length ? pricingTable : [emptyRow('No observations for this plan and market.')]));
-  const currentCoverage = coverage.findLast(row => row.rate != null);
-  const currentProvince = pricing.findLast(row => row.province != null);
-  const currentNational = pricing.findLast(row => row.canada != null);
-  const stats = [
-    [currentCoverage ? percent.format(currentCoverage.rate) : '—', `${$('metric').selectedOptions[0].textContent} · ${place[0]} ${place[2]}${currentCoverage ? ` · ${currentCoverage.year}` : ''}`],
-    [priced(currentProvince?.province), `${provinceName} · ${marketName} · ${pricePlan}${currentProvince ? ` · ${currentProvince.year}` : ''}`],
-    [priced(currentNational?.canada), `Canada · ${marketName} · ${pricePlan}${currentNational ? ` · ${currentNational.year}` : ''}`],
-  ];
-  $('stats').replaceChildren(...stats.map(([value, label]) => {
-    const stat = node('div');
-    stat.className = 'stat';
-    stat.append(node('strong', value), node('span', label));
-    return stat;
+  const lastPrice=(pricing.regions.length===2 && pricing.common) || pricing.rows.findLast(r=>r.a!=null || (pricing.regions.length===2 && r.b!=null));
+  $('stats').dataset.priceYear=lastPrice?.year || '';
+  $('stats').replaceChildren(...[place,second].filter(Boolean).map((area,i)=>{
+    const stat=node('div');stat.className='stat';
+    const latest=common?(i?other:coverage).find(r=>r.year===common.year):(i?other:coverage).findLast(r=>r.rate!=null);
+    stat.append(node('h3',locality(area)+' · '+(i?$('other'):$('province')).value),node('span',area[2]+(area[3]?' · reserve area':'')));
+    const local=node('p'),regional=node('p');regional.className='region';
+    local.append(node('strong',latest?percent.format(latest.rate):'—'),node('span',' '+$('metric').selectedOptions[0].textContent+' coverage'+(latest?' · '+latest.year:'')));
+    const peer=i && pricing.regions.length===2;
+    const region=pricing.regions[peer?1:0];
+    regional.append(node('strong',priced(peer?lastPrice?.b:lastPrice?.a)),node('span',' per month · '+regionLabel(region)+' survey · '+pricePlan+(lastPrice?' · '+lastPrice.year:'')));
+    const towns=node('small');towns.className='towns';
+    stat.append(local,regional,towns);return stat;
   }));
 }
 
@@ -347,16 +389,16 @@ function csv(value) {
 
 function download() {
   const { coverage, pricing, other } = selectedSeries;
-  const pricesByYear = new Map(pricing.map(row => [row.year, row]));
+  const pricesByYear = new Map(pricing.rows.map(row => [row.year, row]));
   const coverageByYear = new Map(coverage.map(row => [row.year, row]));
   const years = [...new Set([...pricesByYear.keys(), ...coverageByYear.keys(), ...other.map(r=>r.year)])].sort((a, b) => a - b);
-  const rows = [['Year', 'Province', 'Census subdivision', 'Subdivision code', 'Area', 'Reserve area', 'Coverage metric', 'Covered estimate', 'Base estimate', 'Coverage fraction', 'Pricing service', 'Pricing plan', 'Pricing market', 'Mobile speed', 'Province CAD/month', 'Canada CAD/month','Second province','Second subdivision','Second code','Second area','Second reserve area','Second covered estimate','Second base estimate','Second coverage fraction']];
+  const rows = [['Year', 'Province', 'Census subdivision', 'Subdivision code', 'Area', 'Reserve area', 'Coverage metric', 'Covered estimate', 'Base estimate', 'Coverage fraction', 'Pricing service', 'Pricing plan', 'Pricing market', 'Mobile speed', 'Province CAD/month', 'Canada CAD/month','Second province','Second subdivision','Second code','Second area','Second reserve area','Second covered estimate','Second base estimate','Second coverage fraction','Second pricing market','Second province CAD/month','Canada pricing market']];
   for (const year of years) {
     const area = coverageByYear.get(year);
     const cost = pricesByYear.get(year), peer=other.find(r=>r.year===year);
     rows.push([year, $('province').value, ...place.slice(0, 4), $('metric').selectedOptions[0].textContent,
       area?.covered, area?.base, area?.rate, $('service').value, $('plan').value, $('market').value, $('speed').value,
-      cost?.province, cost?.canada,second?$('other').value:null,...(second?second.slice(0,4):[null,null,null,null]),peer?.covered,peer?.base,peer?.rate]);
+      cost?.a, pricing.regions.length===2?cost?.c:cost?.b,second?$('other').value:null,...(second?second.slice(0,4):[null,null,null,null]),peer?.covered,peer?.base,peer?.rate,second?peerMarket():null,second?(pricing.regions.length===2?cost?.b:cost?.a):null,$('market').value]);
   }
   const url = URL.createObjectURL(new Blob([rows.map(row => row.map(csv).join(',')).join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8' }));
   const link = node('a');
@@ -370,19 +412,24 @@ $('province').addEventListener('change', selectProvince);
 $('search').addEventListener('input', updatePlaces);
 $('place').addEventListener('change', pickPlace);
 $('metric').addEventListener('change', render);
+$('zoom').addEventListener('change',render);
 $('service').addEventListener('change', updatePriceChoices);
-$('market').addEventListener('change', updatePriceChoices);
+$('market').addEventListener('change', () => {
+  if($('peer-market').value==='auto')$('peer-market').value='same';
+  updatePriceChoices();
+});
+$('peer-market').addEventListener('change',updatePriceChoices);
 $('plan').addEventListener('change', () => updateSpeedChoices());
 $('speed').addEventListener('change', render);
 $('export').addEventListener('click', download);
-$('report-details').addEventListener('toggle', showReports);
-$('report-year').addEventListener('change', showReports);
+
+$('report-year').addEventListener('change', () => {choose('rank-year',$('report-year').value);rankPrices();showReports();});
 
 $('other').onchange=()=>loadOther();
 $('search-other').oninput=updateOther;
 $('compare').onchange=()=>updateOther($('compare').value);
 $('rank-year').onchange=rankPrices;
-$('report-year').addEventListener('change',linkSelection);
+
 $('report-details').addEventListener('toggle',linkSelection);
 try {
   [manifest, prices, histories] = await Promise.all([data('manifest'), data('pricing'), data('histories')]);
@@ -394,7 +441,9 @@ try {
   $('other').replaceChildren(...Object.entries(manifest.provinces).map(([code,name])=>option(code,name)));
   $('province').value = startOxford ? 'NS' : 'BC';
   choose('province',query.get('province'));choose('metric',query.get('metric'));choose('service',query.get('service'));
+  choose('peer-market',query.get('peer-market') || (query.has('market')?'same':'auto'));
   $('other').value='NS';choose('other',query.get('other'));
+  $('zoom').checked=query.get('zoom')==='1';
   $('report-details').open=query.get('offers')==='1';
   if (startOxford) $('metric').value = 'gigabit';
   $('province').disabled = false;
@@ -402,6 +451,7 @@ try {
   $('availability-download').href = manifest.availability;
   $('pricing-download').href = manifest.pricing;
   await Promise.all([selectProvince(startOxford),loadOther(query.get('compare')||'1209034-large')]);
+  updatePriceChoices();
   opening=false;
 } catch {
   status('The snapshot could not be loaded. Retry later or use the official sources below.', true);

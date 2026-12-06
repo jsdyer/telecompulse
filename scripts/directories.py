@@ -35,7 +35,7 @@ def publish(stage,provinces,measures):
         links.append(f'<li><a href="{province.lower()}/">{e(name)}</a> · {len(groups):,} subdivisions</li>')
         items=[]
         for code,rows in groups.items():
-            label=rows[0][0]
+            label={'5915001':'Langley Township','5915002':'Langley City'}.get(code,rows[0][0])
             usable=any(year[base] and year[i+3] is not None for row in rows for year in row[4] for i,(_,_,_,base) in enumerate(measures))
             if not usable:
                 for row in rows:
