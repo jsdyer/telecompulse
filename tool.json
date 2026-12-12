@@ -1,7 +1,7 @@
 {
   "id": "telecompulse",
   "title": "Telecom Pulse",
-  "description": "Compare local broadband and mobile coverage, then compare regional prices for the same plan. See which communities supplied the offers behind each CRTC average.",
+  "description": "Compare Canadian broadband and mobile coverage, plan prices and surveyed towns. Explore internet use and subscriptions across countries and regions.",
   "category": "liminal-tools",
   "tags": [
     "crtc",
@@ -22,7 +22,10 @@
     "Langley City",
     "Halifax",
     "survey prices",
-    "internet plan comparison"
+    "internet plan comparison",
+    "internet use",
+    "World Bank",
+    "ITU"
   ],
   "icon": "chart-no-axes-combined",
   "url": "/telecompulse/",
@@ -31,7 +34,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "CRTC coverage estimates use census areas. Plan prices come from offers in named survey communities.",
+    "detail": "CRTC local coverage and regional plan prices. World Bank and ITU annual figures via Data Drawer.",
     "cadence": "Weekly",
     "probes": [
       {

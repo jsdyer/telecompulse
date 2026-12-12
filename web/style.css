@@ -133,3 +133,21 @@ thead th{background:#edf6ff}
   .area .controls{grid-template-columns:minmax(0,1fr)}
   .pair{gap:1rem;margin-top:1rem}
 }
+
+.tabs{display:flex;gap:.4rem;font-size:.95rem;margin:0 0 1rem}
+.tabs a{padding:.55rem 1rem;border:1px solid var(--line);border-radius:.5rem;text-align:center;background:var(--surface);font-weight:650}
+.tabs [aria-current]{color:white;background:var(--dark);text-decoration:none}
+#international select{width:100%}
+#international summary{font-weight:650;cursor:pointer}
+#international details{padding:.7rem 0;border-block:1px solid var(--line);margin:.75rem 0}
+#definition,#world-checked{margin-top:.85rem}
+#world-plot{max-width:46rem;margin:1.15rem auto}
+#world-plot svg{max-height:none}
+#world-plot .series{display:inline-block;margin-right:1.25rem}
+.world-review{background:#edf6ff;border-left:4px solid var(--first);padding:.65rem .85rem;display:flex;flex-wrap:wrap;align-items:center;gap:.75rem}
+.world-review label{min-width:6rem}
+#world-gap{font-weight:650;flex:1 1 12rem;margin:0;font-variant-numeric:tabular-nums}
+#world-table tr.current{background:#edf6ff;font-weight:650}
+@media(max-width:480px){.tabs a{padding:.5rem;font-size:.85rem}.world-review label{display:flex;align-items:center}.world-review select{width:auto}}
+#world-plot [data-year]{cursor:pointer}
+#world-plot [data-year].current{stroke:var(--dark);stroke-width:2.5}

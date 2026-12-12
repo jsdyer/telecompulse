@@ -56,7 +56,7 @@ function svg(tag,attrs,text) {
   return n;
 }
 // Missing annual observations break a line. The adjacent table carries exact values.
-export function chart(container,rows,labels,price=false,zoom=false) {
+export function chart(container,rows,labels,price=false,zoom=false,units=null) {
   container.replaceChildren();
   const keys=["a","b","c"].slice(0,labels.length);
   const values=rows.flatMap(r=>keys.map(k=>r[k])).filter(Number.isFinite);
@@ -64,15 +64,15 @@ export function chart(container,rows,labels,price=false,zoom=false) {
   const lo=Math.min(...values),hi=Math.max(...values);
   const pad=Math.max(.0002,(hi-lo)*.12);
   const bottom=zoom?Math.max(0,Math.floor((lo-pad)*10000)/10000):0;
-  const top=zoom?Math.min(Math.max(1,hi),Math.ceil((hi+pad)*10000)/10000):price?Math.max(10,Math.ceil(Math.max(...values)/20)*20):Math.max(1,...values);
+  const top=units ? Math.max(1, Math.ceil(hi / 10) * 10) : zoom?Math.min(Math.max(1,hi),Math.ceil((hi+pad)*10000)/10000):price?Math.max(10,Math.ceil(Math.max(...values)/20)*20):Math.max(1,...values);
   const g=svg('svg',{viewBox:'0 0 470 215',role:'img','aria-label':labels.join(' compared with ')+'. Annual values are in the table below.'});
   const x=i=>rows.length===1?251:60+i*386/(rows.length-1),y=v=>177-155*(v-bottom)/(top-bottom);
-  const format=v=>price?'$'+v.toFixed(2):(v*100).toFixed(2)+'%';
+  const format=v=>units?units(v):price?'$'+v.toFixed(2):(v*100).toFixed(2)+'%';
   for(const v of [bottom,(bottom+top)/2,top]) {
     g.append(svg('line',{x1:60,y1:y(v),x2:446,y2:y(v),stroke:'#cbd8e3'}),
-      svg('text',{x:54,y:y(v)+5,'text-anchor':'end','font-size':zoom?13:15},price?'$'+Math.round(v):(v*100).toFixed(zoom?2:0)+'%'));
+      svg('text',{x:54,y:y(v)+5,'text-anchor':'end','font-size':zoom?13:15},units?units(v):price?'$'+Math.round(v):(v*100).toFixed(zoom?2:0)+'%'));
   }
-  rows.forEach((r,i)=>{if(i===0||i===rows.length-1||(i%Math.ceil(rows.length/5)===0&&i<rows.length-1))g.append(svg('text',{x:x(i),y:203,'text-anchor':'middle'},r.year));});
+  rows.forEach((r,i)=>{if(i===0||i===rows.length-1||(i%Math.ceil(rows.length/5)===0&&i<=rows.length-1-Math.max(1,Math.ceil(rows.length/10))))g.append(svg('text',{x:x(i),y:203,'text-anchor':'middle'},r.year));});
   for(const [idx,key] of keys.entries()) {
     const colour=['var(--first)','var(--second)','var(--national)'][idx];
     const legend=document.createElement('span');legend.className='series s'+idx;legend.textContent=labels[idx];container.append(legend);
@@ -81,6 +81,7 @@ export function chart(container,rows,labels,price=false,zoom=false) {
       const prev=rows[i-1]?.[key];
       if(Number.isFinite(prev))g.append(svg('line',{x1:x(i-1),x2:x(i),y1:y(prev),y2:y(v),stroke:colour,'stroke-width':idx?2.5:4,'stroke-dasharray':['none','7 4','2 4'][idx]}));
       const dot=idx===2?svg('path',{d:'M'+x(i)+' '+(y(v)-4)+'l4 4 -4 4 -4 -4Z',fill:colour}):idx?svg('rect',{x:x(i)-3,y:y(v)-3,width:6,height:6,fill:colour}):svg('circle',{cx:x(i),cy:y(v),r:5,fill:colour});
+      if (units && r.a != null && r.b != null) dot.setAttribute('data-year',r.year);
       dot.append(svg('title',{},labels[idx]+' · '+r.year+' · '+format(v)));g.append(dot);
     });
   }

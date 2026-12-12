@@ -3,10 +3,20 @@
 [Open on CoolCode.ca](https://coolcode.ca/telecompulse/). Compare coverage in two Canadian communities and see how both regional price histories compare with Canada. Start with Langley in BC or select Nova Scotia to browse Halifax. Change the area type, availability measure, service, survey market, plan, and mobile speed independently. The CSV keeps local coverage and regional prices in separate columns.
 
 <!-- coolcode:guide -->
-Compare Langley Township with Halifax. Zoom in to see small coverage differences. For the 2025 urban 50/10 Mbps plan, the BC offers came from Victoria and the Nova Scotia offers came from Halifax. Choose a survey year and open the offers to see who quoted each price.
+Compare Langley Township with Halifax. Zoom in to see small coverage differences. For the 2025 urban 50/10 Mbps plan, the BC offers came from Victoria and the Nova Scotia offers came from Halifax. Choose a survey year and open the offers to see who quoted each price. Switch to World comparisons to see how internet use or subscriptions differ between two places in the same year.
 <!-- /coolcode:guide -->
 
 [Open the Oxford coverage and price example](https://coolcode.ca/telecompulse/?example=oxford).
+
+## World comparisons
+
+[Compare Canada and the United Kingdom](https://coolcode.ca/telecompulse/#world). Pick two economies or regions and inspect any shared year. Regional aggregates may include the selected economy. A blank breaks the line. Percentage points measure gaps in internet use. Subscription gaps use subscriptions per 100 people, which can exceed 100. These figures cannot establish local availability or actual connection speed.
+
+ITU figures from the [World Bank](https://data.worldbank.org/) are adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Opening a measure checks that collection's Data Drawer manifest and fetches changed decades from CoolCode. The selections stay in the browser unless you share the link. Data Drawer checks weekly. Local previews and failed checks use the dated fallback. The existing CRTC build and CSV retain their Canadian scope.
+
+## Expand or customize
+
+The World tab reads every available series in the internet, broadband and mobile collections. New places and annual revisions arrive automatically. To update the offline copy, run `node scripts/refresh-drawer.mjs ../datadrawer/web/data` from this repo with a neighbouring checkout of Data Drawer. Review the dates, then run `node --test tests/*.test.mjs`, rebuild and run `python3 scripts/check_browser.py` before pushing to main. Pages builds and publishes on push.
 
 ## Compare areas and prices
 

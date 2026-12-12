@@ -8,7 +8,8 @@
   <meta name="description" content="Compare internet, 5G and mobile coverage in two Canadian communities. See provincial plan prices, the providers behind them and which towns the CRTC surveyed.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-src 'self'">
   <title>Telecom Pulse · Canadian Internet Coverage and Plan Prices · CoolCode</title>
-  <link rel="stylesheet" href="./style.css?v=5">
+  <link rel="stylesheet" href="./style.css?v=6">
+  <script type="module" src="./world.mjs"></script>
   <script type="module" src="./app.mjs?v=5"></script>
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 <link rel="canonical" href="https://coolcode.ca/telecompulse/">
@@ -17,12 +18,52 @@
 <header><div class="wrap mast"><a href="../">CoolCode.ca</a><a href="./areas/">All coverage histories →</a></div></header>
 <section class="hero"><div class="wrap">
   <div class="identity"><img src="./phone.svg" alt="" width="88" height="88"><div>
-    <small>Internet and mobile service in Canada</small>
+    <small>Internet and mobile service</small>
     <h1>Telecom Pulse</h1>
   </div></div>
-  <p>Where can you get faster internet, and what does it cost? Compare two communities using CRTC records.</p>
+  <p>Where can you get faster internet, and what does it cost? Compare Canadian communities or explore internet use worldwide.</p>
 </div></section>
 <main class="wrap">
+  <nav class="tabs" aria-label="Coverage and use">
+    <a href="#local" id="local-link" aria-current="page">Canadian coverage &amp; prices</a>
+    <a href="#world" id="world-link">World comparisons</a>
+  </nav>
+  <section id="international" class="panel" aria-labelledby="international-title" hidden>
+    <h2 id="international-title">How connected are people around the world?</h2>
+    <p class="muted">Compare two economies or regions. Regional totals can include the countries you choose.</p>
+    <div class="controls">
+      <label class="wide">Measure<select id="indicator">
+        <option value="internet">Internet users (% of people)</option>
+        <option value="broadband">Fixed broadband per 100 people</option>
+        <option value="mobile">Mobile plans per 100 people</option>
+      </select></label>
+      <label class="wide">First place<select id="world-a" disabled></select></label>
+      <label class="wide">Compare with<select id="world-b" disabled></select></label>
+    </div>
+    <p id="definition" class="muted"></p>
+    <p id="world-status" role="status"></p>
+    <div id="world-results" hidden>
+      <div class="world-review">
+        <label>Compare in<select id="world-year"></select></label>
+        <p id="world-gap" aria-live="polite"></p>
+      </div>
+      <div class="chart" id="world-plot"></div>
+      <p class="small muted">Lines stop at missing years. Pick a point or use the year selector to compare years with both values.</p>
+      <p><a id="world-share">Link to this comparison</a> · <a id="world-data">Explore the first series in Data Drawer</a></p>
+      <details>
+        <summary>Annual figures and gaps</summary>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Annual figures">
+          <table><thead><tr><th scope="col">Year</th><th scope="col" id="name-a"></th><th scope="col" id="name-b"></th><th scope="col" id="gap-unit"></th></tr></thead>
+            <tbody id="world-table"></tbody>
+          </table>
+        </div>
+        <p class="small">Gap = first place minus second place, calculated before rounding. A dash means no figure is available.</p>
+      </details>
+      <p class="small muted"><span id="world-checked"></span>. Adapted from International Telecommunication Union figures via the <a id="indicator-source">World Bank</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </div>
+  </section>
+  <div id="domestic">
+
   <article aria-labelledby="location-title" class="panel">
     <h2 id="location-title">Choose two places to compare</h2>
     <div class="examples">
@@ -110,6 +151,7 @@
       <button type="button" id="export">Download selected series CSV</button>
     </section>
   </section>
+  </div>
   <noscript>Enable JavaScript to explore the published data snapshot.</noscript>
 </main>
 <footer><div class="wrap foot"><span id="build-date">CRTC Communications Market Reports</span><a href="https://crtc.gc.ca/eng/publications/reports/PolicyMonitoring/fac.htm">Coverage methodology</a><a href="https://crtc.gc.ca/eng/publications/reports/PolicyMonitoring/comm.htm">Survey methodology</a><a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence</a><a href="./data/missing-province.json">Excluded rows with missing province labels</a><a href="../broadbandatlas/">Broadband Atlas</a><a href="https://github.com/jsdyer/telecompulse">Source code</a> <a href="https://coolcode.ca/report/?tool=telecompulse" referrerpolicy="no-referrer">Report an issue</a></div></footer>
