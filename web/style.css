@@ -151,3 +151,38 @@ thead th{background:#edf6ff}
 @media(max-width:480px){.tabs a{padding:.5rem;font-size:.85rem}.world-review label{display:flex;align-items:center}.world-review select{width:auto}}
 #world-plot [data-year]{cursor:pointer}
 #world-plot [data-year].current{stroke:var(--dark);stroke-width:2.5}
+
+#quotes{margin:1rem 0;scroll-margin-top:1rem;border-top:4px solid var(--first);overflow-wrap:anywhere}
+#quotes a{font-weight:650;color:var(--first)}
+.quote-actions{display:flex;align-items:end;flex-wrap:wrap;gap:.6rem;margin:.9rem 0}
+.quote-actions label{font-size:.95rem}
+#quote-clear{background:white}
+#quote-example:disabled{background:var(--paper);color:var(--muted);cursor:default}
+#quote-label:empty{display:none}
+.quote-layout,.bills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}
+.quote-layout{grid-template-areas:"fields survey" "winner winner"}
+#quote-fields{grid-area:fields}
+.quote-survey{grid-area:survey}
+.quote-row{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(0,1fr));align-items:center;gap:.4rem;margin:.4rem 0}
+.quote-row span{font-size:.9rem;font-weight:600}
+.quote-row input{width:100%;font:inherit;font-variant-numeric:tabular-nums}
+.quote-survey{background:#edf6ff;border-left:4px solid var(--first);padding:.85rem;font-size:.9rem}
+#quote-reference{font-weight:600;margin:.55rem 0}
+#quote-match{min-width:0;border:0;padding:0;margin:0}
+#quote-match label{display:inline-flex;align-items:center;padding:.25rem .85rem .25rem 0;color:var(--dark);font-size:.95rem;cursor:pointer}
+#quote-match input{accent-color:var(--first);width:1.2rem;height:1.2rem}
+#quote-winner{grid-area:winner;font-weight:700;background:var(--dark);color:white;padding:.7rem 1rem;margin:.1rem 0;border-radius:.4rem}
+.bills>div{border:1px solid var(--line);border-radius:.4rem;padding:.8rem;margin:.35rem 0}
+.bills strong{display:block;color:var(--first);font-size:clamp(1.2rem,3vw,1.65rem);font-variant-numeric:tabular-nums}
+.bills p{margin:0 0 .3rem}
+.bills small{color:var(--muted)}
+.bills small+p{border-top:1px solid var(--line);margin-top:.55rem;padding-top:.45rem}
+.quote-work{margin:.5rem 0 1rem;font-size:.92rem}
+.quote-work summary{font-weight:650;cursor:pointer}
+@media(max-width:820px){.quote-layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"fields" "winner" "survey"}}
+@media(max-width:540px){
+  .quote-row{grid-template-columns:minmax(0,1.1fr) repeat(2,minmax(0,1fr));gap:.25rem}
+  .quote-row input{padding:.52rem .22rem}
+  .quote-row span,.quote-row input::placeholder{font-size:.8rem}
+  .bills{grid-template-columns:1fr;gap:0}
+}

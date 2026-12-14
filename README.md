@@ -3,10 +3,20 @@
 [Open on CoolCode.ca](https://coolcode.ca/telecompulse/). Compare coverage in two Canadian communities and see how both regional price histories compare with Canada. Start with Langley in BC or select Nova Scotia to browse Halifax. Change the area type, availability measure, service, survey market, plan, and mobile speed independently. The CSV keeps local coverage and regional prices in separate columns.
 
 <!-- coolcode:guide -->
-Compare Langley Township with Halifax. Zoom in to see small coverage differences. For the 2025 urban 50/10 Mbps plan, the BC offers came from Victoria and the Nova Scotia offers came from Halifax. Choose a survey year and open the offers to see who quoted each price. Switch to World comparisons to see how internet use or subscriptions differ between two places in the same year.
+Compare Langley Township with Halifax. Zoom in to see small coverage differences. For the 2025 urban 50/10 Mbps plan, the BC offers came from Victoria and the Nova Scotia offers came from Halifax. Choose a survey year and open the offers to see who quoted each price. Try two example quotes to see how the cheaper offer changes between one and two years. Check your plan against a matching survey, then download both offers for Plan Cost or open CCTS Ledger for that province and service. Switch to World comparisons to see how internet use or subscriptions differ between two places in the same year.
 <!-- /coolcode:guide -->
 
 [Open the Oxford coverage and price example](https://coolcode.ca/telecompulse/?example=oxford).
+
+## Compare quotes privately
+
+[Try the 2025 urban 50/10 Mbps example](https://coolcode.ca/telecompulse/?province=BC&area=5915001-large&other=NS&compare=1209034-large&market=Urban&plan=50%2F10+Mbps&report-year=2025#quotes). Choose **Try two example offers**. A charges $50 for six months, then $70 from month seven, plus $60 setup. B charges a flat $66. The first year costs $780 ($65 per month) for A and $792 for B. After two years A costs $1,620 and B costs $1,584. B saves $36 over that longer period.
+
+Enter one or two real quotes in Canadian dollars before sales tax. Use a decimal point and up to two digits for cents. Add ongoing fees only when they are separate from the monthly rate. Include one-time charges and an eligible first-bill credit once. Longer promotions apply only up to the chosen term. Savings compare totals in cents. A credit greater than the charges can produce a negative result. Check contract limits and refund terms.
+
+Only tick an offer matching the displayed service, plan and mobile speed when applicable. Changing any of those clears the match. Missing averages and pooled mobile “Lowest price” rows cannot supply a same-tier comparison. Compare the service portion before extra fees or credits with the CRTC survey. In the example, A’s first-year service averages $60 monthly. This is $0.20 above the 2025 urban BC average of $59.80 from Victoria, even though the coverage selection is Langley Township. The survey can exclude discounts and cannot establish the price at a specific address.
+
+The quote fields stay in the tab. The app omits them from browser storage, public links, the complaint search and the survey CSV. **Download both offers for Plan Cost** writes your figures to a private JSON file on your device. In [Plan Cost](https://coolcode.ca/plancost/#import-terms), open **Export or import offer terms** and select the file. Monthly fees travel inside each applicable service rate. Add tax, adjust the credit date or include a final buyout there. [CCTS Ledger](https://coolcode.ca/ccts-ledger/?place=British+Columbia&line=Internet#issues) opens its own latest reporting period with just the selected province or territory and service. Mobile maps to Wireless. Complaints measure reported issues and cannot establish a provider’s failure rate.
 
 ## World comparisons
 
@@ -15,6 +25,8 @@ Compare Langley Township with Halifax. Zoom in to see small coverage differences
 ITU figures from the [World Bank](https://data.worldbank.org/) are adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Opening a measure checks that collection's Data Drawer manifest and fetches changed decades from CoolCode. The selections stay in the browser unless you share the link. Data Drawer checks weekly. Local previews and failed checks use the dated fallback. The existing CRTC build and CSV retain their Canadian scope.
 
 ## Expand or customize
+
+Edit the two fictional offers in `web/worksheet.mjs` and keep the illustrated calculation in `web/index.html` and the browser checks aligned. Quote arithmetic and the Plan Cost version 1 export are in `web/quotes.mjs`. The survey options come from the same weekly price archive as the charts. No extra data collection is needed.
 
 The World tab reads every available series in the internet, broadband and mobile collections. New places and annual revisions arrive automatically. To update the offline copy, run `node scripts/refresh-drawer.mjs ../datadrawer/web/data` from this repo with a neighbouring checkout of Data Drawer. Review the dates, then run `node --test tests/*.test.mjs`, rebuild and run `python3 scripts/check_browser.py` before pushing to main. Pages builds and publishes on push.
 

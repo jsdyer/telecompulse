@@ -8,9 +8,9 @@
   <meta name="description" content="Compare internet, 5G and mobile coverage in two Canadian communities. See provincial plan prices, the providers behind them and which towns the CRTC surveyed.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-src 'self'">
   <title>Telecom Pulse · Canadian Internet Coverage and Plan Prices · CoolCode</title>
-  <link rel="stylesheet" href="./style.css?v=6">
+  <link rel="stylesheet" href="./style.css?v=7">
   <script type="module" src="./world.mjs"></script>
-  <script type="module" src="./app.mjs?v=5"></script>
+  <script type="module" src="./app.mjs?v=6"></script>
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 <link rel="canonical" href="https://coolcode.ca/telecompulse/">
 </head>
@@ -86,7 +86,7 @@
     </section></div>
     <p id="other-status" role="status" class="small"></p>
     <p class="scope-guide"><strong>Coverage</strong> follows the selected local areas. <strong>Prices</strong> are regional survey averages. You can see the towns, providers and offers behind each average below.</p>
-    <p><a id="share">Link to this comparison</a></p>
+    <p><a id="share">Link to this comparison</a> · <a href="#quotes">Compare my quotes ↓</a></p>
     <p class="status" id="status" role="status">Loading the latest data snapshot…</p>
   </article>
   <section id="results" aria-label="Coverage and pricing evidence" hidden>
@@ -121,6 +121,7 @@
         <p id="price-gap" class="gap"></p>
         <label id="year-field">Inspect survey year<select id="report-year"></select></label>
         <div id="sample" aria-live="polite"></div>
+        <p><a href="#quotes">Check your offers against this survey ↓</a></p>
         <div id="price-chart" class="chart"></div><p class="small">Choose a linked year to inspect the offers. The regional ranking below uses the first survey market. A dash means no published average.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Reported monthly plan prices by year">
           <table><thead><tr id="price-head"></tr></thead><tbody id="pricing"></tbody></table>
         </div>
@@ -133,6 +134,44 @@
         <a id="pricing-download" href="https://open.canada.ca/data/en/dataset/8bde476f-49e1-455d-9705-77e6ffab72ca">CRTC pricing data</a>
       </section>
     </div>
+    <section id="quotes" class="panel" aria-labelledby="quote-title">
+      <h2 id="quote-title">Which offer costs less after the promotion?</h2>
+      <p>Enter pre-tax prices in CAD. Add fees only if charged separately. Leave unused fields blank.</p>
+      <div class="quote-actions">
+        <label>Compare over<select id="quote-term"><option value="12">12 months</option><option value="24">24 months</option></select></label>
+        <button type="button" id="quote-example">Try two example offers</button>
+        <button type="button" id="quote-clear">Clear quotes</button>
+      </div>
+      <p class="small muted" id="quote-label"></p>
+      <div class="quote-layout">
+        <p id="quote-winner" role="status" hidden></p>
+        <div id="quote-fields"><div class="quote-row"><span>Terms</span><b>Offer A</b><b>Offer B</b></div></div>
+        <div class="quote-survey">
+          <label>Compare with this CRTC survey<select id="quote-region"></select></label>
+          <p id="quote-reference"></p>
+          <fieldset id="quote-match" hidden><legend id="match-title"></legend>
+            <label><input id="match-A" type="checkbox" autocomplete="off"> Offer A</label>
+            <label><input id="match-B" type="checkbox" autocomplete="off"> Offer B</label>
+          </fieldset>
+          <p class="small muted" id="quote-limit"></p>
+          <a href="#pricing-title">Change plan or survey year ↑</a> · <a id="quote-offers" href="#report-details">Check the source offers</a>
+        </div>
+      </div>
+      <div role="status" aria-atomic="true">
+        <div class="bills"><div id="bill-A"></div><div id="bill-B"></div></div>
+      </div>
+      <details class="quote-work"><summary>How the totals work</summary>
+        <p>Multiply each rate by the months it applies, add recurring fees for every month and include setup once. Subtract any credit applied to your first bill. Divide the total by the number of months for the monthly average. Savings use totals before rounding.</p>
+        <p>Example A costs 6 × $50 + 6 × $70 + $60 setup, or $780 in year one. That averages $65 a month. A flat $66 offer costs $12 more that year, but saves $36 over two years.</p>
+        <p>The benchmark is the published CRTC average for the region. The named towns supplied the underlying offers. To check it, open the <a id="quote-source">CRTC pricing archive</a>. Match service, region, survey market, year and plan in the Averages file. Check towns and providers in Prix-Prices.csv.</p>
+      </details>
+      <div id="quote-transfer" hidden>
+        <button type="button" id="quote-export">Download both offers for Plan Cost</button>
+        <p>Open <a href="/plancost/#import-terms" target="_blank" rel="noopener noreferrer">Plan Cost in a new tab</a> and load the JSON file under “Export or import offer terms” to add tax, change the credit date or include a buyout. The file includes ongoing fees in both monthly rates.</p>
+      </div>
+      <p class="small muted">Your prices stay in this tab unless you download them. The shared link and public CSV exclude your quotes.</p>
+      <a id="quote-issues" target="_blank" rel="noopener noreferrer"></a>
+    </section>
     <section class="panel">
       <h2>What did the same plan cost across Canada?</h2>
       <label>Survey year for regional comparison<select id="rank-year"></select></label>

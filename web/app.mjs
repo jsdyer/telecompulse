@@ -1,3 +1,4 @@
+import {setSurvey} from './worksheet.mjs';
 import {areaID,nameOf,fold,coverageFor,pair,markets,chart,locality,defaultMarket,marketLabel,priceHistory,offersFor} from './compare.mjs?v=5';
 const $ = id => document.getElementById(id);
 const counts = new Intl.NumberFormat('en-CA', { maximumFractionDigits: 2 });
@@ -235,9 +236,14 @@ async function showReports() {
   const plan=$('plan').value,speed=$('speed').value;
   const sample=$('sample'),body=$('report-rows');
   body.replaceChildren();sample.replaceChildren();
-  if(!year || !place || !selectedSeries)return;
+  if(!place || !selectedSeries)return;
   const {regions,rows}=selectedSeries.pricing;
   const annual=rows.find(r=>r.year===year);
+  const service=$('service').value;
+  const references=regions.map((r,i)=>({province:regionName(r),label:regionLabel(r),
+    amount:i?annual?.b:annual?.a,towns:year?'Checking surveyed towns…':'No survey locations to show.'}));
+  setSurvey({service,plan,speed,year:year||'No survey year',regions:references});
+  if(!year)return;
   sample.append(node('strong','Where did the '+year+' prices come from?'));
   $('report-summary').textContent='Identical offers are grouped by provider and price. The CRTC publishes the averages separately.';
   const pending=node('p','Checking the surveyed communities…');sample.append(pending);
@@ -256,10 +262,12 @@ async function showReports() {
     const line=node('p');line.append(node('b',regionLabel(region)+' · '+amount),document.createElement('br'));
     if(!offers?.length){
       const message=offers?'No matching detailed offers in this file.':'The detailed offers could not be loaded.';
+      references[i].towns=message;
       line.append(message);body.append(node('p',message));
     } else {
       const towns=[...new Set(offers.map(r=>r[4]))].sort(collator.compare);
       const names=towns.slice(0,6).join(', ')+(towns.length>6?' and '+(towns.length-6)+' more':'');
+      references[i].towns='Surveyed in '+names+'.';
       line.append(offers.length+' reported '+(offers.length===1?'offer':'offers')+' in '+names+'.');
       const areas=regions.length===1?[place,second].filter(Boolean):[i?second:place];
       for(const area of areas) {
@@ -280,6 +288,7 @@ async function showReports() {
   const link=node('a','Inspect the '+year+' offers ↓');link.href='#report-details';
   link.onclick=()=>{$('report-details').open=true;};
   sample.append(link);
+  setSurvey({service,plan,speed,year,regions:references});
 }
 
 function renderPrices(pricing) {
@@ -449,10 +458,11 @@ try {
   $('province').disabled = false;
   $('build-date').textContent = `CRTC Communications Market Reports · snapshot built ${manifest.built.slice(0, 10)}`;
   $('availability-download').href = manifest.availability;
-  $('pricing-download').href = manifest.pricing;
+  $('quote-source').href = $('pricing-download').href = manifest.pricing;
   await Promise.all([selectProvince(startOxford),loadOther(query.get('compare')||'1209034-large')]);
   updatePriceChoices();
   opening=false;
+  if(location.hash==='#quotes')$('quotes').scrollIntoView();
 } catch {
   status('The snapshot could not be loaded. Retry later or use the official sources below.', true);
 }
