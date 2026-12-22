@@ -197,6 +197,7 @@ def main():
             assert '%' not in page.inner_text('#world-plot')
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
             page.click('#local-link')
+            expect(page.locator('#domestic')).to_be_visible()
             assert page.input_value('#service')=='Mobile'
             page.click('#world-link')
             page.wait_for_selector('#world-plot svg')
@@ -206,7 +207,10 @@ def main():
             expect(page.locator('#world-b')).to_have_value('BRA')
             expect(page.locator('#world-year')).to_have_value('2018')
             page.click('#quotes-link')
-            assert page.locator('#quotes').is_visible()
+            # hashchange runs after the click. Wait for the view switch in Chrome.
+            expect(page.locator('#quotes-link')).to_have_attribute('aria-current', 'page')
+            expect(page.locator('#quotes')).to_be_visible()
+            expect(page.locator('#international')).to_be_hidden()
             assert not errors, errors
             browser.close()
     finally:
