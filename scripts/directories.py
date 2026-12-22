@@ -20,14 +20,19 @@ def publish(stage,provinces,measures):
         folder.mkdir(parents=True,exist_ok=True)
         add(path)
         back='../'*path.count('/')
+        if body.startswith('<ul'):
+            label='Find a province or territory' if path=='areas/' else 'Find a subdivision by name or code'
+            body=(f'<div id="directory-tools" hidden><label>{label}<input type="search" id="area-search" autocomplete="off" aria-controls="areas"></label>'
+                  '<p id="found" class="small" role="status"></p></div>'
+                  +body.replace('<ul','<ul id="areas"',1)+f'<script type="module" src="{back}directory.mjs"></script>')
         (folder/'index.html').write_text(f'''<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} · Telecom Pulse</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{BASE+path}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{BASE+path}">
-<meta name="theme-color" content="#152d47"><link rel="icon" href="{back}phone.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{back}style.css?v=5"><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
-<body data-tool-id="telecompulse" class="directory"><header><div class="wrap mast"><a href="{back}" class="identity"><img src="{back}phone.svg" alt="" width="42" height="42">Telecom Pulse</a><a href="{back}areas/">All coverage areas</a></div></header><main class="wrap"><h1>{e(title)}</h1><p>{e(desc)}</p>{body}
+<meta name="theme-color" content="#050e36"><link rel="icon" href="{back}phone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{back}style.css?v=8"><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
+<body data-tool-id="telecompulse" class="directory"><header><div class="wrap mast"><a href="{back}" class="identity"><img src="{back}phone.svg" alt="" width="42" height="42">Telecom Pulse</a><a href="{back}areas/">All coverage areas</a></div></header><main class="wrap"><p class="eyebrow">Coverage histories</p><h1>{e(title)}</h1><p>{e(desc)}</p>{body}
 <p>CRTC Table 9 estimates service availability. Broadband percentages use usual-resident dwellings. Mobile percentages use residents. Each area type and reserve flag stays separate. A dash means there is no usable estimate. The CRTC describes 2025 high-speed broadband figures as preliminary.</p>
-<p><a href="https://open.canada.ca/data/en/dataset/bd41f23a-6dbc-45ee-9419-422153aff567">CRTC source tables</a> · <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a> · By Jeffrey Dyer</p></main></body></html>''',encoding='utf-8')
+<p><a href="https://open.canada.ca/data/en/dataset/bd41f23a-6dbc-45ee-9419-422153aff567">CRTC source tables</a> · <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a> · By Jeffrey Dyer</p><p data-coolcode-commitments>No CoolCode account · No ads · <a href="/about/#our-commitments">How CoolCode works</a></p></main></body></html>''',encoding='utf-8')
     links=[]
     for province,name in provinces.items():
         places=json.loads((stage/'data'/f'{province}.json').read_text())
@@ -69,6 +74,6 @@ def publish(stage,provinces,measures):
         page(f'areas/{province.lower()}/',name+' broadband and mobile coverage by community',
              'Choose a census subdivision. The number in parentheses counts its separate statistical areas.',
              '<ul class="place-list">'+''.join(items)+'</ul>')
-    page('areas/','Canadian broadband and mobile coverage histories','Choose a province or territory to browse local CRTC estimates by census subdivision.','<ul>'+''.join(links)+'</ul>')
+    page('areas/','Canadian broadband and mobile coverage histories','Choose a province or territory to browse local CRTC estimates by census subdivision.','<ul class="place-list">'+''.join(links)+'</ul>')
     (stage/'data'/'histories.json').write_text(json.dumps(histories))
     ET.ElementTree(urls).write(stage/'sitemap.xml',encoding='utf-8',xml_declaration=True)

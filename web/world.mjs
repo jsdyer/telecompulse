@@ -65,12 +65,13 @@ function render(requestedYear) {
   $('world-data').href = '/datadrawer/?drawer='+key+'&id='+a+'#explore';
   $('world-checked').textContent = data.origin+' · checked '+data.checked.slice(0,10)+' · '+Object.keys(data.names).length+' economies and regions';
   $('world-results').hidden = false;
+  $('world-swap').disabled = false;
 }
 
 async function choose(key,a,b,year) {
   const ticket = ++serial;
   $('indicator').value = key;
-  $('world-a').disabled = $('world-b').disabled = true;
+  $('world-swap').disabled = $('world-a').disabled = $('world-b').disabled = true;
   $('world-status').textContent = 'Loading annual records…';
   $('world-results').hidden = true;
   const [indicator,description] = descriptions[key];
@@ -102,8 +103,13 @@ function switchView() {
   const world = view === '#world';
   $('international').hidden = !world;
   $('domestic').hidden = world;
-  $(world?'world-link':'local-link').setAttribute('aria-current','page');
-  $(world?'local-link':'world-link').removeAttribute('aria-current');
+  const current = world ? 'world-link' : view === '#quotes' ? 'quotes-link' : 'local-link';
+  for (const id of ['world-link','quotes-link','local-link']) {
+    if (id === current) $(id).setAttribute('aria-current','page');
+    else $(id).removeAttribute('aria-current');
+  }
+  if (view === '#quotes' && !$('results').hidden) $('quotes').scrollIntoView();
+  if (view === '#quotes' && $('results').hidden) $('locations').scrollIntoView();
   if (world) {
     const p = new URLSearchParams(query);
     choose(sources.includes(p.get('indicator')) ? p.get('indicator') : 'internet',p.get('a'),p.get('b'),p.get('year'));
@@ -112,12 +118,18 @@ function switchView() {
 $('indicator').onchange = () => choose($('indicator').value,$('world-a').value,$('world-b').value);
 for (const id of ['world-a','world-b']) $(id).onchange = () => {
   if ($('world-a').value === $('world-b').value) {
+    $('world-swap').disabled = true;
     $('world-status').textContent = 'Choose two different places to see the comparison.';
     $('world-results').hidden = true;
     return;
   }
   $('world-status').textContent = '';
   render();
+};
+$('world-swap').onclick = () => {
+  const a = $('world-a'), b = $('world-b');
+  [a.value,b.value] = [b.value,a.value];
+  render($('world-year').value);
 };
 addEventListener('hashchange',switchView);
 switchView();

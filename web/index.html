@@ -3,32 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#152d47">
+  <meta name="theme-color" content="#111738">
   <link rel="icon" type="image/svg+xml" href="./phone.svg">
   <meta name="description" content="Compare internet, 5G and mobile coverage in two Canadian communities. See provincial plan prices, the providers behind them and which towns the CRTC surveyed.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; img-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-src 'self'">
   <title>Telecom Pulse · Canadian Internet Coverage and Plan Prices · CoolCode</title>
-  <link rel="stylesheet" href="./style.css?v=7">
-  <script type="module" src="./world.mjs"></script>
-  <script type="module" src="./app.mjs?v=6"></script>
+  <link rel="stylesheet" href="./style.css?v=8">
+  <script type="module" src="./world.mjs?v=2"></script>
+  <script type="module" src="./app.mjs?v=7"></script>
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 <link rel="canonical" href="https://coolcode.ca/telecompulse/">
 </head>
-<body data-tool-id="telecompulse">
-<header><div class="wrap mast"><a href="../">CoolCode.ca</a><a href="./areas/">All coverage histories →</a></div></header>
-<section class="hero"><div class="wrap">
-  <div class="identity"><img src="./phone.svg" alt="" width="88" height="88"><div>
-    <small>Internet and mobile service</small>
-    <h1>Telecom Pulse</h1>
-  </div></div>
-  <p>Where can you get faster internet, and what does it cost? Compare Canadian communities or explore internet use worldwide.</p>
-</div></section>
-<main class="wrap">
-  <nav class="tabs" aria-label="Coverage and use">
-    <a href="#local" id="local-link" aria-current="page">Canadian coverage &amp; prices</a>
-    <a href="#world" id="world-link">World comparisons</a>
-  </nav>
+<body data-tool-id="telecompulse" data-no-coolcode-discovery>
+<a href="#workspace" class="skip">Skip to comparisons</a>
+<header class="hero">
+  <div class="wrap">
+    <div class="identity"><img src="./phone.svg" alt="" width="30" height="30"> Internet &amp; mobile <span> / </span> <a href="/">CoolCode.ca</a></div>
+    <h1>Telecom <span>Pulse</span></h1>
+    <p>Compare local coverage and regional plan prices across Canada. See what two offers really cost.</p>
+    <nav class="tabs" aria-label="Coverage and use">
+      <a href="#local" id="local-link" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-3m5 3v-7m5 7V9m5 11V4" stroke-width="3"/></svg>Canada</a>
+      <a href="#world" id="world-link">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg>World</a>
+      <a href="#quotes" id="quotes-link">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 7h6M9 12h1m4 0h1M9 17h1m4 0h1"/></svg>My quotes</a>
+      <a href="./areas/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>All areas</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="workspace">
   <section id="international" class="panel" aria-labelledby="international-title" hidden>
+    <p class="eyebrow">World comparisons</p>
     <h2 id="international-title">How connected are people around the world?</h2>
     <p class="muted">Compare two economies or regions. Regional totals can include the countries you choose.</p>
     <div class="controls">
@@ -40,6 +47,7 @@
       <label class="wide">First place<select id="world-a" disabled></select></label>
       <label class="wide">Compare with<select id="world-b" disabled></select></label>
     </div>
+    <button type="button" id="world-swap" class="secondary" disabled>⇄ Swap places</button>
     <p id="definition" class="muted"></p>
     <p id="world-status" role="status"></p>
     <div id="world-results" hidden>
@@ -64,37 +72,58 @@
   </section>
   <div id="domestic">
 
-  <article aria-labelledby="location-title" class="panel">
-    <h2 id="location-title">Choose two places to compare</h2>
-    <div class="examples">
-      <a href="?province=NS&amp;area=1209034-rural&amp;other=NS&amp;compare=1209034-large&amp;metric=gigabit">Rural and urban Halifax<small>Compare gigabit availability</small></a>
-      <a href="?province=BC&amp;area=5915001-large&amp;other=NS&amp;compare=1209034-large&amp;metric=nr&amp;service=Mobile">Langley and Halifax<small>Follow 5G coverage on two coasts</small></a>
-      <a href="?example=oxford">Oxford, Nova Scotia<small>Investigate a gap in the records</small></a>
+  <article aria-labelledby="location-title" id="locations">
+    <div class="toolbar">
+      <h2 id="location-title">Compare communities</h2>
+      <div class="actions">
+        <button id="swap" class="secondary" type="button" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h17l-4-4M21 17H4l4 4"/></svg>Swap areas</button>
+        <button id="copy" type="button" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-3 7-2 2a4.25 4.25 0 0 1-6-6l4-4a4.25 4.25 0 0 1 6 0m0-2 2-2a4.25 4.25 0 1 1 6 6l-4 4a4.25 4.25 0 0 1-6 0"/></svg><span>Copy link</span></button>
+      </div>
     </div>
-    <div class="pair">
-    <section class="area"><h3>First area</h3>
-    <div class="controls">
-      <label>Province or territory<select id="province" disabled></select></label>
-      <label>Find a subdivision<input id="search" type="search" placeholder="Try Langley or Halifax" disabled></label>
-      <label class="wide">Census subdivision and area<select id="place" disabled></select></label>
+    <p id="share-status" class="small" role="status"></p>
+    <div class="presets" role="group" aria-label="Quick comparisons for coverage and prices">
+      <button type="button" data-metric="fixed" data-plan="50/10 Mbps" disabled>50/10 Mbps</button>
+      <button type="button" data-metric="100plus" data-plan="100/15 Mbps" title="100 Mbps or faster coverage and 100/15 Mbps plan prices" disabled>100/15 Mbps</button>
+      <button type="button" data-metric="nr" data-plan="20GB" data-speed="5G" disabled>5G · 20 GB</button>
+      <button type="button" data-metric="lte" data-plan="20GB" data-speed="LTE" disabled>LTE · 20 GB</button>
+      <a href="#coverage-title">More speeds</a>
+      <a href="#pricing-title">More plans</a>
     </div>
-    </section>
-    <section class="area"><h3>Compare with</h3><div class="controls">
-    <label>Second province or territory<select id="other"></select></label>
-    <label>Search second area<input id="search-other" type="search" placeholder="Name or census code"></label>
-    <label class="wide">Second subdivision and area<select id="compare"></select></label></div>
-    </section></div>
-    <p id="other-status" role="status" class="small"></p>
-    <p class="scope-guide"><strong>Coverage</strong> follows the selected local areas. <strong>Prices</strong> are regional survey averages. You can see the towns, providers and offers behind each average below.</p>
-    <p><a id="share">Link to this comparison</a> · <a href="#quotes">Compare my quotes ↓</a></p>
-    <p class="status" id="status" role="status">Loading the latest data snapshot…</p>
+    <div id="stats">
+      <section class="area panel" aria-labelledby="area-a">
+        <div class="stat" id="stat-a"><h3 id="area-a">First area</h3></div>
+        <div class="editor" id="editor-a">
+        <p class="editor-name">Area A</p>
+        <div class="controls">
+          <label>Province or territory<select id="province" disabled></select></label>
+          <label>Find a subdivision<input id="search" type="search" placeholder="Name or code" disabled></label>
+          <label class="wide">Census subdivision and area<select id="place" disabled></select></label>
+        </div>
+        <p id="status" role="status" class="small muted">Loading coverage areas…</p>
+        </div>
+      </section>
+      <section class="area panel" aria-labelledby="area-b">
+        <div class="stat" id="stat-b"><h3 id="area-b">Second area</h3></div>
+        <div class="editor" id="editor-b">
+        <p class="editor-name">Area B</p>
+        <div class="controls">
+          <label>Province or territory<select id="other" disabled></select></label>
+          <label>Find a subdivision<input id="search-other" type="search" placeholder="Name or code" disabled></label>
+          <label class="wide">Census subdivision and area<select id="compare" disabled></select></label>
+        </div>
+        <p id="other-status" role="status" class="small muted"></p>
+        </div>
+      </section>
+    </div>
+    <p class="scope-guide"><strong>Coverage</strong> is local. <strong>Prices</strong> are regional survey averages in CAD. Check the surveyed towns before comparing an offer. <a id="share">Link to this comparison</a></p>
   </article>
   <section id="results" aria-label="Coverage and pricing evidence" hidden>
-    <div class="stats" id="stats"></div>
-    <nav class="jump"><a href="#coverage-title">Compare local coverage ↓</a> · <a href="#pricing-title">Compare regional prices and see surveyed towns ↓</a></nav>
+    <nav class="jump" aria-label="Comparison details"><a href="#coverage-title">Coverage history</a><a href="#pricing-title">Prices &amp; providers</a><a href="#quotes">Compare my quotes</a><a href="#regional">Canada ranking</a><a href="#evidence">Download CSV</a></nav>
     <div class="grid">
       <section class="panel" aria-labelledby="coverage-title">
-        <h2 id="coverage-title">Network availability</h2>
+        <p class="eyebrow">Local coverage</p><h2 id="coverage-title">Network availability</h2>
         <p id="coverage-scope" class="muted"></p>
         <label>Availability measure<select id="metric">
           </select></label>
@@ -109,7 +138,7 @@
         <p><a id="local-history">All areas in the first subdivision</a> · <a id="census">Look up both subdivision codes in Census Lens</a></p><p class="small muted">Census Lens uses whole 2021 subdivisions. Verify names and boundaries, which can change across releases.</p><a id="availability-download" href="https://open.canada.ca/data/en/dataset/bd41f23a-6dbc-45ee-9419-422153aff567">CRTC coverage data</a>
       </section>
       <section class="panel" aria-labelledby="pricing-title">
-        <h2 id="pricing-title">Regional plan prices</h2>
+        <p class="eyebrow">CRTC survey</p><h2 id="pricing-title">Regional plan prices</h2>
         <p class="muted" id="pricing-scope"></p>
         <div class="controls">
           <label>Service<select id="service"><option>Internet</option><option>Mobile</option></select></label>
@@ -135,7 +164,7 @@
       </section>
     </div>
     <section id="quotes" class="panel" aria-labelledby="quote-title">
-      <h2 id="quote-title">Which offer costs less after the promotion?</h2>
+      <p class="eyebrow">Private quote comparison</p><h2 id="quote-title">Which offer costs less after the promotion?</h2>
       <p>Enter pre-tax prices in CAD. Add fees only if charged separately. Leave unused fields blank.</p>
       <div class="quote-actions">
         <label>Compare over<select id="quote-term"><option value="12">12 months</option><option value="24">24 months</option></select></label>
@@ -160,6 +189,15 @@
       <div role="status" aria-atomic="true">
         <div class="bills"><div id="bill-A"></div><div id="bill-B"></div></div>
       </div>
+      <section id="schedule" hidden aria-labelledby="schedule-title">
+        <h3 id="schedule-title">How do costs change over time?</h3>
+        <p class="small">Compare cumulative charges through any month, including one-time fees and credits. Early cancellation fees are excluded. The bars scale to the larger total.</p>
+        <label for="month">Months of service <output id="month-number" for="month"></output></label>
+        <input type="range" id="month" min="1" max="24" value="12">
+        <div class="running-cost"><b>Offer A</b><progress id="cost-a" aria-label="Offer A cumulative charges"></progress><strong id="total-a"></strong></div>
+        <div class="running-cost"><b>Offer B</b><progress id="cost-b" aria-label="Offer B cumulative charges"></progress><strong id="total-b"></strong></div>
+        <p id="month-gap" role="status"></p>
+      </section>
       <details class="quote-work"><summary>How the totals work</summary>
         <p>Multiply each rate by the months it applies, add recurring fees for every month and include setup once. Subtract any credit applied to your first bill. Divide the total by the number of months for the monthly average. Savings use totals before rounding.</p>
         <p>Example A costs 6 × $50 + 6 × $70 + $60 setup, or $780 in year one. That averages $65 a month. A flat $66 offer costs $12 more that year, but saves $36 over two years.</p>
@@ -172,17 +210,26 @@
       <p class="small muted">Your prices stay in this tab unless you download them. The shared link and public CSV exclude your quotes.</p>
       <a id="quote-issues" target="_blank" rel="noopener noreferrer"></a>
     </section>
-    <section class="panel">
-      <h2>What did the same plan cost across Canada?</h2>
+    <section class="panel" id="regional">
+      <p class="eyebrow">Canada ranking</p><h2>What did the same plan cost across Canada?</h2>
       <label>Survey year for regional comparison<select id="rank-year"></select></label>
       <p id="rank-scope"></p><div id="ranking"></div>
       <p class="small muted">Bars start at zero and scale to the largest reported average. Missing regions have no matching published average. Prices are historical survey figures and may differ from offers at your address.</p>
+    </section>
+    <section class="panel">
+      <h2>Try another comparison</h2>
+      <p class="small muted">Examples open in a new tab when you have entered quotes.</p>
+    <div class="examples">
+      <a rel="noopener" href="?province=NS&amp;area=1209034-rural&amp;other=NS&amp;compare=1209034-large&amp;metric=gigabit">Rural and urban Halifax<small>Compare gigabit availability</small></a>
+      <a rel="noopener" href="?province=BC&amp;area=5915001-large&amp;other=NS&amp;compare=1209034-large&amp;metric=nr&amp;service=Mobile">Langley and Halifax<small>Follow 5G coverage on two coasts</small></a>
+      <a rel="noopener" href="?example=oxford">Oxford, Nova Scotia<small>Investigate a gap in the records</small></a>
+    </div>
     </section>
     <section class="panel related"><h2>Follow the records</h2>
       <p><a href="/broadbandatlas/">Explore broadband geography</a> · <a href="/connections/internet-providers/">Compare providers, complaints and plan costs</a> · <a href="/plancost/">Calculate a plan’s full cost</a> · <a href="/spectrum-explorer/">Explore spectrum allocations</a></p>
       <p class="small muted">Coverage estimates cannot establish actual speeds, provider quality or individual plan eligibility.</p>
     </section>
-    <section class="panel source">
+    <section class="panel source" id="evidence">
       <div>
         <h2>Use the evidence</h2>
         <p class="muted">The CSV includes both local coverage histories, both regional price histories and the Canadian average for the first survey market. Each series keeps its own dates and missing values.</p>
@@ -193,6 +240,7 @@
   </div>
   <noscript>Enable JavaScript to explore the published data snapshot.</noscript>
 </main>
-<footer><div class="wrap foot"><span id="build-date">CRTC Communications Market Reports</span><a href="https://crtc.gc.ca/eng/publications/reports/PolicyMonitoring/fac.htm">Coverage methodology</a><a href="https://crtc.gc.ca/eng/publications/reports/PolicyMonitoring/comm.htm">Survey methodology</a><a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence</a><a href="./data/missing-province.json">Excluded rows with missing province labels</a><a href="../broadbandatlas/">Broadband Atlas</a><a href="https://github.com/jsdyer/telecompulse">Source code</a> <a href="https://coolcode.ca/report/?tool=telecompulse" referrerpolicy="no-referrer">Report an issue</a></div></footer>
+<footer><div class="wrap"><p data-coolcode-commitments>No CoolCode account · No ads · <a href="/about/#our-commitments">How CoolCode works</a></p>
+<div class="foot"><span id="build-date" data-coolcode-data-date>CRTC Communications Market Reports</span><a href="https://crtc.gc.ca/eng/publications/reports/PolicyMonitoring/fac.htm">Coverage methodology</a><a href="https://crtc.gc.ca/eng/publications/reports/PolicyMonitoring/comm.htm">Survey methodology</a><a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence</a><a href="./data/missing-province.json">Excluded rows with missing province labels</a><a href="../broadbandatlas/">Broadband Atlas</a><a href="https://github.com/jsdyer/telecompulse">Source code</a> <a href="https://coolcode.ca/report/?tool=telecompulse" referrerpolicy="no-referrer">Report an issue</a></div></div></footer>
 </body>
 </html>

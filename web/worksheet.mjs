@@ -60,14 +60,45 @@ function result(side,months) {
 
 function verdict(pair,term) {
   const difference=cost(pair[0],term).total-cost(pair[1],term).total;
-  return difference===0?'Both cost the same over '+term+' months.':
-    'Offer '+(difference<0?'A':'B')+' saves '+dollars(Math.abs(difference))+' over '+term+' months.';
+  return difference===0?'Both cost the same over '+term+(term===1?' month.':' months.'):
+    'Offer '+(difference<0?'A':'B')+' saves '+dollars(Math.abs(difference))+' over '+term+(term===1?' month.':' months.');
+}
+
+// Recalculate from the original terms and integer cents for every horizon.
+// Never extrapolate a rounded monthly average past the end of a promotion.
+function schedule(pair) {
+  const slider = byId('month');
+  const complete = pair.every(Boolean);
+  byId('schedule').hidden = !complete;
+  slider.oninput = null;
+  if (!complete) return;
+  const inspect = () => {
+    const months = Number(slider.value);
+    const totals = pair.map(offer => cost(offer, months).total);
+    const scale = Math.max(...totals, 1);
+    byId('month-number').textContent = months;
+    for (const [i, side] of ['a', 'b'].entries()) {
+      const bar = byId('cost-' + side);
+      // A credit can exceed the bill. Keep exact amounts, omit both bars.
+      bar.hidden = totals.some(value => value < 0);
+      bar.max = scale;
+      bar.value = Math.max(0, totals[i]);
+      bar.setAttribute('aria-valuetext', dollars(totals[i]));
+      byId('total-' + side).textContent = dollars(totals[i]);
+    }
+    byId('month-gap').textContent = verdict(pair, months);
+  };
+  slider.oninput = inspect;
+  inspect();
 }
 
 function update() {
   const term=Number(byId('quote-term').value);
   const pair=sides.map(s=>result(s,term));
   const complete=pair.every(Boolean);
+  schedule(pair);
+  const filled = !!sheet.querySelector('input[type="text"]:not(:placeholder-shown)');
+  for (const example of document.querySelectorAll('.examples a')) example.target = filled ? '_blank' : '_self';
   byId('quote-winner').hidden=!complete;
   byId('quote-winner').textContent=complete?verdict(pair,term)+' '+verdict(pair,term===12?24:12):'';
   transfer=complete?planFile(pair,term):null;
@@ -116,10 +147,12 @@ function fill(sample) {
     byId('match-'+s).checked=!!sample && !byId('match-'+s).disabled;
     if (byId('match-'+s).checked) sampleMatches.add(s);
   }
-  byId('quote-term').value='12';
+  byId('quote-term').value=byId('month').value='12';
   update();
 }
 sheet.addEventListener('input',event=>{
+  if (event.target.id === 'month') return;
+  if (event.target.id === 'quote-term') byId('month').value = event.target.value;
   const side=event.target.dataset.side;
   if (side) {
     // The demo assumes a matching tier. Real prices need an explicit match.

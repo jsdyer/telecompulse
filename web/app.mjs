@@ -1,4 +1,4 @@
-import {setSurvey} from './worksheet.mjs';
+import {setSurvey} from './worksheet.mjs?v=2';
 import {areaID,nameOf,fold,coverageFor,pair,markets,chart,locality,defaultMarket,marketLabel,priceHistory,offersFor} from './compare.mjs?v=5';
 const $ = id => document.getElementById(id);
 const counts = new Intl.NumberFormat('en-CA', { maximumFractionDigits: 2 });
@@ -11,6 +11,26 @@ let second=null,otherPlaces=[],otherVersion=0,opening=true;
 function choose(id,value) {
   if ([...$(id).options].some(o=>o.value===value)) $(id).value=value;
 }
+const shortcuts = [...document.querySelectorAll('[data-metric]')];
+
+function enablePair() {
+  const ready = !!place && !!second;
+  $('copy').disabled = $('swap').disabled = !ready;
+  if (!ready) $('share').removeAttribute('href');
+  $('share-status').textContent = '';
+  for (const button of shortcuts) button.disabled = !place;
+}
+
+function resetCard(key, title) {
+  const head = node('h3', title);
+  head.id = 'area-' + key;
+  $('stat-' + key).replaceChildren(head);
+  $('editor-' + key).querySelector('.editor-name').textContent = 'Area ' + key.toUpperCase();
+  enablePair();
+}
+
+const matchCount = count => counts.format(count) + (count === 1 ? ' area' : ' areas') + ' found';
+
 function updateOther(wanted) {
   const term=fold($('search-other').value);
   const matches=otherPlaces.filter(p=>fold(nameOf(p)).includes(term));
@@ -19,22 +39,24 @@ function updateOther(wanted) {
   choose('compare',typeof wanted==='string'?wanted:previous);
   $('compare').disabled=!matches.length;
   second=matches.find(p=>areaID(p)===$('compare').value)||null;
-  $('other-status').textContent=second?'':'No second area matches. Try a different name or code.';
+  $('other-status').textContent=second?matchCount(matches.length):'No second area matches. Try a different name or code.';
+  if (!second) resetCard('b', 'Choose a second area');
   if(place)updatePriceChoices();
+  else if (second) resetCard('b',locality(second));
 }
 async function loadOther(wanted) {
   const version=++otherVersion,province=$('other').value;
-  second=null;otherPlaces=[];$('compare').replaceChildren();$('compare').disabled=true;
+  second=null;resetCard('b','Second area');otherPlaces=[];$('compare').replaceChildren();$('compare').disabled=true;
   $('search-other').disabled=true;$('other-status').textContent='Loading the second area…';render();
   try {
     if(!provinceCache.has(province))provinceCache.set(province,await data(province));
     if(version!==otherVersion)return;
     otherPlaces=provinceCache.get(province);
     $('search-other').disabled=false;
-    $('search-other').value=typeof wanted==='string'?wanted.split('-')[0]:'';
+    $('search-other').value='';
     updateOther(wanted);
     if(typeof wanted==='string'&&second&&areaID(second)!==wanted){
-      second=null;$('compare').value='';$('other-status').textContent='The linked second area was unavailable. Choose another.';render();
+      second=null;resetCard('b','Second area unavailable');$('compare').value='';$('other-status').textContent='The linked second area was unavailable. Choose another.';render();
     }
   } catch(error) {
     if(version===otherVersion)$('other-status').textContent='Could not load this comparison. Choose another region or reload.';
@@ -68,36 +90,42 @@ function status(message, error = false) {
   $('status').classList.toggle('error', error);
 }
 
-function updatePlaces() {
+function refreshFirstList(previous) {
   const term = fold($('search').value);
-  const previous = $('place').value;
+
   const options = places.map((p,index)=>({index,label:nameOf(p)}));
   const matched = options.filter(item => fold(item.label).includes(term));
   $('place').replaceChildren(...matched.map(item => option(String(item.index), item.label)));
   if (matched.some(item => String(item.index) === previous)) $('place').value = previous;
   $('place').disabled = !matched.length;
-  if (!matched.length) {
+  return matched.length;
+}
+
+function updatePlaces() {
+  const count = refreshFirstList($('place').value);
+  if (!count) {
     $('place').append(option('', 'No matching area'));
     place = null;
-    $('share').removeAttribute('href');
+    resetCard('a', 'Choose a first area');
     $('results').hidden = true;
     status('No areas match that search. Try a shorter subdivision name or code.');
     return;
   }
-  status(`${counts.format(matched.length)} coverage areas. Each census subdivision can contain several area types.`);
-  if(opening&&query.has('area')) {
-    const match=places.findIndex(p=>areaID(p)===query.get('area'));
+  status(matchCount(count));
+  const wanted = opening && (query.get('area') || (startOxford ? '1211012-rural' : $('province').value==='BC' ? '5915001-large' : null));
+  if(wanted) {
+    const match=places.findIndex(p=>areaID(p)===wanted);
     if(match<0){place=null;$('place').value='';$('results').hidden=true;status('This linked area is unavailable. Search for another subdivision.',true);return;}
     $('place').value=String(match);
   }
   pickPlace();
 }
 
-async function selectProvince(oxford = false) {
+async function selectProvince() {
   const request = ++generation;
   const province = $('province').value;
   place = null;
-  $('share').removeAttribute('href');
+  resetCard('a', 'First area');
   $('results').hidden = true;
   $('search').disabled = true;
   $('place').disabled = true;
@@ -108,8 +136,7 @@ async function selectProvince(oxford = false) {
     if (request !== generation) return;
     places = provinceCache.get(province);
     $('search').disabled = false;
-    $('search').value = oxford === true ? '1211012' : ({ BC: 'Langley', NS: 'Halifax' })[province] ?? '';
-    if(opening&&query.has('area'))$('search').value=query.get('area').split('-')[0];
+    $('search').value = '';
     updatePlaces();
   } catch {
     if (request !== generation) return;
@@ -125,26 +152,26 @@ function pickPlace() {
   updatePriceChoices();
 }
 
-function updatePriceChoices() {
+function updatePriceChoices(preset) {
   const service = $('service').value;
   const series = baskets(service);
   const plans = [...new Set(series.map(row => row[3]))].sort(collator.compare);
-  const current = $('plan').value;
+  const current = preset?.plan ?? $('plan').value;
   const preferred = service === 'Mobile' ? '20GB' : '50/10 Mbps';
   $('plan').replaceChildren(...plans.map(plan => option(plan, plan)));
   $('plan').disabled = !plans.length;
   if (plans.includes(current)) $('plan').value = current;
   else if (plans.includes(preferred)) $('plan').value = preferred;
   if(opening)choose('plan',query.get('plan'));
-  updateSpeedChoices(series);
+  updateSpeedChoices(series, preset?.speed);
 }
 
-function updateSpeedChoices(filtered) {
+function updateSpeedChoices(filtered, selected) {
   const service = $('service').value;
   const plan = $('plan').value;
   const series = filtered ?? baskets(service);
   const tiers = [...new Set(series.filter(row => row[3] === plan).map(row => row[4]))].sort(collator.compare);
-  const speed = $('speed').value;
+  const speed = selected ?? $('speed').value;
   $('speed-field').hidden = service !== 'Mobile';
   $('speed').disabled = !tiers.length;
   $('speed').replaceChildren(...tiers.map(tier => option(tier, tier || 'Unspecified')));
@@ -167,7 +194,8 @@ function linkSelection() {
   for(const id of ['metric','service','market','plan','speed','rank-year','report-year'])if($(id).value)q.set(id,$(id).value);
   if($('zoom').checked)q.set('zoom','1');
   if($('report-details').open)q.set('offers','1');
-  if(second)$('share').href='?'+q;else $('share').removeAttribute('href');
+  enablePair();
+  if(second)$('share').href='?'+q;
   const available=histories.includes(place[1]);
   $('local-history').href='./areas/'+$('province').value.toLowerCase()+'/'+(available?place[1]+'/':'');
   $('local-history').textContent=available?'All areas in the first subdivision':'Browse this province or territory';
@@ -185,6 +213,8 @@ function rankPrices() {
     const row=node('div'),bar=node('progress');
     const label=manifest.provinces[code]||code;
     if(code==='Canada')row.className='national';
+    else if(code===$('province').value)row.className='first';
+    else if(second && peerMarket()===market && code===$('other').value)row.className='second';
     bar.max=max;bar.value=value;bar.setAttribute('aria-label',label+' '+dollars.format(value));
     const markers=[code===$('province').value?'first':'',second&&peerMarket()===market&&code===$('other').value?'second':''].filter(Boolean);
     row.append(node('span',label+(markers.length?' · '+markers.join(' and ')+' area':'')),bar,node('strong',dollars.format(value)));
@@ -280,7 +310,8 @@ async function showReports() {
       const towns=[...new Set(summary.map(r=>r[4]))].sort(collator.compare);
       const cards=$('stats').querySelectorAll('.stat');
       for(const card of (regions.length===1?[...cards]:[cards[i]])){
-        card.querySelector('.towns').textContent='Survey locations · '+(towns.length<=3?towns.join(', '):towns.length+' communities');
+        const line=card.querySelector('.towns');
+        if (line) line.textContent='Survey locations · '+(towns.length<=3?towns.join(', '):towns.length+' communities');
       }
     }
     sample.append(line);
@@ -378,19 +409,114 @@ function render() {
   rankPrices();
   const lastPrice=(pricing.regions.length===2 && pricing.common) || pricing.rows.findLast(r=>r.a!=null || (pricing.regions.length===2 && r.b!=null));
   $('stats').dataset.priceYear=lastPrice?.year || '';
-  $('stats').replaceChildren(...[place,second].filter(Boolean).map((area,i)=>{
-    const stat=node('div');stat.className='stat';
-    const latest=common?(i?other:coverage).find(r=>r.year===common.year):(i?other:coverage).findLast(r=>r.rate!=null);
-    stat.append(node('h3',locality(area)+' · '+(i?$('other'):$('province')).value),node('span',area[2]+(area[3]?' · reserve area':'')));
-    const local=node('p'),regional=node('p');regional.className='region';
-    local.append(node('strong',latest?percent.format(latest.rate):'—'),node('span',' '+$('metric').selectedOptions[0].textContent+' coverage'+(latest?' · '+latest.year:'')));
-    const peer=i && pricing.regions.length===2;
-    const region=pricing.regions[peer?1:0];
-    regional.append(node('strong',priced(peer?lastPrice?.b:lastPrice?.a)),node('span',' per month · '+regionLabel(region)+' survey · '+pricePlan+(lastPrice?' · '+lastPrice.year:'')));
-    const towns=node('small');towns.className='towns';
-    stat.append(local,regional,towns);return stat;
-  }));
+  for (const button of shortcuts) {
+    const {metric, plan, speed = ''} = button.dataset;
+    button.setAttribute('aria-pressed', String(metric === $('metric').value && plan === $('plan').value && speed === $('speed').value));
+  }
+
+  for (const [i, area] of [place, second].entries()) {
+    if (!area) continue;
+    const key = i ? 'b' : 'a';
+    const stat = $('stat-' + key);
+    const data = i ? other : coverage;
+    const latest = common ? data.find(r => r.year === common.year) : data.findLast(r => r.rate != null);
+    const head = node('h3', locality(area) + ' · ' + (i ? $('other') : $('province')).value);
+    head.id = 'area-' + key;
+    const areaType = node('p', area[2] + (area[3] ? ' · reserve area' : ''));
+    const values = node('div');
+    values.className = 'readings';
+    const local = node('div'), regional = node('div');
+    const number = node('strong', latest ? percent.format(latest.rate) : '—');
+    number.prepend(gauge(latest?.rate));
+    local.append(node('b', 'Local coverage' + (latest ? ' · ' + latest.year : '')), number,
+      node('span', $('metric').selectedOptions[0].textContent));
+    const peer = i && pricing.regions.length === 2;
+    const region = pricing.regions[peer ? 1 : 0];
+    const amount = peer ? lastPrice?.b : lastPrice?.a;
+    const price = node('strong', priced(amount));
+    if (amount != null) price.append(node('small', '/mo'));
+    regional.append(node('b', 'Regional price' + (lastPrice ? ' · ' + lastPrice.year : '')), price,
+      node('span', pricePlan + ' · ' + region.code + ' ' + marketLabel(region.market)));
+    values.append(local, regional);
+    const towns = node('small');
+    towns.className = 'towns';
+    const edit = node('a', 'Change area');
+    edit.className = 'edit';
+    edit.href = '#editor-' + key;
+    edit.setAttribute('aria-label', 'Change ' + locality(area));
+    $('editor-' + key).querySelector('.editor-name').textContent = 'Area ' + key.toUpperCase() + ' · ' + locality(area);
+    stat.replaceChildren(head, areaType, values, towns, edit);
+  }
 }
+
+function gauge(rate) {
+  const icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  icon.setAttribute('aria-hidden', 'true');
+  icon.setAttribute('viewBox', '0 0 40 40');
+  const arc = document.createElementNS(icon.namespaceURI, 'circle');
+  arc.setAttribute('cx', '20');
+  arc.setAttribute('cy', '20');
+  arc.setAttribute('r', '16');
+  arc.setAttribute('pathLength', '100');
+  icon.append(arc.cloneNode());
+  if (rate > 0) {
+    arc.setAttribute('stroke-dasharray', Math.min(100, rate * 100) + ' 100');
+    icon.append(arc);
+  }
+  const bars = document.createElementNS(icon.namespaceURI, 'path');
+  bars.setAttribute('d', 'M14 25v-2m6 2v-7m6 7V13');
+  bars.setAttribute('stroke-width', '3');
+  bars.setAttribute('stroke-linecap', 'round');
+  icon.append(bars);
+  return icon;
+}
+
+// Swap the actual areas and their survey markets. Reuse loaded rows, so a
+// reversal never requests another file or sends the quote fields anywhere.
+$('swap').onclick = () => {
+  if (!place || !second) return;
+  const left = areaID(place);
+  const firstMarket = $('market').value, secondMarket = peerMarket();
+  const peerMode = $('peer-market').value;
+  const exchange = (a,b) => { [$(a).value,$(b).value] = [$(b).value,$(a).value]; };
+  exchange('province', 'other');
+  exchange('search', 'search-other');
+  [places, otherPlaces] = [otherPlaces, places];
+  [place, second] = [second, place];
+  $('market').value = secondMarket;
+  if (peerMode !== 'same') {
+    $('peer-market').value = peerMode === 'auto' && firstMarket === defaultMarket(second) ? 'auto' : firstMarket;
+  }
+  status(matchCount(refreshFirstList(String(places.indexOf(place)))));
+  updateOther(left);
+  $('share-status').textContent = 'Areas swapped. The national comparison now follows the first market.';
+};
+
+$('copy').onclick = async () => {
+  const link = $('share');
+  if (!link.hasAttribute('href')) return;
+  try {
+    await navigator.clipboard.writeText(link.href);
+    $('share-status').textContent = 'Comparison link copied. Private quotes stay in this tab.';
+  } catch {
+    link.focus();
+    $('share-status').textContent = 'Use “Link to this comparison” to open or copy the public link.';
+  }
+};
+
+for (const button of shortcuts) button.onclick = () => {
+  const {metric, plan, speed = ''} = button.dataset;
+  const service = speed ? 'Mobile' : 'Internet';
+  const rows = baskets(service);
+  if (!rows.some(row => row[3] === plan && row[4] === speed)) {
+    $('share-status').textContent = 'This plan has no prices in the selected markets. Try another market.';
+    return;
+  }
+  $('metric').value = metric;
+  $('service').value = service;
+  $('report-year').value = $('rank-year').value = '';
+  updatePriceChoices({plan, speed});
+};
 
 function csv(value) {
   return '"' + String(value ?? '').replaceAll('"', '""') + '"';
@@ -455,14 +581,15 @@ try {
   $('zoom').checked=query.get('zoom')==='1';
   $('report-details').open=query.get('offers')==='1';
   if (startOxford) $('metric').value = 'gigabit';
-  $('province').disabled = false;
+  $('province').disabled = $('other').disabled = false;
   $('build-date').textContent = `CRTC Communications Market Reports · snapshot built ${manifest.built.slice(0, 10)}`;
   $('availability-download').href = manifest.availability;
   $('quote-source').href = $('pricing-download').href = manifest.pricing;
-  await Promise.all([selectProvince(startOxford),loadOther(query.get('compare')||'1209034-large')]);
+  await Promise.all([selectProvince(),loadOther(query.get('compare')||'1209034-large')]);
   updatePriceChoices();
   opening=false;
-  if(location.hash==='#quotes')$('quotes').scrollIntoView();
+  const target = $(location.hash.slice(1));
+  if (target && $('results').contains(target)) target.scrollIntoView();
 } catch {
   status('The snapshot could not be loaded. Retry later or use the official sources below.', true);
 }

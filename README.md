@@ -8,11 +8,19 @@ Compare Langley Township with Halifax. Zoom in to see small coverage differences
 
 [Open the Oxford coverage and price example](https://coolcode.ca/telecompulse/?example=oxford).
 
+## Quick comparisons
+
+Choose a broadband or mobile shortcut to update both coverage and plan prices. The 100/15 Mbps shortcut uses the CRTC’s 100 Mbps or faster coverage measure. The 5G and LTE shortcuts use a 20 GB price plan. See each card for the exact coverage measure, regional survey, year and surveyed towns. Use **More speeds** or **More plans** to change them independently.
+
+Search by name or census code within a province, then select the area type you need. **Swap areas** keeps each place’s survey market and changes which market supplies the Canada comparison. **Copy link** shares only the public comparison. If clipboard access is unavailable, use **Link to this comparison**. The area directory also supports name and code searches.
+
 ## Compare quotes privately
 
 [Try the 2025 urban 50/10 Mbps example](https://coolcode.ca/telecompulse/?province=BC&area=5915001-large&other=NS&compare=1209034-large&market=Urban&plan=50%2F10+Mbps&report-year=2025#quotes). Choose **Try two example offers**. A charges $50 for six months, then $70 from month seven, plus $60 setup. B charges a flat $66. The first year costs $780 ($65 per month) for A and $792 for B. After two years A costs $1,620 and B costs $1,584. B saves $36 over that longer period.
 
 Enter one or two real quotes in Canadian dollars before sales tax. Use a decimal point and up to two digits for cents. Add ongoing fees only when they are separate from the monthly rate. Include one-time charges and an eligible first-bill credit once. Longer promotions apply only up to the chosen term. Savings compare totals in cents. A credit greater than the charges can produce a negative result. Check contract limits and refund terms.
+
+After entering both offers, move the slider to compare total charges through any month from 1 to 24. The slider keeps the selected 12- or 24-month export term intact. In the example, Offer A costs less at month 12, the totals tie at month 15 and Offer B costs less at month 16. Check early cancellation charges separately.
 
 Only tick an offer matching the displayed service, plan and mobile speed when applicable. Changing any of those clears the match. Missing averages and pooled mobile “Lowest price” rows cannot supply a same-tier comparison. Compare the service portion before extra fees or credits with the CRTC survey. In the example, A’s first-year service averages $60 monthly. This is $0.20 above the 2025 urban BC average of $59.80 from Victoria, even though the coverage selection is Langley Township. The survey can exclude discounts and cannot establish the price at a specific address.
 
@@ -80,5 +88,7 @@ This is an interim mitigation, not a scheduling guarantee: GitHub does not docum
 <!-- /schedule-reliability -->
 
 ## Site identity
+
+The masthead illustration in `web/connections.webp` is decorative. Coverage and prices come from the CRTC tables. DM Sans, Space Grotesk and IBM Plex Mono are served locally with their open font licences in `web/fonts/`.
 
 The masthead and browser tab use `web/phone.svg`, a local copy of the CoolCode directory icon at `assets/browser-icons/telecompulse.svg`. Keep both copies in sync when changing the logo. Rebuild the site to include the shared styles and logo on generated pages.
