@@ -1,4 +1,4 @@
-import {setSurvey} from './worksheet.mjs?v=2';
+import {setSurvey} from './worksheet.mjs?v=3';
 import {areaID,nameOf,fold,coverageFor,pair,markets,chart,locality,defaultMarket,marketLabel,priceHistory,offersFor} from './compare.mjs?v=5';
 const $ = id => document.getElementById(id);
 const counts = new Intl.NumberFormat('en-CA', { maximumFractionDigits: 2 });

@@ -211,6 +211,31 @@ def main():
             expect(page.locator('#quotes-link')).to_have_attribute('aria-current', 'page')
             expect(page.locator('#quotes')).to_be_visible()
             expect(page.locator('#international')).to_be_hidden()
+            page.goto(base)
+            page.set_viewport_size({"width": 320, "height": 860})
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+            page.click("#payphone-quiz")
+            page.wait_for_selector("#options button")
+            assert "#year=2013&mode=homes&from=2013&quiz=10" in page.url
+            assert page.locator("body").get_attribute("data-tool-id") == "lastpayphone"
+            page.locator("#options button").filter(has_text="2024").click()
+            expect(page.locator("#feedback")).to_contain_text("Right!")
+            page.goto(base)
+            page.click("#payphone-story")
+            page.wait_for_selector("#lamps .on")
+            assert page.locator("#lamps .on").count() == 8
+            stamp = page.locator(".lead .eyebrow span").bounding_box()
+            assert stamp["x"] + stamp["width"] <= page.locator(".lead img").bounding_box()["x"]
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+            page.select_option("#to", "2019")
+            expect(page.locator("#mobile-year")).to_contain_text("2019")
+            page.click("#mobile-year")
+            expect(page.locator("#world-year")).to_have_value("2019")
+            expect(page.locator("#indicator")).to_have_value("mobile")
+            page.select_option("#world-year", "2024")
+            page.click("#payphone-year")
+            expect(page.locator("#to")).to_have_value("2024")
+            assert page.locator("#lamps .on").count() == 9
             assert not errors, errors
             browser.close()
     finally:

@@ -1,0 +1,45 @@
+{
+  "checked": "2026-12-24",
+  "period": "2013–2025",
+  "related": [
+    "telecompulse",
+    "Telecom Pulse"
+  ],
+  "presets": [
+    [
+      "Opening example",
+      ""
+    ],
+    [
+      "Try a comparison",
+      "year=2019&mode=count"
+    ],
+    [
+      "Payphones per 10,000 households",
+      "year=2025&mode=homes&from=2013"
+    ],
+    [
+      "Guess the first year below 10",
+      "year=2013&mode=homes&from=2013&quiz=10"
+    ],
+    [
+      "Annual revenue per phone",
+      "year=2025&mode=revenue"
+    ]
+  ],
+  "sources": [
+    {
+      "file": "source.zip",
+      "url": "https://applications.crtc.gc.ca/OpenData/CASP/COMMUNICATION%20MONITORING%20REPORTS/Telecommunications%20Overview/English/open-data-local-ld.zip",
+      "sha256": "563ea8577771edd019a1d1e61f069dce9472a08d2d753fc2b0416354b69120f5"
+    }
+  ],
+  "thresholds": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "interval_ms": 980
+}

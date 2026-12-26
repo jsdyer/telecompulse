@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-CA" data-theme="forest">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="{{DESCRIPTION}}">
+  <title>How many payphones are left in Canada? · CoolCode</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+{{VISIT_COUNTER}}
+</head>
+<body data-tool-id="{{TOOL_ID}}">
+<a class="skip" href="#main">Skip to content</a>
+<header><a href="https://coolcode.ca/"><img src="./icon.svg" alt=""> CoolCode.ca</a><a href="#sources" id="source-link">Sources ↓</a><a href="{{SOURCE_URL}}">Code &amp; guide</a></header>
+<main id="main">
+<div class="lead"><div><p class="eyebrow"><a href="../">Telecom Pulse</a><span>CRTC · 2013–2025</span></p>
+<h1>{{TITLE}}</h1><p class="intro">{{DESCRIPTION}}</p>{{COMMITMENTS}}</div>
+<img src="./icon.svg" alt=""></div>
+<noscript>Enable JavaScript for the interactive version or open the data below.</noscript>
+<p role="status" id="status">Opening the archive…</p>
+<div id="workspace" class="stack" hidden>
+<nav class="routes" aria-label="Payphone measures">
+  <button data-mode="homes">Per 10,000 homes</button>
+  <button data-mode="count">Phone count</button>
+  <button data-mode="revenue">Revenue</button>
+</nav>
+<section id="town" hidden>
+  <div class="streets">
+    <div class="postcard">
+      <div class="skyline">
+        <div><span class="eyebrow" id="sign"></span>
+        <h2><b id="lit"></b> <span id="litLabel">payphones</span></h2>
+        <p>per 10,000 households</p></div>
+      </div>
+      <button id="quick">Quiz me →</button>
+      <div id="lamps" aria-hidden="true"></div>
+      <div class="transport">
+        <button id="run" class="primary">▶ Play</button>
+        <button id="back" aria-label="Previous year">−</button>
+        <input id="scrub" type="range" aria-label="Payphone density year">
+        <button id="ahead" aria-label="Next year">+</button>
+      </div>
+      <p class="small" id="key"></p>
+      <p class="small">Each light represents one payphone at the national rate for large incumbent providers. The CRTC counts phones across Canada without listing their locations.</p>
+    </div>
+    <div class="dial">
+      <div class="spread">
+        <h2 id="thenTitle">Then and now</h2>
+        <button id="challenge">Guess the year</button>
+      </div>
+      <section id="game" aria-label="Guess the year" hidden>
+        <div class="spread"><span id="round" class="eyebrow"></span><b id="score"></b></div>
+        <h3 id="prompt" tabindex="-1"></h3>
+        <div id="options"></div>
+        <p id="feedback" role="status"></p>
+        <div class="spread"><button id="send">Copy question</button><button class="primary" id="next" hidden></button></div>
+      </section>
+      <section id="pair">
+        <div class="years">
+          <label>From<select id="from"></select></label>
+          <button id="swap" aria-label="Swap years">⇄</button>
+          <label>To<select id="to"></select></label>
+        </div>
+        <p id="difference" role="status"></p>
+        <div id="bars"></div>
+        <p id="reach"></p>
+        <button id="sharePair">Copy comparison</button>
+      </section>
+      <span id="copiedTop" role="status"></span>
+      <div class="evidence">
+        <b>How to check</b>
+        <p id="proof"></p>
+        <a id="file">CRTC · LLD7.csv · row 6 in ZIP</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="split switchboard" id="original" hidden><div class="panel stack">
+<div class="spread"><h2 id="wallTitle">100 phones in 2013</h2><span id="era" class="eyebrow">2013</span></div>
+<div id="wall" aria-hidden="true"></div><p id="caption" class="small"></p>
+</div>
+<div class="stack controls">
+<div id="guessbox" class="stack"><p class="eyebrow">Make a call</p><h2 id="question"></h2><div class="flex" id="guesses"></div></div>
+<p id="answer" role="status" class="result"></p>
+<div class="spread"><strong class="big" id="total"></strong><button id="play">▶ Play</button></div>
+<label for="year" id="label"></label>
+<input type="range" id="year" aria-label="Reporting year"><div class="spread small"><span>2013</span><span>2025</span></div>
+<p id="wallProof" class="small"></p><button id="reset">Try the other question</button>
+</div></section>
+<section class="panel"><h2 id="trend"></h2><div id="history" class="history"></div><p class="small">Select a year to see all six figures. Bars start at zero. Revenue is annual, in Canadian dollars of the day.</p></section>
+<section class="panel">
+  <h2 id="snapshot"></h2>
+  <div id="details" class="pair"></div>
+  <p><a id="mobile-year" data-mobile-years="" hidden></a></p>
+  <p class="small">Large incumbent providers · CRTC tables LLD7, rows 5–8 and LLD6, rows 5–6. TTY lets people type over a telephone line.</p>
+</section>
+</div>
+<div class="tools">
+<button id="copy">Copy this view</button><span role="status" id="copied"></span>
+<select id="examples" aria-label="Load another example" hidden></select>
+<a class="btn" href="./series.csv" download="lastpayphone-2026-12-24.csv">All data ↓ CSV</a>
+<a href="/telecompulse/">Try Telecom Pulse →</a></div>
+<details id="sources" open><summary>Where the numbers come from</summary>
+<p>CRTC wireline tables report equipment and revenue for large incumbent providers, 2013–2025. Checked 2026-12-24.</p><p>The CRTC reports payphones per 1,000 households to one decimal place. Multiplying by ten gives the illustrated rate per 10,000 households. The households per phone figure is an approximation from the same rounded rate. The game asks for the first year strictly below each mark in this series. Each right answer earns one point.</p><p>The wall divides each year's count by the 2013 count, or annual revenue per phone by the 2013 amount, then rounds to 100 icons. The same providers’ totals cannot identify surviving booths, locations or service status. Revenue is before expenses. CRTC tables LLD7 and LLD6 report totals and averages separately. TTY means teletype capability. Adapted under the Open Government Licence – Canada.</p><p><a href="https://crtc.gc.ca/eng/publications/reports/PolicyMonitoring/cmrd.htm">CRTC documentation</a> · <a href="https://applications.crtc.gc.ca/OpenData/CASP/COMMUNICATION%20MONITORING%20REPORTS/Telecommunications%20Overview/English/open-data-local-ld.zip">ZIP of CSV</a></p>
+</details>
+<!-- common-use-links -->
+</main>
+<footer><span>By Jeffrey Dyer</span><span>Choices stay in this tab. Shared links include the selected view.</span>{{ISSUE_LINK}}</footer>
+</body></html>

@@ -3,8 +3,18 @@
 [Open on CoolCode.ca](https://coolcode.ca/telecompulse/). Compare coverage in two Canadian communities and see how both regional price histories compare with Canada. Start with Langley in BC or select Nova Scotia to browse Halifax. Change the area type, availability measure, service, survey market, plan, and mobile speed independently. The CSV keeps local coverage and regional prices in separate columns.
 
 <!-- coolcode:guide -->
+Open Last Payphone to watch the national rate fall from 61 to 8 payphones per 10,000 households from 2013 to 2025. Try Guess the year, inspect phone counts or check annual revenue per phone. The CRTC series covers large incumbent providers.
+
 Compare Langley Township with Halifax. Zoom in to see small coverage differences. For the 2025 urban 50/10 Mbps plan, the BC offers came from Victoria and the Nova Scotia offers came from Halifax. Choose a survey year and open the offers to see who quoted each price. Try two example quotes to see how the cheaper offer changes between one and two years. Check your plan against a matching survey, then download both offers for Plan Cost or open CCTS Ledger for that province and service. Switch to World comparisons to see how internet use or subscriptions differ between two places in the same year.
 <!-- /coolcode:guide -->
+
+## The last payphone
+
+[Open Last Payphone](https://coolcode.ca/telecompulse/lastpayphone/). [Guess the year](https://coolcode.ca/telecompulse/lastpayphone/#year=2013&mode=homes&from=2013&quiz=10) or open the [2019 phone count](https://coolcode.ca/telecompulse/lastpayphone/#year=2019&mode=count). The national rate uses 10,000 households. Mobile subscriptions use 100 people. The link uses the most recent shared Canada and US year at or before the selected year in the local World data, with the actual year in its label.
+
+The weekly coverage and price build keeps the wireline edition fixed. Run `python3 scripts/import_data.py --check` in the nested directory to verify its CSV and JSON against the dated CRTC source ZIP. Follow the nested edition instructions before updating the series, the quiz and the source dates. Both data files remain available below the new page.
+
+The source, tests and edition notes are in [merged/lastpayphone](merged/lastpayphone/). [Original revision 71955e5e76](https://github.com/jsdyer/lastpayphone/tree/71955e5e768b83af02bd9e23e3f9d130a7c5b26d). The parent build publishes the nested app under `/telecompulse/lastpayphone/` with the original `lastpayphone` visit counter. Run `node --test tests/*.test.mjs` in each directory and `python3 -m unittest discover -s tests` in the nested directory. After the parent build, run `python3 scripts/check_browser.py` from the root and `python3 tests/browser_smoke.py` from the nested directory.
 
 [Open the Oxford coverage and price example](https://coolcode.ca/telecompulse/?example=oxford).
 

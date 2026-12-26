@@ -1,3 +1,6 @@
 /dist/
 /telecompulse-*/
 __pycache__/
+
+/merged/*/dist/
+/merged/*/browser-checks/

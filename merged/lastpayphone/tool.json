@@ -1,0 +1,30 @@
+{
+  "id": "lastpayphone",
+  "title": "Last Payphone",
+  "description": "How fast did payphones disappear? Play the timeline or guess the year.",
+  "category": "explorers",
+  "tags": [
+    "CRTC",
+    "telephone",
+    "booth",
+    "coins",
+    "Bell",
+    "wireline",
+    "TTY",
+    "payphones",
+    "telecom",
+    "households",
+    "payphone density",
+    "quiz",
+    "phone booth"
+  ],
+  "icon": "radio-tower",
+  "url": "/lastpayphone/",
+  "source": "https://github.com/jsdyer/lastpayphone",
+  "hosting": "project",
+  "access": "browser",
+  "data_info": {
+    "mode": "snapshot",
+    "detail": "CRTC wireline tables report equipment and revenue for large incumbent providers, 2013–2025."
+  }
+}

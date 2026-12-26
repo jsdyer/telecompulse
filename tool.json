@@ -1,7 +1,7 @@
 {
   "id": "telecompulse",
   "title": "Telecom Pulse",
-  "description": "Compare Canadian broadband and mobile coverage, plan prices and surveyed towns. Explore internet use and subscriptions across countries and regions.",
+  "description": "Compare Canadian coverage and plan prices, track worldwide internet use or play the timeline of Canada’s disappearing payphones.",
   "category": "liminal-tools",
   "tags": [
     "crtc",
@@ -25,7 +25,19 @@
     "internet plan comparison",
     "internet use",
     "World Bank",
-    "ITU"
+    "ITU",
+    "Last Payphone",
+    "telephone",
+    "booth",
+    "coins",
+    "Bell",
+    "wireline",
+    "TTY",
+    "payphones",
+    "households",
+    "payphone density",
+    "quiz",
+    "phone booth"
   ],
   "icon": "chart-no-axes-combined",
   "url": "/telecompulse/",
@@ -34,7 +46,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "CRTC local coverage and regional plan prices. World Bank and ITU annual figures via Data Drawer.",
+    "detail": "CRTC local coverage and regional plan prices. World Bank and ITU annual figures via Data Drawer. Last Payphone is a separate historical edition of CRTC wireline tables LLD6 and LLD7 for large incumbent providers, 2013–2025.",
     "cadence": "Weekly",
     "probes": [
       {
@@ -68,6 +80,10 @@
     {
       "path": "areas/ns/1211012/",
       "title": "Oxford broadband and mobile coverage history"
+    },
+    {
+      "path": "lastpayphone/",
+      "title": "The last payphone"
     }
   ]
 }

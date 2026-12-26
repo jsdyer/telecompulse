@@ -39,6 +39,13 @@ function render(requestedYear) {
   }));
   function inspect() {
     const selected = common.find(r => String(r.year) === year.value);
+    const story = $('payphone-year');
+    story.hidden = key !== 'mobile' || ![a,b].includes('CAN') || !selected ||
+      !story.dataset.payphoneYears.split(',').includes(year.value);
+    if (!story.hidden) {
+      story.href = './lastpayphone/#year='+year.value+'&mode=homes&from=2013';
+      story.textContent = 'See Canadian payphones per 10,000 households in '+year.value+' →';
+    }
     const params = new URLSearchParams({indicator:key,a,b});
     if (selected) {
       const {a:x,b:y} = selected;

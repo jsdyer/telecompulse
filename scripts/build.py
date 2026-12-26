@@ -9,6 +9,8 @@ import json
 import math
 from pathlib import Path
 import shutil
+import subprocess
+import sys
 import tempfile
 import time
 from urllib.request import Request, urlopen
@@ -155,6 +157,30 @@ def write(path, payload):
     path.write_text(json.dumps(payload, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 
 
+def build_lastpayphone(stage):
+    """Publish the nested project, keeping its original metrics ID."""
+    source = ROOT / "merged" / "lastpayphone"
+    subprocess.run([sys.executable, "scripts/build.py"], cwd=source, check=True)
+    target = stage / "lastpayphone"
+    shutil.copytree(source / "dist", target, ignore=shutil.ignore_patterns(".nojekyll"))
+    page = target / "index.html"
+    text = page.read_text(encoding="utf-8")
+    text = text.replace("https://coolcode.ca/lastpayphone/", "https://coolcode.ca/telecompulse/lastpayphone/")
+    text = text.replace("https://github.com/jsdyer/lastpayphone", "https://github.com/jsdyer/telecompulse/tree/main/merged/lastpayphone")
+    text = text.replace("/report/?tool=lastpayphone", "/report/?tool=telecompulse")
+    # Align only observed Canadian and US mobile years with the frozen wireline edition.
+    rows = json.loads((stage / "mobile.json").read_text(encoding="utf-8"))["rows"]
+    years = sorted(date[:4] for date, row in rows.items()
+                   if all(row.get(country) is not None for country in ("CAN", "USA")))
+    text = text.replace('data-mobile-years=""', f'data-mobile-years="{",".join(years)}"')
+    page.write_text(text, encoding="utf-8")
+    edition = json.loads((target / "series.json").read_text(encoding="utf-8"))
+    years = ",".join(str(row[0]) for row in edition["rows"])
+    main = stage / "index.html"
+    text = main.read_text(encoding="utf-8").replace('data-payphone-years=""', f'data-payphone-years="{years}"')
+    main.write_text(text, encoding="utf-8")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--availability-zip', type=Path)
@@ -178,6 +204,7 @@ def main():
             'built': datetime.now(timezone.utc).isoformat(), 'provinces': PROVINCES,
             'availability': AVAILABILITY, 'pricing': PRICING, 'places': regions, 'prices': prices, 'measures': MEASURES,
         })
+        build_lastpayphone(staged)
         publish(staged,PROVINCES,MEASURES)
         dest = ROOT / 'dist'
         if dest.exists():

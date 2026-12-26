@@ -98,7 +98,7 @@ function update() {
   const complete=pair.every(Boolean);
   schedule(pair);
   const filled = !!sheet.querySelector('input[type="text"]:not(:placeholder-shown)');
-  for (const example of document.querySelectorAll('.examples a')) example.target = filled ? '_blank' : '_self';
+  for (const example of document.querySelectorAll('.examples a, a[data-story]')) example.target = filled ? '_blank' : '_self';
   byId('quote-winner').hidden=!complete;
   byId('quote-winner').textContent=complete?verdict(pair,term)+' '+verdict(pair,term===12?24:12):'';
   transfer=complete?planFile(pair,term):null;

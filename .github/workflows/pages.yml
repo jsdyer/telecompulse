@@ -23,6 +23,17 @@ jobs:
         with:
           persist-credentials: false
       - uses: actions/configure-pages@v5
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Verify comparisons
+        run: node --test tests/*.test.mjs
+      - name: Verify the payphone archive and quiz
+        working-directory: merged/lastpayphone
+        run: |
+          python3 scripts/import_data.py --check
+          python3 -m unittest discover -s tests -v
+          node --test tests/*.test.mjs
       - name: Build the static application
         run: |
           if test -f requirements.txt; then
@@ -36,6 +47,9 @@ jobs:
         run: |
           python3 -m pip install playwright==1.62.0
           python3 scripts/check_browser.py
+      - name: Check the payphone timeline and quiz in Chrome
+        working-directory: merged/lastpayphone
+        run: CHROMIUM_PATH="$(command -v google-chrome)" python3 tests/browser_smoke.py
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
