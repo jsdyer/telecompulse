@@ -111,6 +111,17 @@ def check(browser, base):
     expect(page.locator("#rows tr[aria-current] .cell")).not_to_have_text("—")
     page.click("#next")
     expect(page.locator("#choices button").first).to_be_enabled()
+    page.locator("#carrier-stories a").first.press("Enter")
+    expect(page.locator("#carrier-note")).to_contain_text("five minutes cost $4.34 and ten cost $2.57")
+    expect(page.locator("#carrier-note")).to_contain_text("$1.344 in Table 7.1")
+    page.reload()
+    expect(page.locator("#carrier-year")).to_be_focused()
+    assert page.locator("#carrier-heading").bounding_box()["y"] < 260
+    page.locator("#carrier-stories a").nth(1).click()
+    expect(page.locator("#carrier-note")).to_contain_text("$2.40 in Table 7.1")
+    page.locator("#carrier-stories a").last.click()
+    expect(page.locator("#carrier-lead")).to_contain_text("$0.001")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
     assert not errors, errors
     page.close()
 

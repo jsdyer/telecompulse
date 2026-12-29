@@ -179,3 +179,8 @@ body{margin:0;background:#102b36;color:#fcfbf0;color-scheme:dark}
   #carriers select{font-size:.9rem;padding:.35rem .15rem}
   #carrier-table th,#carrier-table td{padding:.45rem .15rem}
 }
+
+#carrier-stories{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .95rem;grid-column:1/-1}
+#carrier-stories a{display:inline-block;border:1px solid var(--stroke);border-radius:.65rem;padding:.65rem .75rem;
+  font-size:.9rem;font-weight:700;background:#1a414d;text-decoration:none}
+#carrier-stories a:is(:hover,:focus-visible){background:#245463;color:white}

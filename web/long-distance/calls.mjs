@@ -176,6 +176,17 @@ function playAgain() {
   })
 }
 
+function openComparison() {
+  $('carrier-year').focus({preventScroll:true})
+  $('carriers').scrollIntoView({block:'start'})
+}
+
+function readComparisonLink() {
+  if (updateComparison && new URLSearchParams(location.hash.slice(1)).get('view')==='carriers') {
+    openComparison()
+  }
+}
+
 async function loadComparison() {
   const [response,carriers] = await Promise.all([fetch('./carriers.csv'),import('./carriers.mjs')])
   if (!response.ok) throw Error('Comparison unavailable')
@@ -189,17 +200,27 @@ async function loadComparison() {
   }
   $('compare-link').onclick=e=>{
     e.preventDefault()
-    $('carrier-year').focus({preventScroll:true})
-    $('carriers').scrollIntoView({block:'start'})
+    openComparison()
   }
   $('edit-route').onclick=e=>{
     e.preventDefault()
     $('route').focus({preventScroll:true})
     $('call-receipt').scrollIntoView({block:'start'})
   }
-  updateComparison=call=>carriers.paint(groups,call)
+  updateComparison=call=>{
+    carriers.paint(groups,call)
+    // Compare durations in the same carrier, line, year, route group and time band.
+    const result=carriers.compare(groups,call)
+    const prices=result.group.rows.get(result.year+'-'+result.line).get('AT&T')
+    const shorter=prices[call.period+'5'], longer=prices[call.period+'10']
+    if (shorter!==null && longer!==null && shorter>longer) {
+      $('carrier-note').append(' In Table 7.4, five minutes cost '+carriers.money(shorter)+
+        ' and ten cost '+carriers.money(longer)+'. The shorter call is listed higher.')
+    }
+  }
   updateComparison(state)
-  for(const id of ['carrier-inputs','carrier-table','carrier-help']) $(id).hidden=false
+  for(const id of ['carrier-inputs','carrier-table','carrier-help','carrier-stories']) $(id).hidden=false
+  readComparisonLink()
 }
 
 async function start() {
@@ -257,7 +278,11 @@ async function start() {
     $('call-receipt').scrollIntoView({block:'start'})
   })
   window.addEventListener('hashchange',()=>{
-    if (location.hash.includes('=')) {state=restore(routes,location.hash); render()}
+    if (location.hash.includes('=')) {
+      state=restore(routes,location.hash)
+      render()
+      readComparisonLink()
+    }
   })
   $('next').onclick=()=>{playAgain();$('choices').firstElementChild.focus()}
   for (const id of ['keypad','rate-history','quiz','rows']) $(id).hidden=false
