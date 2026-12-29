@@ -4,6 +4,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
 from playwright.sync_api import sync_playwright, expect
+from check_long_distance import check as check_long_distance
 
 
 def main():
@@ -237,6 +238,7 @@ def main():
             expect(page.locator("#to")).to_have_value("2024")
             assert page.locator("#lamps .on").count() == 9
             assert not errors, errors
+            check_long_distance(browser, base)
             browser.close()
     finally:
         server.shutdown()

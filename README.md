@@ -3,10 +3,29 @@
 [Open on CoolCode.ca](https://coolcode.ca/telecompulse/). Compare coverage in two Canadian communities and see how both regional price histories compare with Canada. Start with Langley in BC or select Nova Scotia to browse Halifax. Change the area type, availability measure, service, survey market, plan, and mobile speed independently. The CSV keeps local coverage and regional prices in separate columns.
 
 <!-- coolcode:guide -->
+In Long Distance, try a ten-minute call from New York to Los Angeles in 1950. AT&T charged US$6.70 by day and US$5.50 at night. Dial 1994 to see the residential daytime price of US$2.80. These are the dollars of each year.
+
 Open Last Payphone to watch the national rate fall from 61 to 8 payphones per 10,000 households from 2013 to 2025. Try Guess the year, inspect phone counts or check annual revenue per phone. The CRTC series covers large incumbent providers.
 
 Compare Langley Township with Halifax. Zoom in to see small coverage differences. For the 2025 urban 50/10 Mbps plan, the BC offers came from Victoria and the Nova Scotia offers came from Halifax. Choose a survey year and open the offers to see who quoted each price. Try two example quotes to see how the cheaper offer changes between one and two years. Check your plan against a matching survey, then download both offers for Plan Cost or open CCTS Ledger for that province and service. Switch to World comparisons to see how internet use or subscriptions differ between two places in the same year.
 <!-- /coolcode:guide -->
+
+## Long Distance
+
+[Price a call](https://coolcode.ca/telecompulse/long-distance/) or [check a 1994 business rate](https://coolcode.ca/telecompulse/long-distance/#route=nyc-sf-la&year=1994&minutes=10&period=day&line=bus). Pick one of 38 route groups, year, duration and time band. Drag the year dial, tap the chart or use the year selector. Guess the cheaper of two actual rates, then open either answer at its highlighted source row. Each share link holds public selections in the URL fragment. Edits do not create additional pageviews.
+
+**Source and scope.** US Federal Communications Commission, *Statistics of Communications Common Carriers*, 1994, Table 7.1, “AT&T Historical Rates at Year End, 1950 Through 1994”, from the archived Lotus collection `947-all.zip`. Read the [transcribed table](web/long-distance/rates.csv), [introduction and notes](web/long-distance/notes.txt) and [FCC description of the report series](https://docs.fcc.gov/public/attachments/DOC-301504A1.pdf). The original 1994 download is no longer a dependable live dependency. The local table retains the 13 printed panels, group numbers and applicable note references. Each group corresponds to one printed block, including both cities where the FCC combined destinations.
+
+There are 1,786 observations by route, year and line category. Each contains the published five- and ten-minute prices in nominal US dollars for up to three time bands. Empty evening cells before 1963 mean no separate price. Night/weekend in 1970–74 covers only night calls. The 1970 switch to direct dialling changes the service. Separate business and residential rows begin in 1993. The 9,728 numeric cells include both sets of rates. The receipt rounds to cents, while the CSV and table retain up to four decimals. The saving is the difference between the published prices before rounding. There is no interpolation for other durations.
+
+**Reproduction and publication.** The weekly build copies this fixed edition from `web/long-distance/` to `dist/long-distance/` and includes it in the sitemap. No external API, private key or scheduled rate fetch is used. For a source check, export the Table 7.1 Lotus workbook with all 14 sheets in order (including the leading control sheet). Use rows of raw cells with null placeholders, trim only trailing blanks and omit blank rows. Never execute macros. For example, with a local copy of SheetJS and the public workbook:
+
+```sh
+node -e 'const x=require("xlsx"), w=x.readFile(process.argv[1]); console.log(JSON.stringify(w.SheetNames.map(s=>x.utils.sheet_to_json(w.Sheets[s],{header:1,raw:true,blankrows:false}).map(r=>{while(r.length && r.at(-1)==null)r.pop(); return r}))))' table-7-1.wk3 > /tmp/att-table.json
+python3 scripts/import_long_distance.py /tmp/att-table.json --check
+```
+
+To refresh a corrected transcription, review the original headers and notes, rerun the importer without `--check`, and compare the regenerated CSV. Edit the defaults and era boundaries in `web/long-distance/model.mjs` only when the source warrants a change. Keep the first HTML result, reference notes and editorial examples in sync. Run `node --test tests/*.test.mjs`, `python3 scripts/build.py`, then `python3 scripts/check_browser.py`. For just this route, run `python3 scripts/check_long_distance.py` after building. Set `CHROMIUM_PATH` for a local browser and optionally `COOLCODE_ASSETS` for the hub's generated assets directory to exercise the shared toolbar offline. Push verified changes to main for the existing Pages deployment. Confirm the route, CSV and a copied link on the published site.
 
 ## The last payphone
 

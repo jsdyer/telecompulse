@@ -16,6 +16,7 @@ def publish(stage,provinces,measures):
         ET.SubElement(ET.SubElement(urls,'url'),'loc').text=BASE+path
     add('')
     add('lastpayphone/')
+    add('long-distance/')
     def page(path,title,desc,body):
         folder=stage/path
         folder.mkdir(parents=True,exist_ok=True)

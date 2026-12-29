@@ -60,7 +60,7 @@ a:hover {text-decoration-thickness:2px}
 .tabs {margin-top:1.45rem;gap:.45rem}
 .phone-story {
   display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;
-  width:min(100%,26rem);gap:.25rem .55rem;margin-top:.7rem;
+  width:fit-content;max-width:100%;gap:.25rem .55rem;margin-top:.7rem;
   background:#081638eb;border:1px solid #536d91;border-radius:.65rem;padding:.25rem .75rem
 }
 .phone-story a {display:flex;align-items:center;gap:.5rem;color:#fff;line-height:1.25;font-weight:700;text-decoration:none;min-height:44px}
@@ -71,7 +71,14 @@ a:hover {text-decoration-thickness:2px}
   .phone-story a {font-size:.86rem}
   #payphone-quiz {font-size:.79rem}
 }
-@media (max-width:350px) { .phone-story img {display:none} }
+@media (min-width:630px) {
+  #long-distance-story {border-right:1px solid #536d91;padding-right:1rem;margin-right:.5rem}
+}
+@media (max-width:629px) {
+  .phone-story {display:grid;grid-template-columns:auto auto;column-gap:1.1rem}
+  #payphone-quiz {grid-column:1/-1;justify-content:center;border-top:1px solid #536d91}
+}
+@media (max-width:375px) { .phone-story img {display:none} }
 .tabs a,.actions button,.presets button,.jump a {
   display:inline-flex;justify-content:center;align-items:center;gap:.46rem;
   padding:.64rem 1rem;line-height:1.3;font-weight:700;font-size:.93rem;border-radius:.65rem;text-decoration:none

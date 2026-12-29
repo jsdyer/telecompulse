@@ -1,0 +1,1787 @@
+route,from,to,year,line,day5,day10,evening5,evening10,night5,night10,table_panel,group,note
+nyc-sf-la,New York City,San Francisco / Los Angeles,1950,common,3.7,6.7,,,3,5.5,1,1,1
+nyc-sf-la,New York City,San Francisco / Los Angeles,1951,common,3.7,6.7,,,3,5.5,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1952,common,3.7,6.7,,,3,5.5,1,1,2
+nyc-sf-la,New York City,San Francisco / Los Angeles,1953,common,3.8,7.05,,,3.1,5.85,1,1,3
+nyc-sf-la,New York City,San Francisco / Los Angeles,1954,common,3.8,7.05,,,3.1,5.85,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1955,common,3.8,7.05,,,3.1,5.85,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1956,common,3.8,7.05,,,3.1,5.85,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1957,common,3.8,7.05,,,3.1,5.85,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1958,common,3.8,7.05,,,3.1,5.85,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1959,common,3.45,6.45,,,2.65,4.9,1,1,4
+nyc-sf-la,New York City,San Francisco / Los Angeles,1960,common,3.45,6.45,,,2.65,4.9,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1961,common,3.45,6.45,,,2.65,4.9,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1962,common,3.45,6.45,,,2.65,4.9,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1963,common,3.45,6.45,2.65,4.9,1.5,2.75,1,1,5
+nyc-sf-la,New York City,San Francisco / Los Angeles,1964,common,3.45,6.45,2.65,4.9,1.5,2.75,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1965,common,3,5.5,2.3,4.3,1.5,2.75,1,1,6
+nyc-sf-la,New York City,San Francisco / Los Angeles,1966,common,3,5.5,2.3,4.3,1.5,2.75,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1967,common,2.65,4.9,1.95,3.7,1.5,2.75,1,1,7
+nyc-sf-la,New York City,San Francisco / Los Angeles,1968,common,2.6,4.85,1.95,3.7,1.5,2.75,1,1,8
+nyc-sf-la,New York City,San Francisco / Los Angeles,1969,common,2.6,4.85,1.95,3.7,1.5,2.75,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1970,common,2.25,4.5,1.35,2.6,1.15,2.15,1,1,9
+nyc-sf-la,New York City,San Francisco / Los Angeles,1971,common,2.25,4.5,1.35,2.6,1.15,2.15,1,1,10
+nyc-sf-la,New York City,San Francisco / Los Angeles,1972,common,2.25,4.5,1.35,2.6,1.15,2.15,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1973,common,2.37,4.67,1.35,2.6,1.15,2.15,1,1,11
+nyc-sf-la,New York City,San Francisco / Los Angeles,1974,common,2.37,4.67,1.35,2.6,1.15,2.15,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1975,common,2.16,4.16,1.404,2.704,0.864,1.664,1,1,12
+nyc-sf-la,New York City,San Francisco / Los Angeles,1976,common,2.06,3.96,1.339,2.574,0.824,1.584,1,1,13
+nyc-sf-la,New York City,San Francisco / Los Angeles,1977,common,2.06,3.96,1.339,2.574,0.824,1.584,1,1,14
+nyc-sf-la,New York City,San Francisco / Los Angeles,1978,common,2.06,3.96,1.339,2.574,0.824,1.584,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1979,common,2.06,3.96,1.339,2.574,0.824,1.584,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1980,common,2.17,4.17,1.4105,2.7105,0.868,1.668,1,1,15
+nyc-sf-la,New York City,San Francisco / Los Angeles,1981,common,2.5,4.8,1.625,3.12,1,1.92,1,1,16
+nyc-sf-la,New York City,San Francisco / Los Angeles,1982,common,2.7,5.15,1.62,3.09,1.08,2.06,1,1,17
+nyc-sf-la,New York City,San Francisco / Los Angeles,1983,common,2.7,5.15,1.62,3.09,1.08,2.06,1,1,
+nyc-sf-la,New York City,San Francisco / Los Angeles,1984,common,2.53,4.83,1.518,2.898,1.012,1.932,1,1,18
+nyc-sf-la,New York City,San Francisco / Los Angeles,1985,common,2.33,4.43,1.398,2.658,0.932,1.772,1,1,19
+nyc-sf-la,New York City,San Francisco / Los Angeles,1986,common,1.99,3.79,1.194,2.274,0.8756,1.6676,1,1,20
+nyc-sf-la,New York City,San Francisco / Los Angeles,1987,common,1.58,3.08,0.9796,1.9096,0.7426,1.4476,1,1,21
+nyc-sf-la,New York City,San Francisco / Los Angeles,1988,common,1.4,2.75,0.91,1.7875,0.7,1.375,1,1,22
+nyc-sf-la,New York City,San Francisco / Los Angeles,1989,common,1.25,2.5,0.8375,1.675,0.665,1.3275,1,1,23
+nyc-sf-la,New York City,San Francisco / Los Angeles,1990,common,1.245,2.49,0.748,1.496,0.6785,1.357,1,1,24
+nyc-sf-la,New York City,San Francisco / Los Angeles,1991,common,1.2295,2.459,0.748,1.496,0.6785,1.357,1,1,25
+nyc-sf-la,New York City,San Francisco / Los Angeles,1992,common,1.25,2.5,0.75,1.5,0.65,1.3,1,1,26
+nyc-sf-la,New York City,San Francisco / Los Angeles,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,1,1,27
+nyc-sf-la,New York City,San Francisco / Los Angeles,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,1,1,27
+nyc-sf-la,New York City,San Francisco / Los Angeles,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,1,1,28
+nyc-sf-la,New York City,San Francisco / Los Angeles,1994,res,1.4,2.8,0.85,1.7,0.75,1.5,1,1,28
+nyc-chi,New York City,Chicago,1950,common,2.2,3.95,,,1.6,2.85,1,2,1
+nyc-chi,New York City,Chicago,1951,common,2.2,3.95,,,1.6,2.85,1,2,
+nyc-chi,New York City,Chicago,1952,common,2.2,3.95,,,1.6,2.85,1,2,2
+nyc-chi,New York City,Chicago,1953,common,2.3,4.3,,,1.8,3.3,1,2,3
+nyc-chi,New York City,Chicago,1954,common,2.3,4.3,,,1.8,3.3,1,2,
+nyc-chi,New York City,Chicago,1955,common,2.3,4.3,,,1.8,3.3,1,2,
+nyc-chi,New York City,Chicago,1956,common,2.3,4.3,,,1.8,3.3,1,2,
+nyc-chi,New York City,Chicago,1957,common,2.3,4.3,,,1.8,3.3,1,2,
+nyc-chi,New York City,Chicago,1958,common,2.3,4.3,,,1.8,3.3,1,2,
+nyc-chi,New York City,Chicago,1959,common,2.25,4.25,,,1.75,3.25,1,2,4
+nyc-chi,New York City,Chicago,1960,common,2.25,4.25,,,1.75,3.25,1,2,
+nyc-chi,New York City,Chicago,1961,common,2.25,4.25,,,1.75,3.25,1,2,
+nyc-chi,New York City,Chicago,1962,common,2.25,4.25,,,1.75,3.25,1,2,
+nyc-chi,New York City,Chicago,1963,common,2.25,4.25,1.75,3.25,1.1,2.1,1,2,5
+nyc-chi,New York City,Chicago,1964,common,2.25,4.25,1.75,3.25,1.1,2.1,1,2,
+nyc-chi,New York City,Chicago,1965,common,2.1,3.85,1.5,2.75,1.1,2.1,1,2,6
+nyc-chi,New York City,Chicago,1966,common,2.1,3.85,1.5,2.75,1.1,2.1,1,2,
+nyc-chi,New York City,Chicago,1967,common,2.1,3.85,1.4,2.65,1.1,2.1,1,2,7
+nyc-chi,New York City,Chicago,1968,common,2,3.75,1.4,2.65,1.1,2.1,1,2,8
+nyc-chi,New York City,Chicago,1969,common,2,3.75,1.4,2.65,1.1,2.1,1,2,
+nyc-chi,New York City,Chicago,1970,common,1.75,3.5,1.05,2.05,0.8,1.55,1,2,9
+nyc-chi,New York City,Chicago,1971,common,1.75,3.5,1.05,2.05,0.8,1.55,1,2,10
+nyc-chi,New York City,Chicago,1972,common,1.75,3.5,1.05,2.05,0.8,1.55,1,2,
+nyc-chi,New York City,Chicago,1973,common,1.85,3.6,1.05,2.05,0.8,1.55,1,2,11
+nyc-chi,New York City,Chicago,1974,common,1.85,3.6,1.05,2.05,0.8,1.55,1,2,
+nyc-chi,New York City,Chicago,1975,common,1.9,3.65,1.235,2.3725,0.76,1.46,1,2,12
+nyc-chi,New York City,Chicago,1976,common,1.86,3.56,1.209,2.314,0.744,1.424,1,2,13
+nyc-chi,New York City,Chicago,1977,common,1.86,3.56,1.209,2.314,0.744,1.424,1,2,14
+nyc-chi,New York City,Chicago,1978,common,1.86,3.56,1.209,2.314,0.744,1.424,1,2,
+nyc-chi,New York City,Chicago,1979,common,1.86,3.56,1.209,2.314,0.744,1.424,1,2,
+nyc-chi,New York City,Chicago,1980,common,1.97,3.77,1.2805,2.4505,0.788,1.508,1,2,15
+nyc-chi,New York City,Chicago,1981,common,2.29,4.39,1.4885,2.8535,0.916,1.756,1,2,16
+nyc-chi,New York City,Chicago,1982,common,2.34,4.49,1.404,2.694,0.936,1.796,1,2,17
+nyc-chi,New York City,Chicago,1983,common,2.34,4.49,1.404,2.694,0.936,1.796,1,2,
+nyc-chi,New York City,Chicago,1984,common,2.18,4.18,1.308,2.508,0.872,1.672,1,2,18
+nyc-chi,New York City,Chicago,1985,common,2.07,3.97,1.242,2.382,0.828,1.588,1,2,19
+nyc-chi,New York City,Chicago,1986,common,1.79,3.44,1.074,2.064,0.7876,1.5136,1,2,20
+nyc-chi,New York City,Chicago,1987,common,1.5,2.95,0.93,1.829,0.705,1.3865,1,2,21
+nyc-chi,New York City,Chicago,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,1,2,22
+nyc-chi,New York City,Chicago,1989,common,1.2,2.4,0.804,1.608,0.634,1.264,1,2,23
+nyc-chi,New York City,Chicago,1990,common,1.195,2.39,0.7475,1.495,0.653,1.306,1,2,24
+nyc-chi,New York City,Chicago,1991,common,1.15,2.3,0.7475,1.495,0.653,1.306,1,2,25
+nyc-chi,New York City,Chicago,1992,common,1.15,2.3,0.7,1.4,0.65,1.3,1,2,26
+nyc-chi,New York City,Chicago,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,1,2,27
+nyc-chi,New York City,Chicago,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,1,2,27
+nyc-chi,New York City,Chicago,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,1,2,28
+nyc-chi,New York City,Chicago,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,1,2,28
+nyc-phi,New York City,Philadelphia,1950,common,0.7,1.2,,,0.55,1.05,1,3,1
+nyc-phi,New York City,Philadelphia,1951,common,0.7,1.2,,,0.55,1.05,1,3,
+nyc-phi,New York City,Philadelphia,1952,common,0.7,1.2,,,0.55,1.05,1,3,2
+nyc-phi,New York City,Philadelphia,1953,common,0.8,1.55,,,0.6,1.1,1,3,3
+nyc-phi,New York City,Philadelphia,1954,common,0.8,1.55,,,0.6,1.1,1,3,
+nyc-phi,New York City,Philadelphia,1955,common,0.8,1.55,,,0.6,1.1,1,3,
+nyc-phi,New York City,Philadelphia,1956,common,0.8,1.55,,,0.6,1.1,1,3,
+nyc-phi,New York City,Philadelphia,1957,common,0.8,1.55,,,0.6,1.1,1,3,
+nyc-phi,New York City,Philadelphia,1958,common,0.8,1.55,,,0.6,1.1,1,3,
+nyc-phi,New York City,Philadelphia,1959,common,0.8,1.55,,,0.6,1.1,1,3,4
+nyc-phi,New York City,Philadelphia,1960,common,0.8,1.55,,,0.6,1.1,1,3,
+nyc-phi,New York City,Philadelphia,1961,common,0.8,1.55,,,0.6,1.1,1,3,
+nyc-phi,New York City,Philadelphia,1962,common,0.8,1.55,,,0.6,1.1,1,3,
+nyc-phi,New York City,Philadelphia,1963,common,0.8,1.55,0.6,1.1,0.6,1.1,1,3,5
+nyc-phi,New York City,Philadelphia,1964,common,0.8,1.55,0.6,1.1,0.6,1.1,1,3,
+nyc-phi,New York City,Philadelphia,1965,common,0.8,1.55,0.6,1.1,0.6,1.1,1,3,6
+nyc-phi,New York City,Philadelphia,1966,common,0.8,1.55,0.6,1.1,0.6,1.1,1,3,
+nyc-phi,New York City,Philadelphia,1967,common,0.8,1.55,0.6,1.1,0.6,1.1,1,3,7
+nyc-phi,New York City,Philadelphia,1968,common,0.8,1.55,0.6,1.1,0.6,1.1,1,3,8
+nyc-phi,New York City,Philadelphia,1969,common,0.8,1.55,0.6,1.1,0.6,1.1,1,3,
+nyc-phi,New York City,Philadelphia,1970,common,0.8,1.55,0.6,1.1,0.55,1.05,1,3,9
+nyc-phi,New York City,Philadelphia,1971,common,0.87,1.67,0.6,1.1,0.55,1.05,1,3,10
+nyc-phi,New York City,Philadelphia,1972,common,0.87,1.67,0.6,1.1,0.55,1.05,1,3,
+nyc-phi,New York City,Philadelphia,1973,common,0.94,1.79,0.6,1.1,0.55,1.05,1,3,11
+nyc-phi,New York City,Philadelphia,1974,common,0.94,1.79,0.6,1.1,0.55,1.05,1,3,
+nyc-phi,New York City,Philadelphia,1975,common,1.4,2.65,0.91,1.7225,0.56,1.06,1,3,12
+nyc-phi,New York City,Philadelphia,1976,common,1.55,2.95,1.0075,1.9175,0.62,1.18,1,3,13
+nyc-phi,New York City,Philadelphia,1977,common,1.59,3.04,1.0335,1.976,0.636,1.216,1,3,14
+nyc-phi,New York City,Philadelphia,1978,common,1.59,3.04,1.0335,1.976,0.636,1.216,1,3,
+nyc-phi,New York City,Philadelphia,1979,common,1.59,3.04,1.0335,1.976,0.636,1.216,1,3,
+nyc-phi,New York City,Philadelphia,1980,common,1.65,3.15,1.0725,2.0475,0.66,1.26,1,3,15
+nyc-phi,New York City,Philadelphia,1981,common,1.92,3.67,1.248,2.3855,0.768,1.468,1,3,16
+nyc-phi,New York City,Philadelphia,1982,common,2.05,3.9,1.23,2.34,0.82,1.56,1,3,17
+nyc-phi,New York City,Philadelphia,1983,common,2.05,3.9,1.23,2.34,0.82,1.56,1,3,
+nyc-phi,New York City,Philadelphia,1984,common,1.94,3.69,1.164,2.214,0.776,1.476,1,3,18
+nyc-phi,New York City,Philadelphia,1985,common,1.83,3.48,1.098,2.088,0.732,1.392,1,3,19
+nyc-phi,New York City,Philadelphia,1986,common,1.55,2.95,0.93,1.77,0.682,1.298,1,3,20
+nyc-phi,New York City,Philadelphia,1987,common,1.23,2.38,0.7626,1.4756,0.5781,1.1186,1,3,21
+nyc-phi,New York City,Philadelphia,1988,common,1.11,2.16,0.7215,1.404,0.555,1.08,1,3,22
+nyc-phi,New York City,Philadelphia,1989,common,1.11,2.21,0.7437,1.4807,0.6,1.2,1,3,23
+nyc-phi,New York City,Philadelphia,1990,common,1.076,2.151,0.727,1.454,0.604,1.208,1,3,24
+nyc-phi,New York City,Philadelphia,1991,common,1.05,2.1,0.725,1.45,0.604,1.208,1,3,25
+nyc-phi,New York City,Philadelphia,1992,common,1.1,2.2,0.7,1.4,0.6,1.2,1,3,26
+nyc-phi,New York City,Philadelphia,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,1,3,27
+nyc-phi,New York City,Philadelphia,1993,res,1.15,2.3,0.7,1.4,0.6,1.2,1,3,27
+nyc-phi,New York City,Philadelphia,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,1,3,28
+nyc-phi,New York City,Philadelphia,1994,res,1.3,2.6,0.8,1.6,0.7,1.4,1,3,28
+nyc-det,New York City,Detroit,1950,common,1.85,3.35,,,1.25,2.25,2,1,1
+nyc-det,New York City,Detroit,1951,common,1.85,3.35,,,1.25,2.25,2,1,
+nyc-det,New York City,Detroit,1952,common,1.85,3.35,,,1.25,2.25,2,1,2
+nyc-det,New York City,Detroit,1953,common,1.95,3.7,,,1.45,2.7,2,1,3
+nyc-det,New York City,Detroit,1954,common,1.95,3.7,,,1.45,2.7,2,1,
+nyc-det,New York City,Detroit,1955,common,1.95,3.7,,,1.45,2.7,2,1,
+nyc-det,New York City,Detroit,1956,common,1.95,3.7,,,1.45,2.7,2,1,
+nyc-det,New York City,Detroit,1957,common,1.95,3.7,,,1.45,2.7,2,1,
+nyc-det,New York City,Detroit,1958,common,1.95,3.7,,,1.45,2.7,2,1,
+nyc-det,New York City,Detroit,1959,common,1.85,3.35,,,1.45,2.7,2,1,4
+nyc-det,New York City,Detroit,1960,common,1.85,3.35,,,1.45,2.7,2,1,
+nyc-det,New York City,Detroit,1961,common,1.85,3.35,,,1.45,2.7,2,1,
+nyc-det,New York City,Detroit,1962,common,1.85,3.35,,,1.45,2.7,2,1,
+nyc-det,New York City,Detroit,1963,common,1.85,3.35,1.45,2.7,1.05,2.05,2,1,5
+nyc-det,New York City,Detroit,1964,common,1.85,3.35,1.45,2.7,1.05,2.05,2,1,
+nyc-det,New York City,Detroit,1965,common,1.85,3.35,1.4,2.65,1.05,2.05,2,1,6
+nyc-det,New York City,Detroit,1966,common,1.85,3.35,1.4,2.65,1.05,2.05,2,1,
+nyc-det,New York City,Detroit,1967,common,1.8,3.3,1.35,2.6,1.05,2.05,2,1,7
+nyc-det,New York City,Detroit,1968,common,1.8,3.3,1.35,2.6,1.05,2.05,2,1,8
+nyc-det,New York City,Detroit,1969,common,1.8,3.3,1.35,2.6,1.05,2.05,2,1,
+nyc-det,New York City,Detroit,1970,common,1.55,3.05,1,2,0.8,1.55,2,1,9
+nyc-det,New York City,Detroit,1971,common,1.6,3.1,1,2,0.8,1.55,2,1,10
+nyc-det,New York City,Detroit,1972,common,1.6,3.1,1,2,0.8,1.55,2,1,
+nyc-det,New York City,Detroit,1973,common,1.69,3.29,1,2,0.8,1.55,2,1,11
+nyc-det,New York City,Detroit,1974,common,1.69,3.29,1,2,0.8,1.55,2,1,
+nyc-det,New York City,Detroit,1975,common,1.85,3.55,1.2025,2.3075,0.74,1.42,2,1,12
+nyc-det,New York City,Detroit,1976,common,1.86,3.56,1.209,2.314,0.744,1.424,2,1,13
+nyc-det,New York City,Detroit,1977,common,1.86,3.56,1.209,2.314,0.744,1.424,2,1,14
+nyc-det,New York City,Detroit,1978,common,1.86,3.56,1.209,2.314,0.744,1.424,2,1,
+nyc-det,New York City,Detroit,1979,common,1.86,3.56,1.209,2.314,0.744,1.424,2,1,
+nyc-det,New York City,Detroit,1980,common,1.97,3.77,1.2805,2.4505,0.788,1.508,2,1,15
+nyc-det,New York City,Detroit,1981,common,2.29,4.39,1.4885,2.8535,0.916,1.756,2,1,16
+nyc-det,New York City,Detroit,1982,common,2.34,4.49,1.404,2.694,0.936,1.796,2,1,17
+nyc-det,New York City,Detroit,1983,common,2.34,4.49,1.404,2.694,0.936,1.796,2,1,
+nyc-det,New York City,Detroit,1984,common,2.18,4.18,1.308,2.508,0.872,1.672,2,1,18
+nyc-det,New York City,Detroit,1985,common,2.07,3.97,1.242,2.382,0.828,1.588,2,1,19
+nyc-det,New York City,Detroit,1986,common,1.79,3.44,1.074,2.064,0.7876,1.5136,2,1,20
+nyc-det,New York City,Detroit,1987,common,1.5,2.95,0.93,1.829,0.705,1.3865,2,1,21
+nyc-det,New York City,Detroit,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,2,1,22
+nyc-det,New York City,Detroit,1989,common,1.2,2.4,0.804,1.6072,0.634,1.264,2,1,23
+nyc-det,New York City,Detroit,1990,common,1.195,2.39,0.7475,1.495,0.653,1.306,2,1,24
+nyc-det,New York City,Detroit,1991,common,1.15,2.3,0.7475,1.495,0.653,1.306,2,1,25
+nyc-det,New York City,Detroit,1992,common,1.15,2.3,0.7,1.4,0.65,1.3,2,1,26
+nyc-det,New York City,Detroit,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,2,1,27
+nyc-det,New York City,Detroit,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,2,1,27
+nyc-det,New York City,Detroit,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,2,1,28
+nyc-det,New York City,Detroit,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,2,1,28
+nyc-bos,New York City,Boston,1950,common,1.15,2.15,,,0.65,1.15,2,2,1
+nyc-bos,New York City,Boston,1951,common,1.15,2.15,,,0.65,1.15,2,2,
+nyc-bos,New York City,Boston,1952,common,1.15,2.15,,,0.65,1.15,2,2,2
+nyc-bos,New York City,Boston,1953,common,1.15,2.15,,,0.85,1.6,2,2,3
+nyc-bos,New York City,Boston,1954,common,1.15,2.15,,,0.85,1.6,2,2,
+nyc-bos,New York City,Boston,1955,common,1.15,2.15,,,0.85,1.6,2,2,
+nyc-bos,New York City,Boston,1956,common,1.15,2.15,,,0.85,1.6,2,2,
+nyc-bos,New York City,Boston,1957,common,1.15,2.15,,,0.85,1.6,2,2,
+nyc-bos,New York City,Boston,1958,common,1.15,2.15,,,0.85,1.6,2,2,
+nyc-bos,New York City,Boston,1959,common,1.15,2.15,,,0.85,1.6,2,2,4
+nyc-bos,New York City,Boston,1960,common,1.15,2.15,,,0.85,1.6,2,2,
+nyc-bos,New York City,Boston,1961,common,1.15,2.15,,,0.85,1.6,2,2,
+nyc-bos,New York City,Boston,1962,common,1.15,2.15,,,0.85,1.6,2,2,
+nyc-bos,New York City,Boston,1963,common,1.15,2.15,0.85,1.6,0.85,1.6,2,2,5
+nyc-bos,New York City,Boston,1964,common,1.15,2.15,0.85,1.6,0.85,1.6,2,2,
+nyc-bos,New York City,Boston,1965,common,1.15,2.15,0.85,1.6,0.85,1.6,2,2,6
+nyc-bos,New York City,Boston,1966,common,1.15,2.15,0.85,1.6,0.85,1.6,2,2,
+nyc-bos,New York City,Boston,1967,common,1.15,2.15,0.85,1.6,0.85,1.6,2,2,7
+nyc-bos,New York City,Boston,1968,common,1.15,2.15,0.85,1.6,0.85,1.6,2,2,8
+nyc-bos,New York City,Boston,1969,common,1.15,2.15,0.85,1.6,0.85,1.6,2,2,
+nyc-bos,New York City,Boston,1970,common,1.1,2.1,0.85,1.6,0.8,1.55,2,2,9
+nyc-bos,New York City,Boston,1971,common,1.17,2.22,0.85,1.6,0.76,1.46,2,2,10
+nyc-bos,New York City,Boston,1972,common,1.17,2.22,0.85,1.6,0.76,1.46,2,2,
+nyc-bos,New York City,Boston,1973,common,1.26,2.41,0.85,1.6,0.76,1.46,2,2,11
+nyc-bos,New York City,Boston,1974,common,1.26,2.41,0.85,1.6,0.76,1.46,2,2,
+nyc-bos,New York City,Boston,1975,common,1.6,3.05,1.04,1.9825,0.64,1.22,2,2,12
+nyc-bos,New York City,Boston,1976,common,1.6,3.05,1.04,1.9825,0.64,1.22,2,2,13
+nyc-bos,New York City,Boston,1977,common,1.64,3.14,1.066,2.041,0.656,1.256,2,2,14
+nyc-bos,New York City,Boston,1978,common,1.64,3.14,1.066,2.041,0.656,1.256,2,2,
+nyc-bos,New York City,Boston,1979,common,1.64,3.14,1.066,2.041,0.656,1.256,2,2,
+nyc-bos,New York City,Boston,1980,common,1.74,3.34,1.131,2.171,0.696,1.336,2,2,15
+nyc-bos,New York City,Boston,1981,common,2.01,3.86,1.3065,2.509,0.804,1.544,2,2,16
+nyc-bos,New York City,Boston,1982,common,2.14,4.09,1.284,2.454,0.856,1.636,2,2,17
+nyc-bos,New York City,Boston,1983,common,2.14,4.09,1.284,2.454,0.856,1.636,2,2,
+nyc-bos,New York City,Boston,1984,common,2.02,3.87,1.212,2.322,0.808,1.548,2,2,18
+nyc-bos,New York City,Boston,1985,common,1.91,3.66,1.146,2.196,0.764,1.464,2,2,19
+nyc-bos,New York City,Boston,1986,common,1.64,3.14,0.984,1.884,0.7216,1.3816,2,2,20
+nyc-bos,New York City,Boston,1987,common,1.31,2.56,0.8122,1.5872,0.6157,1.2032,2,2,21
+nyc-bos,New York City,Boston,1988,common,1.19,2.34,0.7735,1.521,0.595,1.17,2,2,22
+nyc-bos,New York City,Boston,1989,common,1.15,2.3,0.7705,1.541,0.6075,1.215,2,2,23
+nyc-bos,New York City,Boston,1990,common,1.076,2.151,0.7285,1.457,0.6115,1.223,2,2,24
+nyc-bos,New York City,Boston,1991,common,1.05,2.1,0.725,1.45,0.6115,1.223,2,2,25
+nyc-bos,New York City,Boston,1992,common,1.1,2.2,0.7,1.4,0.65,1.3,2,2,26
+nyc-bos,New York City,Boston,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,2,2,27
+nyc-bos,New York City,Boston,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,2,2,27
+nyc-bos,New York City,Boston,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,2,2,28
+nyc-bos,New York City,Boston,1994,res,1.35,2.7,0.8,1.6,0.7,1.4,2,2,28
+nyc-dal-hou,New York City,Dallas / Houston,1950,common,3.05,5.55,,,2.45,4.45,2,3,1
+nyc-dal-hou,New York City,Dallas / Houston,1951,common,3.05,5.55,,,2.45,4.45,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1952,common,3.05,5.55,,,2.45,4.45,2,3,2
+nyc-dal-hou,New York City,Dallas / Houston,1953,common,3.15,5.9,,,2.55,4.8,2,3,3
+nyc-dal-hou,New York City,Dallas / Houston,1954,common,3.15,5.9,,,2.55,4.8,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1955,common,3.15,5.9,,,2.55,4.8,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1956,common,3.15,5.9,,,2.55,4.8,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1957,common,3.15,5.9,,,2.55,4.8,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1958,common,3.15,5.9,,,2.55,4.8,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1959,common,2.7,4.95,,,2.1,3.85,2,3,4
+nyc-dal-hou,New York City,Dallas / Houston,1960,common,2.7,4.95,,,2.1,3.85,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1961,common,2.7,4.95,,,2.1,3.85,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1962,common,2.7,4.95,,,2.1,3.85,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1963,common,2.7,4.95,2.1,3.85,1.4,2.65,2,3,5
+nyc-dal-hou,New York City,Dallas / Houston,1964,common,2.7,4.95,2.1,3.85,1.4,2.65,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1965,common,2.6,4.85,1.8,3.3,1.4,2.65,2,3,6
+nyc-dal-hou,New York City,Dallas / Houston,1966,common,2.6,4.85,1.8,3.3,1.4,2.65,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1967,common,2.4,4.4,1.7,3.2,1.35,2.6,2,3,7
+nyc-dal-hou,New York City,Dallas / Houston,1968,common,2.35,4.35,1.7,3.2,1.35,2.6,2,3,8
+nyc-dal-hou,New York City,Dallas / Houston,1969,common,2.35,4.35,1.7,3.2,1.35,2.6,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1970,common,2.05,4.05,1.25,2.5,1.05,2.05,2,3,9
+nyc-dal-hou,New York City,Dallas / Houston,1971,common,2.05,4.05,1.25,2.5,1.05,2.05,2,3,10
+nyc-dal-hou,New York City,Dallas / Houston,1972,common,2.05,4.05,1.25,2.5,1.05,2.05,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1973,common,2.19,4.29,1.25,2.5,1.05,2.05,2,3,11
+nyc-dal-hou,New York City,Dallas / Houston,1974,common,2.19,4.29,1.25,2.5,1.05,2.05,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1975,common,2.06,3.96,1.339,2.574,0.824,1.584,2,3,12
+nyc-dal-hou,New York City,Dallas / Houston,1976,common,1.96,3.76,1.274,2.444,0.784,1.504,2,3,13
+nyc-dal-hou,New York City,Dallas / Houston,1977,common,1.96,3.76,1.274,2.444,0.784,1.504,2,3,14
+nyc-dal-hou,New York City,Dallas / Houston,1978,common,1.96,3.76,1.274,2.444,0.784,1.504,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1979,common,1.96,3.76,1.274,2.444,0.784,1.504,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1980,common,2.07,3.97,1.3455,2.5805,0.828,1.588,2,3,15
+nyc-dal-hou,New York City,Dallas / Houston,1981,common,2.4,4.6,1.56,2.99,0.96,1.84,2,3,16
+nyc-dal-hou,New York City,Dallas / Houston,1982,common,2.4,4.6,1.44,2.76,0.96,1.84,2,3,17
+nyc-dal-hou,New York City,Dallas / Houston,1983,common,2.4,4.6,1.44,2.76,0.96,1.84,2,3,
+nyc-dal-hou,New York City,Dallas / Houston,1984,common,2.24,4.29,1.344,2.574,0.896,1.716,2,3,18
+nyc-dal-hou,New York City,Dallas / Houston,1985,common,2.12,4.07,1.272,2.442,0.848,1.628,2,3,19
+nyc-dal-hou,New York City,Dallas / Houston,1986,common,1.84,3.54,1.104,2.124,0.8096,1.5576,2,3,20
+nyc-dal-hou,New York City,Dallas / Houston,1987,common,1.51,2.96,0.9362,1.8352,0.7097,1.3912,2,3,21
+nyc-dal-hou,New York City,Dallas / Houston,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,2,3,22
+nyc-dal-hou,New York City,Dallas / Houston,1989,common,1.25,2.5,0.8375,1.675,0.6525,1.3025,2,3,23
+nyc-dal-hou,New York City,Dallas / Houston,1990,common,1.245,2.49,0.748,1.496,0.6655,1.331,2,3,24
+nyc-dal-hou,New York City,Dallas / Houston,1991,common,1.22,2.44,0.748,1.496,0.6655,1.331,2,3,25
+nyc-dal-hou,New York City,Dallas / Houston,1992,common,1.2,2.4,0.75,1.5,0.65,1.3,2,3,26
+nyc-dal-hou,New York City,Dallas / Houston,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,2,3,27
+nyc-dal-hou,New York City,Dallas / Houston,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,2,3,27
+nyc-dal-hou,New York City,Dallas / Houston,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,2,3,28
+nyc-dal-hou,New York City,Dallas / Houston,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,2,3,28
+la-det,Los Angeles,Detroit,1950,common,3.55,6.55,,,2.75,5,3,1,1
+la-det,Los Angeles,Detroit,1951,common,3.55,6.55,,,2.75,5,3,1,
+la-det,Los Angeles,Detroit,1952,common,3.55,6.55,,,2.75,5,3,1,2
+la-det,Los Angeles,Detroit,1953,common,3.55,6.55,,,2.9,5.4,3,1,3
+la-det,Los Angeles,Detroit,1954,common,3.55,6.55,,,2.9,5.4,3,1,
+la-det,Los Angeles,Detroit,1955,common,3.55,6.55,,,2.9,5.4,3,1,
+la-det,Los Angeles,Detroit,1956,common,3.55,6.55,,,2.9,5.4,3,1,
+la-det,Los Angeles,Detroit,1957,common,3.55,6.55,,,2.9,5.4,3,1,
+la-det,Los Angeles,Detroit,1958,common,3.55,6.55,,,2.9,5.4,3,1,
+la-det,Los Angeles,Detroit,1959,common,3.2,5.95,,,2.55,4.8,3,1,4
+la-det,Los Angeles,Detroit,1960,common,3.2,5.95,,,2.55,4.8,3,1,
+la-det,Los Angeles,Detroit,1961,common,3.2,5.95,,,2.55,4.8,3,1,
+la-det,Los Angeles,Detroit,1962,common,3.2,5.95,,,2.55,4.8,3,1,
+la-det,Los Angeles,Detroit,1963,common,3.2,5.95,2.55,4.8,1.5,2.75,3,1,5
+la-det,Los Angeles,Detroit,1964,common,3.2,5.95,2.55,4.8,1.5,2.75,3,1,
+la-det,Los Angeles,Detroit,1965,common,2.9,5.4,2.1,3.85,1.5,2.75,3,1,6
+la-det,Los Angeles,Detroit,1966,common,2.9,5.4,2.1,3.85,1.5,2.75,3,1,
+la-det,Los Angeles,Detroit,1967,common,2.65,4.9,1.95,3.7,1.5,2.75,3,1,7
+la-det,Los Angeles,Detroit,1968,common,2.6,4.85,1.95,3.7,1.5,2.75,3,1,8
+la-det,Los Angeles,Detroit,1969,common,2.6,4.85,1.95,3.7,1.5,2.75,3,1,
+la-det,Los Angeles,Detroit,1970,common,2.25,4.5,1.35,2.6,1.15,2.15,3,1,9
+la-det,Los Angeles,Detroit,1971,common,2.25,4.5,1.35,2.6,1.15,2.15,3,1,10
+la-det,Los Angeles,Detroit,1972,common,2.25,4.5,1.35,2.6,1.15,2.15,3,1,
+la-det,Los Angeles,Detroit,1973,common,2.37,4.67,1.35,2.6,1.15,2.15,3,1,11
+la-det,Los Angeles,Detroit,1974,common,2.37,4.67,1.35,2.6,1.15,2.15,3,1,
+la-det,Los Angeles,Detroit,1975,common,2.16,4.16,1.404,2.704,0.864,1.664,3,1,12
+la-det,Los Angeles,Detroit,1976,common,2.06,3.96,1.339,2.574,0.824,1.584,3,1,13
+la-det,Los Angeles,Detroit,1977,common,2.06,3.96,1.339,2.574,0.824,1.584,3,1,14
+la-det,Los Angeles,Detroit,1978,common,2.06,3.96,1.339,2.574,0.824,1.584,3,1,
+la-det,Los Angeles,Detroit,1979,common,2.06,3.96,1.339,2.574,0.824,1.584,3,1,
+la-det,Los Angeles,Detroit,1980,common,2.17,4.17,1.4105,2.7105,0.868,1.668,3,1,15
+la-det,Los Angeles,Detroit,1981,common,2.5,4.8,1.625,3.12,1,1.92,3,1,16
+la-det,Los Angeles,Detroit,1982,common,2.7,5.15,1.62,3.09,1.08,2.06,3,1,17
+la-det,Los Angeles,Detroit,1983,common,2.7,5.15,1.62,3.09,1.08,2.06,3,1,
+la-det,Los Angeles,Detroit,1984,common,2.53,4.83,1.518,2.898,1.012,1.932,3,1,18
+la-det,Los Angeles,Detroit,1985,common,2.33,4.43,1.398,2.658,0.932,1.772,3,1,19
+la-det,Los Angeles,Detroit,1986,common,1.99,3.79,1.194,2.274,0.8756,1.6676,3,1,20
+la-det,Los Angeles,Detroit,1987,common,1.58,3.08,0.9796,1.9096,0.7426,1.4476,3,1,21
+la-det,Los Angeles,Detroit,1988,common,1.4,2.75,0.91,1.7875,0.7,1.375,3,1,22
+la-det,Los Angeles,Detroit,1989,common,1.25,2.5,0.8375,1.675,0.665,1.3275,3,1,23
+la-det,Los Angeles,Detroit,1990,common,1.245,2.49,0.748,1.496,0.6785,1.357,3,1,24
+la-det,Los Angeles,Detroit,1991,common,1.2295,2.459,0.748,1.496,0.6785,1.357,3,1,25
+la-det,Los Angeles,Detroit,1992,common,1.25,2.5,0.75,1.5,0.65,1.3,3,1,26
+la-det,Los Angeles,Detroit,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,3,1,27
+la-det,Los Angeles,Detroit,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,3,1,27
+la-det,Los Angeles,Detroit,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,3,1,28
+la-det,Los Angeles,Detroit,1994,res,1.4,2.8,0.85,1.7,0.75,1.5,3,1,28
+la-chi,Los Angeles,Chicago,1950,common,3.35,6.1,,,2.7,4.95,3,2,1
+la-chi,Los Angeles,Chicago,1951,common,3.35,6.1,,,2.7,4.95,3,2,
+la-chi,Los Angeles,Chicago,1952,common,3.3,6.05,,,2.65,4.9,3,2,2
+la-chi,Los Angeles,Chicago,1953,common,3.3,6.05,,,2.65,4.9,3,2,3
+la-chi,Los Angeles,Chicago,1954,common,3.3,6.05,,,2.65,4.9,3,2,
+la-chi,Los Angeles,Chicago,1955,common,3.3,6.05,,,2.65,4.9,3,2,
+la-chi,Los Angeles,Chicago,1956,common,3.3,6.05,,,2.65,4.9,3,2,
+la-chi,Los Angeles,Chicago,1957,common,3.3,6.05,,,2.65,4.9,3,2,
+la-chi,Los Angeles,Chicago,1958,common,3.3,6.05,,,2.65,4.9,3,2,
+la-chi,Los Angeles,Chicago,1959,common,2.95,5.45,,,2.3,4.3,3,2,4
+la-chi,Los Angeles,Chicago,1960,common,2.95,5.45,,,2.3,4.3,3,2,
+la-chi,Los Angeles,Chicago,1961,common,2.95,5.45,,,2.3,4.3,3,2,
+la-chi,Los Angeles,Chicago,1962,common,2.95,5.45,,,2.3,4.3,3,2,
+la-chi,Los Angeles,Chicago,1963,common,2.95,5.45,2.3,4.3,1.4,2.65,3,2,5
+la-chi,Los Angeles,Chicago,1964,common,2.95,5.45,2.3,4.3,1.4,2.65,3,2,
+la-chi,Los Angeles,Chicago,1965,common,2.7,4.95,2,3.75,1.4,2.65,3,2,6
+la-chi,Los Angeles,Chicago,1966,common,2.7,4.95,2,3.75,1.4,2.65,3,2,
+la-chi,Los Angeles,Chicago,1967,common,2.4,4.4,1.7,3.2,1.35,2.6,3,2,7
+la-chi,Los Angeles,Chicago,1968,common,2.35,4.35,1.7,3.2,1.35,2.6,3,2,8
+la-chi,Los Angeles,Chicago,1969,common,2.35,4.35,1.7,3.2,1.35,2.6,3,2,
+la-chi,Los Angeles,Chicago,1970,common,2.65,6.15,1.25,2.5,1.05,2.05,3,2,9
+la-chi,Los Angeles,Chicago,1971,common,2.05,4.05,1.25,2.5,1.05,2.05,3,2,10
+la-chi,Los Angeles,Chicago,1972,common,2.05,4.05,1.25,2.5,1.05,2.05,3,2,
+la-chi,Los Angeles,Chicago,1973,common,2.19,4.29,1.25,2.5,1.05,2.05,3,2,11
+la-chi,Los Angeles,Chicago,1974,common,2.19,4.29,1.25,2.5,1.05,2.05,3,2,
+la-chi,Los Angeles,Chicago,1975,common,2.06,3.96,1.339,2.574,0.824,1.584,3,2,12
+la-chi,Los Angeles,Chicago,1976,common,1.96,3.76,1.274,2.444,0.784,1.504,3,2,13
+la-chi,Los Angeles,Chicago,1977,common,1.96,3.76,1.274,2.444,0.784,1.504,3,2,14
+la-chi,Los Angeles,Chicago,1978,common,1.96,3.76,1.274,2.444,0.784,1.504,3,2,
+la-chi,Los Angeles,Chicago,1979,common,1.96,3.76,1.274,2.444,0.784,1.504,3,2,
+la-chi,Los Angeles,Chicago,1980,common,2.07,3.97,1.3455,2.5805,0.828,1.588,3,2,15
+la-chi,Los Angeles,Chicago,1981,common,2.4,4.6,1.56,2.99,0.96,1.84,3,2,16
+la-chi,Los Angeles,Chicago,1982,common,2.4,4.6,1.44,2.76,0.96,1.84,3,2,17
+la-chi,Los Angeles,Chicago,1983,common,2.4,4.6,1.44,2.76,0.96,1.84,3,2,
+la-chi,Los Angeles,Chicago,1984,common,2.24,4.29,1.344,2.574,0.896,1.716,3,2,18
+la-chi,Los Angeles,Chicago,1985,common,2.12,4.07,1.272,2.442,0.848,1.628,3,2,19
+la-chi,Los Angeles,Chicago,1986,common,1.84,3.54,1.104,2.124,0.8096,1.5576,3,2,20
+la-chi,Los Angeles,Chicago,1987,common,1.51,2.96,0.9362,1.8352,0.7097,1.3912,3,2,21
+la-chi,Los Angeles,Chicago,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,3,2,22
+la-chi,Los Angeles,Chicago,1989,common,1.25,2.5,0.8375,1.675,0.6525,1.3025,3,2,23
+la-chi,Los Angeles,Chicago,1990,common,1.245,2.49,0.748,1.496,0.6655,1.331,3,2,24
+la-chi,Los Angeles,Chicago,1991,common,1.22,2.44,0.748,1.496,0.6655,1.331,3,2,25
+la-chi,Los Angeles,Chicago,1992,common,1.2,2.4,0.75,1.5,0.65,1.3,3,2,26
+la-chi,Los Angeles,Chicago,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,3,2,27
+la-chi,Los Angeles,Chicago,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,3,2,27
+la-chi,Los Angeles,Chicago,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,3,2,28
+la-chi,Los Angeles,Chicago,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,3,2,28
+la-phi,Los Angeles,Philadelphia,1950,common,3.7,6.7,,,3,5.5,3,3,1
+la-phi,Los Angeles,Philadelphia,1951,common,3.7,6.7,,,3,5.5,3,3,
+la-phi,Los Angeles,Philadelphia,1952,common,3.7,6.7,,,3,5.5,3,3,2
+la-phi,Los Angeles,Philadelphia,1953,common,3.8,7.05,,,3.1,5.85,3,3,3
+la-phi,Los Angeles,Philadelphia,1954,common,3.8,7.05,,,3.1,5.85,3,3,
+la-phi,Los Angeles,Philadelphia,1955,common,3.8,7.05,,,3.1,5.85,3,3,
+la-phi,Los Angeles,Philadelphia,1956,common,3.8,7.05,,,3.1,5.85,3,3,
+la-phi,Los Angeles,Philadelphia,1957,common,3.8,7.05,,,3.1,5.85,3,3,
+la-phi,Los Angeles,Philadelphia,1958,common,3.8,7.05,,,3.1,5.85,3,3,
+la-phi,Los Angeles,Philadelphia,1959,common,3.45,6.45,,,2.65,4.9,3,3,4
+la-phi,Los Angeles,Philadelphia,1960,common,3.45,6.45,,,2.65,4.9,3,3,
+la-phi,Los Angeles,Philadelphia,1961,common,3.45,6.45,,,2.65,4.9,3,3,
+la-phi,Los Angeles,Philadelphia,1962,common,3.45,6.45,,,2.65,4.9,3,3,
+la-phi,Los Angeles,Philadelphia,1963,common,3.45,6.45,2.65,4.9,1.5,2.75,3,3,5
+la-phi,Los Angeles,Philadelphia,1964,common,3.45,6.45,2.65,4.9,1.5,2.75,3,3,
+la-phi,Los Angeles,Philadelphia,1965,common,3,5.5,2.3,4.3,1.5,2.75,3,3,6
+la-phi,Los Angeles,Philadelphia,1966,common,3,5.5,2.3,4.3,1.5,2.75,3,3,
+la-phi,Los Angeles,Philadelphia,1967,common,2.65,4.9,1.95,3.7,1.5,2.75,3,3,7
+la-phi,Los Angeles,Philadelphia,1968,common,2.6,4.85,1.95,3.7,1.5,2.75,3,3,8
+la-phi,Los Angeles,Philadelphia,1969,common,2.6,4.85,1.95,3.7,1.5,2.75,3,3,
+la-phi,Los Angeles,Philadelphia,1970,common,2.25,4.5,1.35,2.6,1.15,2.15,3,3,9
+la-phi,Los Angeles,Philadelphia,1971,common,2.25,4.5,1.35,2.6,1.15,2.15,3,3,10
+la-phi,Los Angeles,Philadelphia,1972,common,2.25,4.5,1.35,2.6,1.15,2.15,3,3,
+la-phi,Los Angeles,Philadelphia,1973,common,2.37,4.67,1.35,2.6,1.15,2.15,3,3,11
+la-phi,Los Angeles,Philadelphia,1974,common,2.37,4.67,1.35,2.6,1.15,2.15,3,3,
+la-phi,Los Angeles,Philadelphia,1975,common,2.16,4.16,1.404,2.704,0.864,1.664,3,3,12
+la-phi,Los Angeles,Philadelphia,1976,common,2.06,3.96,1.339,2.574,0.824,1.584,3,3,13
+la-phi,Los Angeles,Philadelphia,1977,common,2.06,3.96,1.339,2.574,0.824,1.584,3,3,14
+la-phi,Los Angeles,Philadelphia,1978,common,2.06,3.96,1.339,2.574,0.824,1.584,3,3,
+la-phi,Los Angeles,Philadelphia,1979,common,2.06,3.96,1.339,2.574,0.824,1.584,3,3,
+la-phi,Los Angeles,Philadelphia,1980,common,2.17,4.17,1.4105,2.7105,0.868,1.668,3,3,15
+la-phi,Los Angeles,Philadelphia,1981,common,2.5,4.8,1.625,3.12,1,1.92,3,3,16
+la-phi,Los Angeles,Philadelphia,1982,common,2.7,5.15,1.62,3.09,1.08,2.06,3,3,17
+la-phi,Los Angeles,Philadelphia,1983,common,2.7,5.15,1.62,3.09,1.08,2.06,3,3,
+la-phi,Los Angeles,Philadelphia,1984,common,2.53,4.83,1.518,2.898,1.012,1.932,3,3,18
+la-phi,Los Angeles,Philadelphia,1985,common,2.33,4.43,1.398,2.658,0.932,1.772,3,3,19
+la-phi,Los Angeles,Philadelphia,1986,common,1.99,3.79,1.194,2.274,0.8756,1.6676,3,3,20
+la-phi,Los Angeles,Philadelphia,1987,common,1.58,3.08,0.9796,1.9096,0.7426,1.4476,3,3,21
+la-phi,Los Angeles,Philadelphia,1988,common,1.4,2.75,0.91,1.7875,0.7,1.375,3,3,22
+la-phi,Los Angeles,Philadelphia,1989,common,1.25,2.5,0.8375,1.675,0.665,1.3275,3,3,23
+la-phi,Los Angeles,Philadelphia,1990,common,1.245,2.49,0.748,1.496,0.6785,1.357,3,3,24
+la-phi,Los Angeles,Philadelphia,1991,common,1.2295,2.459,0.748,1.496,0.6785,1.357,3,3,25
+la-phi,Los Angeles,Philadelphia,1992,common,1.25,2.5,0.75,1.5,0.65,1.3,3,3,26
+la-phi,Los Angeles,Philadelphia,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,3,3,27
+la-phi,Los Angeles,Philadelphia,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,3,3,27
+la-phi,Los Angeles,Philadelphia,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,3,3,28
+la-phi,Los Angeles,Philadelphia,1994,res,1.4,2.8,0.85,1.7,0.75,1.5,3,3,28
+la-dal,Los Angeles,Dallas,1950,common,2.95,5.45,,,2.35,4.35,4,1,1
+la-dal,Los Angeles,Dallas,1951,common,2.95,5.45,,,2.35,4.35,4,1,
+la-dal,Los Angeles,Dallas,1952,common,2.8,5.05,,,2.2,3.95,4,1,2
+la-dal,Los Angeles,Dallas,1953,common,2.9,5.4,,,2.3,4.3,4,1,3
+la-dal,Los Angeles,Dallas,1954,common,2.9,5.4,,,2.3,4.3,4,1,
+la-dal,Los Angeles,Dallas,1955,common,2.9,5.4,,,2.3,4.3,4,1,
+la-dal,Los Angeles,Dallas,1956,common,2.9,5.4,,,2.3,4.3,4,1,
+la-dal,Los Angeles,Dallas,1957,common,2.9,5.4,,,2.3,4.3,4,1,
+la-dal,Los Angeles,Dallas,1958,common,2.9,5.4,,,2.3,4.3,4,1,
+la-dal,Los Angeles,Dallas,1959,common,2.6,4.85,,,2,3.75,4,1,4
+la-dal,Los Angeles,Dallas,1960,common,2.6,4.85,,,2,3.75,4,1,
+la-dal,Los Angeles,Dallas,1961,common,2.6,4.85,,,2,3.75,4,1,
+la-dal,Los Angeles,Dallas,1962,common,2.6,4.85,,,2,3.75,4,1,
+la-dal,Los Angeles,Dallas,1963,common,2.6,4.85,2,3.75,1.2,2.2,4,1,5
+la-dal,Los Angeles,Dallas,1964,common,2.6,4.85,2,3.75,1.2,2.2,4,1,
+la-dal,Los Angeles,Dallas,1965,common,2.4,4.4,1.75,3.25,1.2,2.2,4,1,6
+la-dal,Los Angeles,Dallas,1966,common,2.4,4.4,1.75,3.25,1.2,2.2,4,1,
+la-dal,Los Angeles,Dallas,1967,common,2.3,4.3,1.5,2.75,1.15,2.15,4,1,7
+la-dal,Los Angeles,Dallas,1968,common,2.2,4.2,1.5,2.75,1.15,2.15,4,1,8
+la-dal,Los Angeles,Dallas,1969,common,2.2,4.2,1.5,2.75,1.15,2.15,4,1,
+la-dal,Los Angeles,Dallas,1970,common,1.85,3.6,1.1,2.1,1.05,2.05,4,1,9
+la-dal,Los Angeles,Dallas,1971,common,1.85,3.6,1.1,2.1,1.05,2.05,4,1,10
+la-dal,Los Angeles,Dallas,1972,common,1.85,3.6,1.1,2.1,1.05,2.05,4,1,
+la-dal,Los Angeles,Dallas,1973,common,2.03,3.98,1.1,2.1,1.05,2.05,4,1,11
+la-dal,Los Angeles,Dallas,1974,common,2.03,3.98,1.1,2.1,1.05,2.05,4,1,
+la-dal,Los Angeles,Dallas,1975,common,1.96,3.76,1.274,2.444,0.784,1.504,4,1,12
+la-dal,Los Angeles,Dallas,1976,common,1.96,3.76,1.274,2.444,0.784,1.504,4,1,13
+la-dal,Los Angeles,Dallas,1977,common,1.96,3.76,1.274,2.444,0.784,1.504,4,1,14
+la-dal,Los Angeles,Dallas,1978,common,1.96,3.76,1.274,2.444,0.784,1.504,4,1,
+la-dal,Los Angeles,Dallas,1979,common,1.96,3.76,1.274,2.444,0.784,1.504,4,1,
+la-dal,Los Angeles,Dallas,1980,common,2.07,3.97,1.3455,2.5805,0.828,1.588,4,1,15
+la-dal,Los Angeles,Dallas,1981,common,2.4,4.6,1.56,2.99,0.96,1.84,4,1,16
+la-dal,Los Angeles,Dallas,1982,common,2.4,4.6,1.44,2.76,0.96,1.84,4,1,17
+la-dal,Los Angeles,Dallas,1983,common,2.4,4.6,1.44,2.76,0.96,1.84,4,1,
+la-dal,Los Angeles,Dallas,1984,common,2.24,4.29,1.344,2.574,0.896,1.716,4,1,18
+la-dal,Los Angeles,Dallas,1985,common,2.12,4.07,1.272,2.442,0.848,1.628,4,1,19
+la-dal,Los Angeles,Dallas,1986,common,1.84,3.54,1.104,2.124,0.8096,1.5576,4,1,20
+la-dal,Los Angeles,Dallas,1987,common,1.51,2.96,0.9362,1.8352,0.7097,1.3912,4,1,21
+la-dal,Los Angeles,Dallas,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,4,1,22
+la-dal,Los Angeles,Dallas,1989,common,1.25,2.5,0.8375,1.675,0.6525,1.3025,4,1,23
+la-dal,Los Angeles,Dallas,1990,common,1.245,2.49,0.748,1.496,0.6655,1.331,4,1,24
+la-dal,Los Angeles,Dallas,1991,common,1.22,2.44,0.748,1.496,0.6655,1.331,4,1,25
+la-dal,Los Angeles,Dallas,1992,common,1.2,2.4,0.75,1.5,0.65,1.3,4,1,26
+la-dal,Los Angeles,Dallas,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,4,1,27
+la-dal,Los Angeles,Dallas,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,4,1,27
+la-dal,Los Angeles,Dallas,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,4,1,28
+la-dal,Los Angeles,Dallas,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,4,1,28
+la-hou,Los Angeles,Houston,1950,common,3.05,5.55,,,2.45,4.45,4,2,1
+la-hou,Los Angeles,Houston,1951,common,3.05,5.55,,,2.45,4.45,4,2,
+la-hou,Los Angeles,Houston,1952,common,3.05,5.55,,,2.45,4.45,4,2,2
+la-hou,Los Angeles,Houston,1953,common,3.15,5.9,,,2.55,4.8,4,2,3
+la-hou,Los Angeles,Houston,1954,common,3.15,5.9,,,2.55,4.8,4,2,
+la-hou,Los Angeles,Houston,1955,common,3.15,5.9,,,2.55,4.8,4,2,
+la-hou,Los Angeles,Houston,1956,common,3.15,5.9,,,2.55,4.8,4,2,
+la-hou,Los Angeles,Houston,1957,common,3.15,5.9,,,2.55,4.8,4,2,
+la-hou,Los Angeles,Houston,1958,common,3.15,5.9,,,2.55,4.8,4,2,
+la-hou,Los Angeles,Houston,1959,common,2.7,4.95,,,2.1,3.85,4,2,4
+la-hou,Los Angeles,Houston,1960,common,2.7,4.95,,,2.1,3.85,4,2,
+la-hou,Los Angeles,Houston,1961,common,2.7,4.95,,,2.1,3.85,4,2,
+la-hou,Los Angeles,Houston,1962,common,2.7,4.95,,,2.1,3.85,4,2,
+la-hou,Los Angeles,Houston,1963,common,2.7,4.95,2.1,3.85,1.4,2.65,4,2,5
+la-hou,Los Angeles,Houston,1964,common,2.7,4.95,2.1,3.85,1.4,2.65,4,2,
+la-hou,Los Angeles,Houston,1965,common,2.6,4.85,1.8,3.3,1.4,2.65,4,2,6
+la-hou,Los Angeles,Houston,1966,common,2.6,4.85,1.8,3.3,1.4,2.65,4,2,
+la-hou,Los Angeles,Houston,1967,common,2.4,4.4,1.7,3.2,1.35,2.6,4,2,7
+la-hou,Los Angeles,Houston,1968,common,2.35,4.35,1.7,3.2,1.35,2.6,4,2,8
+la-hou,Los Angeles,Houston,1969,common,2.35,4.35,1.7,3.2,1.35,2.6,4,2,
+la-hou,Los Angeles,Houston,1970,common,2.05,4.05,1.25,2.5,1.05,2.05,4,2,9
+la-hou,Los Angeles,Houston,1971,common,2.05,4.05,1.25,2.5,1.05,2.05,4,2,10
+la-hou,Los Angeles,Houston,1972,common,2.05,4.05,1.25,2.5,1.05,2.05,4,2,
+la-hou,Los Angeles,Houston,1973,common,2.19,4.29,1.25,2.5,1.05,2.05,4,2,11
+la-hou,Los Angeles,Houston,1974,common,2.19,4.29,1.25,2.5,1.05,2.05,4,2,
+la-hou,Los Angeles,Houston,1975,common,2.06,3.96,1.339,2.574,0.824,1.584,4,2,12
+la-hou,Los Angeles,Houston,1976,common,1.96,3.76,1.274,2.444,0.784,1.504,4,2,13
+la-hou,Los Angeles,Houston,1977,common,1.96,3.76,1.274,2.444,0.784,1.504,4,2,14
+la-hou,Los Angeles,Houston,1978,common,1.96,3.76,1.274,2.444,0.784,1.504,4,2,
+la-hou,Los Angeles,Houston,1979,common,1.96,3.76,1.274,2.444,0.784,1.504,4,2,
+la-hou,Los Angeles,Houston,1980,common,2.07,3.97,1.3455,2.5805,0.828,1.588,4,2,15
+la-hou,Los Angeles,Houston,1981,common,2.4,4.6,1.56,2.99,0.96,1.84,4,2,16
+la-hou,Los Angeles,Houston,1982,common,2.4,4.6,1.44,2.76,0.96,1.84,4,2,17
+la-hou,Los Angeles,Houston,1983,common,2.4,4.6,1.44,2.76,0.96,1.84,4,2,
+la-hou,Los Angeles,Houston,1984,common,2.24,4.29,1.344,2.574,0.896,1.716,4,2,18
+la-hou,Los Angeles,Houston,1985,common,2.12,4.07,1.272,2.442,0.848,1.628,4,2,19
+la-hou,Los Angeles,Houston,1986,common,1.84,3.54,1.104,2.124,0.8096,1.5576,4,2,20
+la-hou,Los Angeles,Houston,1987,common,1.51,2.96,0.9362,1.8352,0.7097,1.3912,4,2,21
+la-hou,Los Angeles,Houston,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,4,2,22
+la-hou,Los Angeles,Houston,1989,common,1.25,2.5,0.8375,1.675,0.6525,1.3025,4,2,23
+la-hou,Los Angeles,Houston,1990,common,1.245,2.49,0.748,1.496,0.6655,1.331,4,2,24
+la-hou,Los Angeles,Houston,1991,common,1.22,2.44,0.748,1.496,0.6655,1.331,4,2,25
+la-hou,Los Angeles,Houston,1992,common,1.2,2.4,0.75,1.5,0.65,1.3,4,2,26
+la-hou,Los Angeles,Houston,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,4,2,27
+la-hou,Los Angeles,Houston,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,4,2,27
+la-hou,Los Angeles,Houston,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,4,2,28
+la-hou,Los Angeles,Houston,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,4,2,28
+la-bos,Los Angeles,Boston,1950,common,3.7,6.7,,,3,5.5,4,3,1
+la-bos,Los Angeles,Boston,1951,common,3.7,6.7,,,3,5.5,4,3,
+la-bos,Los Angeles,Boston,1952,common,3.7,6.7,,,3,5.5,4,3,2
+la-bos,Los Angeles,Boston,1953,common,3.8,7.05,,,3.1,5.85,4,3,3
+la-bos,Los Angeles,Boston,1954,common,3.8,7.05,,,3.1,5.85,4,3,
+la-bos,Los Angeles,Boston,1955,common,3.8,7.05,,,3.1,5.85,4,3,
+la-bos,Los Angeles,Boston,1956,common,3.8,7.05,,,3.1,5.85,4,3,
+la-bos,Los Angeles,Boston,1957,common,3.8,7.05,,,3.1,5.85,4,3,
+la-bos,Los Angeles,Boston,1958,common,3.8,7.05,,,3.1,5.85,4,3,
+la-bos,Los Angeles,Boston,1959,common,3.45,6.45,,,2.65,4.9,4,3,4
+la-bos,Los Angeles,Boston,1960,common,3.45,6.45,,,2.65,4.9,4,3,
+la-bos,Los Angeles,Boston,1961,common,3.45,6.45,,,2.65,4.9,4,3,
+la-bos,Los Angeles,Boston,1962,common,3.45,6.45,,,2.65,4.9,4,3,
+la-bos,Los Angeles,Boston,1963,common,3.45,6.45,2.65,4.9,1.5,2.75,4,3,5
+la-bos,Los Angeles,Boston,1964,common,3.45,6.45,2.65,4.9,1.5,2.75,4,3,
+la-bos,Los Angeles,Boston,1965,common,3,5.5,2.3,4.3,1.5,2.75,4,3,6
+la-bos,Los Angeles,Boston,1966,common,3,5.5,2.3,4.3,1.5,2.75,4,3,
+la-bos,Los Angeles,Boston,1967,common,2.65,4.9,1.95,3.7,1.5,2.75,4,3,7
+la-bos,Los Angeles,Boston,1968,common,2.6,4.85,1.95,3.7,1.5,2.75,4,3,8
+la-bos,Los Angeles,Boston,1969,common,2.6,4.85,1.95,3.7,1.5,2.75,4,3,
+la-bos,Los Angeles,Boston,1970,common,2.25,4.5,1.35,2.6,1.15,2.15,4,3,9
+la-bos,Los Angeles,Boston,1971,common,2.25,4.5,1.35,2.6,1.15,2.15,4,3,10
+la-bos,Los Angeles,Boston,1972,common,2.25,4.5,1.35,2.6,1.15,2.15,4,3,
+la-bos,Los Angeles,Boston,1973,common,2.37,4.67,1.35,2.6,1.15,2.15,4,3,11
+la-bos,Los Angeles,Boston,1974,common,2.37,4.67,1.35,2.6,1.15,2.15,4,3,
+la-bos,Los Angeles,Boston,1975,common,2.16,4.16,1.404,2.704,0.864,1.664,4,3,12
+la-bos,Los Angeles,Boston,1976,common,2.06,3.96,1.339,2.574,0.824,1.584,4,3,13
+la-bos,Los Angeles,Boston,1977,common,2.06,3.96,1.339,2.574,0.824,1.584,4,3,14
+la-bos,Los Angeles,Boston,1978,common,2.06,3.96,1.339,2.574,0.824,1.584,4,3,
+la-bos,Los Angeles,Boston,1979,common,2.06,3.96,1.339,2.574,0.824,1.584,4,3,
+la-bos,Los Angeles,Boston,1980,common,2.17,4.17,1.4105,2.7105,0.868,1.668,4,3,15
+la-bos,Los Angeles,Boston,1981,common,2.5,4.8,1.625,3.12,1,1.92,4,3,16
+la-bos,Los Angeles,Boston,1982,common,2.7,5.15,1.62,3.09,1.08,2.06,4,3,17
+la-bos,Los Angeles,Boston,1983,common,2.7,5.15,1.62,3.09,1.08,2.06,4,3,
+la-bos,Los Angeles,Boston,1984,common,2.53,4.83,1.518,2.898,1.012,1.932,4,3,18
+la-bos,Los Angeles,Boston,1985,common,2.33,4.43,1.398,2.658,0.932,1.772,4,3,19
+la-bos,Los Angeles,Boston,1986,common,1.99,3.79,1.194,2.274,0.8756,1.6676,4,3,20
+la-bos,Los Angeles,Boston,1987,common,1.58,3.08,0.9796,1.9096,0.7426,1.4476,4,3,21
+la-bos,Los Angeles,Boston,1988,common,1.4,2.75,0.91,1.7875,0.7,1.375,4,3,22
+la-bos,Los Angeles,Boston,1989,common,1.25,2.5,0.8375,1.675,0.665,1.3275,4,3,23
+la-bos,Los Angeles,Boston,1990,common,1.245,2.49,0.748,1.496,0.6785,1.357,4,3,24
+la-bos,Los Angeles,Boston,1991,common,1.2295,2.459,0.748,1.496,0.6785,1.357,4,3,25
+la-bos,Los Angeles,Boston,1992,common,1.25,2.5,0.75,1.5,0.65,1.3,4,3,26
+la-bos,Los Angeles,Boston,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,4,3,27
+la-bos,Los Angeles,Boston,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,4,3,27
+la-bos,Los Angeles,Boston,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,4,3,28
+la-bos,Los Angeles,Boston,1994,res,1.4,2.8,0.85,1.7,0.75,1.5,4,3,28
+chi-det,Chicago,Detroit,1950,common,1.25,2.25,,,0.85,1.6,5,1,1
+chi-det,Chicago,Detroit,1951,common,1.25,2.25,,,0.85,1.6,5,1,
+chi-det,Chicago,Detroit,1952,common,1.25,2.25,,,0.85,1.6,5,1,2
+chi-det,Chicago,Detroit,1953,common,1.35,2.6,,,1.05,2.05,5,1,3
+chi-det,Chicago,Detroit,1954,common,1.35,2.6,,,1.05,2.05,5,1,
+chi-det,Chicago,Detroit,1955,common,1.35,2.6,,,1.05,2.05,5,1,
+chi-det,Chicago,Detroit,1956,common,1.35,2.6,,,1.05,2.05,5,1,
+chi-det,Chicago,Detroit,1957,common,1.35,2.6,,,1.05,2.05,5,1,
+chi-det,Chicago,Detroit,1958,common,1.35,2.6,,,1.05,2.05,5,1,
+chi-det,Chicago,Detroit,1959,common,1.35,2.6,,,1.05,2.05,5,1,4
+chi-det,Chicago,Detroit,1960,common,1.35,2.6,,,1.05,2.05,5,1,
+chi-det,Chicago,Detroit,1961,common,1.35,2.6,,,1.05,2.05,5,1,
+chi-det,Chicago,Detroit,1962,common,1.35,2.6,,,1.05,2.05,5,1,
+chi-det,Chicago,Detroit,1963,common,1.35,2.6,1.05,2.05,0.9,1.65,5,1,5
+chi-det,Chicago,Detroit,1964,common,1.35,2.6,1.05,2.05,0.9,1.65,5,1,
+chi-det,Chicago,Detroit,1965,common,1.35,2.6,1.05,2.05,0.95,1.7,5,1,6
+chi-det,Chicago,Detroit,1966,common,1.35,2.6,1.05,2.05,0.95,1.7,5,1,
+chi-det,Chicago,Detroit,1967,common,1.35,2.6,1.05,2.05,0.95,1.7,5,1,7
+chi-det,Chicago,Detroit,1968,common,1.35,2.6,1.05,2.05,0.95,1.7,5,1,8
+chi-det,Chicago,Detroit,1969,common,1.35,2.6,1.05,2.05,0.95,1.7,5,1,
+chi-det,Chicago,Detroit,1970,common,1.1,2.1,0.85,1.6,0.8,1.55,5,1,9
+chi-det,Chicago,Detroit,1971,common,1.24,2.34,0.85,1.6,0.8,1.55,5,1,10
+chi-det,Chicago,Detroit,1972,common,1.24,2.34,0.85,1.6,0.8,1.55,5,1,
+chi-det,Chicago,Detroit,1973,common,1.28,2.48,0.85,1.6,0.76,1.46,5,1,11
+chi-det,Chicago,Detroit,1974,common,1.28,2.48,0.85,1.6,0.76,1.46,5,1,
+chi-det,Chicago,Detroit,1975,common,1.65,3.15,1.0725,2.0475,0.66,1.26,5,1,12
+chi-det,Chicago,Detroit,1976,common,1.7,3.25,1.105,2.1125,0.68,1.3,5,1,13
+chi-det,Chicago,Detroit,1977,common,1.74,3.34,1.131,2.171,0.696,1.336,5,1,14
+chi-det,Chicago,Detroit,1978,common,1.74,3.34,1.131,2.171,0.696,1.336,5,1,
+chi-det,Chicago,Detroit,1979,common,1.74,3.34,1.131,2.171,0.696,1.336,5,1,
+chi-det,Chicago,Detroit,1980,common,1.84,3.54,1.196,2.301,0.736,1.416,5,1,15
+chi-det,Chicago,Detroit,1981,common,2.12,4.07,1.378,2.6455,0.848,1.628,5,1,16
+chi-det,Chicago,Detroit,1982,common,2.14,4.09,1.284,2.454,0.856,1.636,5,1,17
+chi-det,Chicago,Detroit,1983,common,2.14,4.09,1.284,2.454,0.856,1.636,5,1,
+chi-det,Chicago,Detroit,1984,common,2.02,3.87,1.212,2.322,0.808,1.548,5,1,18
+chi-det,Chicago,Detroit,1985,common,1.91,3.66,1.146,2.196,0.764,1.464,5,1,19
+chi-det,Chicago,Detroit,1986,common,1.64,3.14,0.984,1.884,0.7216,1.3816,5,1,20
+chi-det,Chicago,Detroit,1987,common,1.31,2.56,0.8122,1.5872,0.6157,1.2032,5,1,21
+chi-det,Chicago,Detroit,1988,common,1.19,2.34,0.7735,1.521,0.595,1.17,5,1,22
+chi-det,Chicago,Detroit,1989,common,1.15,2.3,0.7705,1.541,0.6075,1.215,5,1,23
+chi-det,Chicago,Detroit,1990,common,1.076,2.151,0.7285,1.457,0.6115,1.223,5,1,24
+chi-det,Chicago,Detroit,1991,common,1.05,2.1,0.725,1.45,0.6115,1.223,5,1,25
+chi-det,Chicago,Detroit,1992,common,1.1,2.2,0.7,1.4,0.65,1.3,5,1,26
+chi-det,Chicago,Detroit,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,5,1,27
+chi-det,Chicago,Detroit,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,5,1,27
+chi-det,Chicago,Detroit,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,5,1,28
+chi-det,Chicago,Detroit,1994,res,1.35,2.7,0.8,1.6,0.7,1.4,5,1,28
+chi-sf,Chicago,San Francisco,1950,common,3.4,6.15,,,2.7,4.95,5,2,1
+chi-sf,Chicago,San Francisco,1951,common,3.4,6.15,,,2.7,4.95,5,2,
+chi-sf,Chicago,San Francisco,1952,common,3.3,6.05,,,2.65,4.9,5,2,2
+chi-sf,Chicago,San Francisco,1953,common,3.3,6.05,,,2.65,4.9,5,2,3
+chi-sf,Chicago,San Francisco,1954,common,3.3,6.05,,,2.65,4.9,5,2,
+chi-sf,Chicago,San Francisco,1955,common,3.3,6.05,,,2.65,4.9,5,2,
+chi-sf,Chicago,San Francisco,1956,common,3.3,6.05,,,2.65,4.9,5,2,
+chi-sf,Chicago,San Francisco,1957,common,3.3,6.05,,,2.65,4.9,5,2,
+chi-sf,Chicago,San Francisco,1958,common,3.3,6.05,,,2.65,4.9,5,2,
+chi-sf,Chicago,San Francisco,1959,common,2.95,5.45,,,2.3,4.3,5,2,4
+chi-sf,Chicago,San Francisco,1960,common,2.95,5.45,,,2.3,4.3,5,2,
+chi-sf,Chicago,San Francisco,1961,common,2.95,5.45,,,2.3,4.3,5,2,
+chi-sf,Chicago,San Francisco,1962,common,2.95,5.45,,,2.3,4.3,5,2,
+chi-sf,Chicago,San Francisco,1963,common,2.95,5.45,2.3,4.3,1.4,2.65,5,2,5
+chi-sf,Chicago,San Francisco,1964,common,2.95,5.45,2.3,4.3,1.4,2.65,5,2,
+chi-sf,Chicago,San Francisco,1965,common,2.7,4.95,2,3.75,1.4,2.65,5,2,6
+chi-sf,Chicago,San Francisco,1966,common,2.7,4.95,2,3.75,1.4,2.65,5,2,
+chi-sf,Chicago,San Francisco,1967,common,2.4,4.4,1.7,3.2,1.35,2.6,5,2,7
+chi-sf,Chicago,San Francisco,1968,common,2.35,4.35,1.7,3.2,1.35,2.6,5,2,8
+chi-sf,Chicago,San Francisco,1969,common,2.35,4.35,1.7,3.2,1.35,2.6,5,2,
+chi-sf,Chicago,San Francisco,1970,common,2.05,4.05,1.25,2.5,1.05,2.05,5,2,9
+chi-sf,Chicago,San Francisco,1971,common,2.05,4.05,1.25,2.5,1.05,2.05,5,2,10
+chi-sf,Chicago,San Francisco,1972,common,2.05,4.05,1.25,2.5,1.05,2.05,5,2,
+chi-sf,Chicago,San Francisco,1973,common,2.19,4.29,1.25,2.5,1.05,2.05,5,2,11
+chi-sf,Chicago,San Francisco,1974,common,2.19,4.29,1.25,2.5,1.05,2.05,5,2,
+chi-sf,Chicago,San Francisco,1975,common,2.06,3.96,1.339,2.574,0.824,1.584,5,2,12
+chi-sf,Chicago,San Francisco,1976,common,1.96,3.76,1.274,2.444,0.784,1.504,5,2,13
+chi-sf,Chicago,San Francisco,1977,common,1.96,3.76,1.274,2.444,0.784,1.504,5,2,14
+chi-sf,Chicago,San Francisco,1978,common,1.96,3.76,1.274,2.444,0.784,1.504,5,2,
+chi-sf,Chicago,San Francisco,1979,common,1.96,3.76,1.274,2.444,0.784,1.504,5,2,
+chi-sf,Chicago,San Francisco,1980,common,2.07,3.97,1.3455,2.5805,0.828,1.588,5,2,15
+chi-sf,Chicago,San Francisco,1981,common,2.4,4.6,1.56,2.99,0.96,1.84,5,2,16
+chi-sf,Chicago,San Francisco,1982,common,2.4,4.6,1.44,2.76,0.96,1.84,5,2,17
+chi-sf,Chicago,San Francisco,1983,common,2.4,4.6,1.44,2.76,0.96,1.84,5,2,
+chi-sf,Chicago,San Francisco,1984,common,2.24,4.29,1.344,2.574,0.896,1.716,5,2,18
+chi-sf,Chicago,San Francisco,1985,common,2.12,4.07,1.272,2.442,0.848,1.628,5,2,19
+chi-sf,Chicago,San Francisco,1986,common,1.84,3.54,1.104,2.124,0.8096,1.5576,5,2,20
+chi-sf,Chicago,San Francisco,1987,common,1.51,2.96,0.9362,1.8352,0.7097,1.3912,5,2,21
+chi-sf,Chicago,San Francisco,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,5,2,22
+chi-sf,Chicago,San Francisco,1989,common,1.25,2.5,0.8375,1.675,0.6525,1.3025,5,2,23
+chi-sf,Chicago,San Francisco,1990,common,1.245,2.49,0.748,1.496,0.6655,1.331,5,2,24
+chi-sf,Chicago,San Francisco,1991,common,1.22,2.44,0.748,1.496,0.6655,1.331,5,2,25
+chi-sf,Chicago,San Francisco,1992,common,1.2,2.4,0.75,1.5,0.65,1.3,5,2,26
+chi-sf,Chicago,San Francisco,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,5,2,27
+chi-sf,Chicago,San Francisco,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,5,2,27
+chi-sf,Chicago,San Francisco,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,5,2,28
+chi-sf,Chicago,San Francisco,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,5,2,28
+chi-phi,Chicago,Philadelphia,1950,common,2.15,3.9,,,1.55,2.8,5,3,1
+chi-phi,Chicago,Philadelphia,1951,common,2.15,3.9,,,1.55,2.8,5,3,
+chi-phi,Chicago,Philadelphia,1952,common,2.1,3.85,,,1.5,2.75,5,3,2
+chi-phi,Chicago,Philadelphia,1953,common,2.2,4.2,,,1.7,3.2,5,3,3
+chi-phi,Chicago,Philadelphia,1954,common,2.2,4.2,,,1.7,3.2,5,3,
+chi-phi,Chicago,Philadelphia,1955,common,2.2,4.2,,,1.7,3.2,5,3,
+chi-phi,Chicago,Philadelphia,1956,common,2.2,4.2,,,1.7,3.2,5,3,
+chi-phi,Chicago,Philadelphia,1957,common,2.2,4.2,,,1.7,3.2,5,3,
+chi-phi,Chicago,Philadelphia,1958,common,2.2,4.2,,,1.7,3.2,5,3,
+chi-phi,Chicago,Philadelphia,1959,common,2.1,3.85,,,1.7,3.2,5,3,4
+chi-phi,Chicago,Philadelphia,1960,common,2.1,3.85,,,1.7,3.2,5,3,
+chi-phi,Chicago,Philadelphia,1961,common,2.1,3.85,,,1.7,3.2,5,3,
+chi-phi,Chicago,Philadelphia,1962,common,2.1,3.85,,,1.7,3.2,5,3,
+chi-phi,Chicago,Philadelphia,1963,common,2.1,3.85,1.7,3.2,1.1,2.1,5,3,5
+chi-phi,Chicago,Philadelphia,1964,common,2.1,3.85,1.7,3.2,1.1,2.1,5,3,
+chi-phi,Chicago,Philadelphia,1965,common,2.05,3.8,1.45,2.7,1.05,2.05,5,3,6
+chi-phi,Chicago,Philadelphia,1966,common,2.05,3.8,1.45,2.7,1.05,2.05,5,3,
+chi-phi,Chicago,Philadelphia,1967,common,2,3.75,1.35,2.6,1.05,2.05,5,3,7
+chi-phi,Chicago,Philadelphia,1968,common,1.8,3.3,1.35,2.6,1.05,2.05,5,3,8
+chi-phi,Chicago,Philadelphia,1969,common,1.8,3.3,1.35,2.6,1.05,2.05,5,3,
+chi-phi,Chicago,Philadelphia,1970,common,1.55,3.05,1,2,0.8,1.55,5,3,9
+chi-phi,Chicago,Philadelphia,1971,common,1.6,3.1,1,2,0.8,1.55,5,3,10
+chi-phi,Chicago,Philadelphia,1972,common,1.6,3.1,1,2,0.8,1.55,5,3,
+chi-phi,Chicago,Philadelphia,1973,common,1.69,3.29,1,2,0.8,1.55,5,3,11
+chi-phi,Chicago,Philadelphia,1974,common,1.69,3.29,1,2,0.8,1.55,5,3,
+chi-phi,Chicago,Philadelphia,1975,common,1.85,3.55,1.2025,2.3075,0.74,1.42,5,3,12
+chi-phi,Chicago,Philadelphia,1976,common,1.86,3.56,1.209,2.314,0.744,1.424,5,3,13
+chi-phi,Chicago,Philadelphia,1977,common,1.86,3.56,1.209,2.314,0.744,1.424,5,3,14
+chi-phi,Chicago,Philadelphia,1978,common,1.86,3.56,1.209,2.314,0.744,1.424,5,3,
+chi-phi,Chicago,Philadelphia,1979,common,1.86,3.56,1.209,2.314,0.744,1.424,5,3,
+chi-phi,Chicago,Philadelphia,1980,common,1.97,3.77,1.2805,2.4505,0.788,1.508,5,3,15
+chi-phi,Chicago,Philadelphia,1981,common,2.29,4.39,1.4885,2.8535,0.916,1.756,5,3,16
+chi-phi,Chicago,Philadelphia,1982,common,2.34,4.49,1.404,2.694,0.936,1.796,5,3,17
+chi-phi,Chicago,Philadelphia,1983,common,2.34,4.49,1.404,2.694,0.936,1.796,5,3,
+chi-phi,Chicago,Philadelphia,1984,common,2.18,4.18,1.308,2.508,0.872,1.672,5,3,18
+chi-phi,Chicago,Philadelphia,1985,common,2.07,3.97,1.242,2.382,0.828,1.588,5,3,19
+chi-phi,Chicago,Philadelphia,1986,common,1.79,3.44,1.074,2.064,0.7876,1.5136,5,3,20
+chi-phi,Chicago,Philadelphia,1987,common,1.5,2.95,0.93,1.829,0.705,1.3865,5,3,21
+chi-phi,Chicago,Philadelphia,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,5,3,22
+chi-phi,Chicago,Philadelphia,1989,common,1.2,2.4,0.804,1.608,0.634,1.264,5,3,23
+chi-phi,Chicago,Philadelphia,1990,common,1.195,2.39,0.7475,1.495,0.653,1.306,5,3,24
+chi-phi,Chicago,Philadelphia,1991,common,1.15,2.3,0.7475,1.495,0.653,1.306,5,3,25
+chi-phi,Chicago,Philadelphia,1992,common,1.15,2.3,0.7,1.4,0.65,1.3,5,3,26
+chi-phi,Chicago,Philadelphia,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,5,3,27
+chi-phi,Chicago,Philadelphia,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,5,3,27
+chi-phi,Chicago,Philadelphia,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,5,3,28
+chi-phi,Chicago,Philadelphia,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,5,3,28
+chi-dal,Chicago,Dallas,1950,common,2.4,4.4,,,1.8,3.3,6,1,1
+chi-dal,Chicago,Dallas,1951,common,2.4,4.4,,,1.8,3.3,6,1,
+chi-dal,Chicago,Dallas,1952,common,2.2,3.95,,,1.6,2.85,6,1,2
+chi-dal,Chicago,Dallas,1953,common,2.3,4.3,,,1.8,3.3,6,1,3
+chi-dal,Chicago,Dallas,1954,common,2.3,4.3,,,1.8,3.3,6,1,
+chi-dal,Chicago,Dallas,1955,common,2.3,4.3,,,1.8,3.3,6,1,
+chi-dal,Chicago,Dallas,1956,common,2.3,4.3,,,1.8,3.3,6,1,
+chi-dal,Chicago,Dallas,1957,common,2.3,4.3,,,1.8,3.3,6,1,
+chi-dal,Chicago,Dallas,1958,common,2.3,4.3,,,1.8,3.3,6,1,
+chi-dal,Chicago,Dallas,1959,common,2.25,4.25,,,1.75,3.25,6,1,4
+chi-dal,Chicago,Dallas,1960,common,2.25,4.25,,,1.75,3.25,6,1,
+chi-dal,Chicago,Dallas,1961,common,2.25,4.25,,,1.75,3.25,6,1,
+chi-dal,Chicago,Dallas,1962,common,2.25,4.25,,,1.75,3.25,6,1,
+chi-dal,Chicago,Dallas,1963,common,2.25,4.25,1.75,3.25,1.1,2.1,6,1,5
+chi-dal,Chicago,Dallas,1964,common,2.25,4.25,1.75,3.25,1.1,2.1,6,1,
+chi-dal,Chicago,Dallas,1965,common,2.1,3.85,1.5,2.75,1.1,2.1,6,1,6
+chi-dal,Chicago,Dallas,1966,common,2.1,3.9,1.5,2.75,1.1,2.1,6,1,
+chi-dal,Chicago,Dallas,1967,common,2.1,3.85,1.4,2.65,1.1,2.1,6,1,7
+chi-dal,Chicago,Dallas,1968,common,2,3.75,1.4,2.65,1.1,2.1,6,1,8
+chi-dal,Chicago,Dallas,1969,common,2,3.75,1.4,2.65,1.1,2.1,6,1,
+chi-dal,Chicago,Dallas,1970,common,1.75,3.5,1.05,2.05,0.8,1.55,6,1,9
+chi-dal,Chicago,Dallas,1971,common,1.75,3.5,1.05,2.05,0.8,1.55,6,1,10
+chi-dal,Chicago,Dallas,1972,common,1.75,3.5,1.05,2.05,0.8,1.55,6,1,
+chi-dal,Chicago,Dallas,1973,common,1.85,3.6,1.05,2.05,0.8,1.55,6,1,11
+chi-dal,Chicago,Dallas,1974,common,1.85,3.6,1.05,2.05,0.8,1.55,6,1,
+chi-dal,Chicago,Dallas,1975,common,1.9,3.65,1.235,2.3725,0.76,1.46,6,1,12
+chi-dal,Chicago,Dallas,1976,common,1.86,3.56,1.209,2.314,0.744,1.424,6,1,13
+chi-dal,Chicago,Dallas,1977,common,1.86,3.56,1.209,2.314,0.744,1.424,6,1,14
+chi-dal,Chicago,Dallas,1978,common,1.86,3.56,1.209,2.314,0.744,1.424,6,1,
+chi-dal,Chicago,Dallas,1979,common,1.86,3.56,1.209,2.314,0.744,1.424,6,1,
+chi-dal,Chicago,Dallas,1980,common,1.97,3.77,1.2805,2.4505,0.788,1.508,6,1,15
+chi-dal,Chicago,Dallas,1981,common,2.29,4.39,1.4885,2.8535,0.916,1.756,6,1,16
+chi-dal,Chicago,Dallas,1982,common,2.34,4.49,1.404,2.694,0.936,1.796,6,1,17
+chi-dal,Chicago,Dallas,1983,common,2.34,4.49,1.404,2.694,0.936,1.796,6,1,
+chi-dal,Chicago,Dallas,1984,common,2.18,4.18,1.308,2.508,0.872,1.672,6,1,18
+chi-dal,Chicago,Dallas,1985,common,2.07,3.97,1.242,2.382,0.828,1.588,6,1,19
+chi-dal,Chicago,Dallas,1986,common,1.79,3.44,1.074,2.064,0.7876,1.5136,6,1,20
+chi-dal,Chicago,Dallas,1987,common,1.5,2.95,0.93,1.829,0.705,1.3865,6,1,21
+chi-dal,Chicago,Dallas,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,6,1,22
+chi-dal,Chicago,Dallas,1989,common,1.2,2.4,0.804,1.608,0.634,1.264,6,1,23
+chi-dal,Chicago,Dallas,1990,common,1.195,2.39,0.7475,1.495,0.653,1.306,6,1,24
+chi-dal,Chicago,Dallas,1991,common,1.15,2.3,0.7475,1.495,0.653,1.306,6,1,25
+chi-dal,Chicago,Dallas,1992,common,1.15,2.3,0.7,1.4,0.65,1.3,6,1,26
+chi-dal,Chicago,Dallas,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,6,1,27
+chi-dal,Chicago,Dallas,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,6,1,27
+chi-dal,Chicago,Dallas,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,6,1,28
+chi-dal,Chicago,Dallas,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,6,1,28
+chi-hou,Chicago,Houston,1950,common,2.5,4.5,,,1.9,3.4,6,2,1
+chi-hou,Chicago,Houston,1951,common,2.5,4.5,,,1.9,3.4,6,2,
+chi-hou,Chicago,Houston,1952,common,2.4,4.4,,,1.8,3.3,6,2,2
+chi-hou,Chicago,Houston,1953,common,2.5,4.75,,,2,3.75,6,2,3
+chi-hou,Chicago,Houston,1954,common,2.5,4.75,,,2,3.75,6,2,
+chi-hou,Chicago,Houston,1955,common,2.5,4.75,,,2,3.75,6,2,
+chi-hou,Chicago,Houston,1956,common,2.5,4.75,,,2,3.75,6,2,
+chi-hou,Chicago,Houston,1957,common,2.5,4.75,,,2,3.75,6,2,
+chi-hou,Chicago,Houston,1958,common,2.5,4.75,,,2,3.75,6,2,
+chi-hou,Chicago,Houston,1959,common,2.3,4.3,,,1.8,3.3,6,2,4
+chi-hou,Chicago,Houston,1960,common,2.3,4.3,,,1.8,3.3,6,2,
+chi-hou,Chicago,Houston,1961,common,2.3,4.3,,,1.8,3.3,6,2,
+chi-hou,Chicago,Houston,1962,common,2.3,4.3,,,1.8,3.3,6,2,
+chi-hou,Chicago,Houston,1963,common,2.3,4.3,1.8,3.3,1.15,2.15,6,2,5
+chi-hou,Chicago,Houston,1964,common,2.3,4.3,1.8,3.3,1.15,2.15,6,2,
+chi-hou,Chicago,Houston,1965,common,2.25,4.25,1.65,3.15,1.15,2.15,6,2,6
+chi-hou,Chicago,Houston,1966,common,2.25,4.25,1.65,3.15,1.15,2.15,6,2,
+chi-hou,Chicago,Houston,1967,common,2.1,3.85,1.4,2.65,1.1,2.1,6,2,7
+chi-hou,Chicago,Houston,1968,common,2,3.75,1.4,2.65,1.1,2.1,6,2,8
+chi-hou,Chicago,Houston,1969,common,2,3.75,1.4,2.65,1.1,2.1,6,2,
+chi-hou,Chicago,Houston,1970,common,1.75,3.5,1.05,2.05,0.8,1.55,6,2,9
+chi-hou,Chicago,Houston,1971,common,1.75,3.5,1.05,2.05,0.8,1.55,6,2,10
+chi-hou,Chicago,Houston,1972,common,1.75,3.5,1.05,2.05,0.8,1.55,6,2,
+chi-hou,Chicago,Houston,1973,common,1.85,3.6,1.05,2.05,0.8,1.55,6,2,11
+chi-hou,Chicago,Houston,1974,common,1.85,3.6,1.05,2.05,0.8,1.55,6,2,
+chi-hou,Chicago,Houston,1975,common,1.9,3.65,1.235,2.3725,0.76,1.46,6,2,12
+chi-hou,Chicago,Houston,1976,common,1.86,3.56,1.209,2.314,0.744,1.424,6,2,13
+chi-hou,Chicago,Houston,1977,common,1.86,3.56,1.209,2.314,0.744,1.424,6,2,14
+chi-hou,Chicago,Houston,1978,common,1.86,3.56,1.209,2.314,0.744,1.424,6,2,
+chi-hou,Chicago,Houston,1979,common,1.86,3.56,1.209,2.314,0.744,1.424,6,2,
+chi-hou,Chicago,Houston,1980,common,1.97,3.77,1.2805,2.4505,0.788,1.508,6,2,15
+chi-hou,Chicago,Houston,1981,common,2.29,4.39,1.4885,2.8535,0.916,1.756,6,2,16
+chi-hou,Chicago,Houston,1982,common,2.34,4.49,1.404,2.694,0.936,1.796,6,2,17
+chi-hou,Chicago,Houston,1983,common,2.34,4.49,1.404,2.694,0.936,1.796,6,2,
+chi-hou,Chicago,Houston,1984,common,2.18,4.18,1.308,2.508,0.872,1.672,6,2,18
+chi-hou,Chicago,Houston,1985,common,2.07,3.97,1.242,2.382,0.828,1.588,6,2,19
+chi-hou,Chicago,Houston,1986,common,1.79,3.44,1.074,2.064,0.7876,1.5136,6,2,20
+chi-hou,Chicago,Houston,1987,common,1.5,2.95,0.93,1.829,0.705,1.3865,6,2,21
+chi-hou,Chicago,Houston,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,6,2,22
+chi-hou,Chicago,Houston,1989,common,1.2,2.4,0.804,1.608,0.634,1.264,6,2,23
+chi-hou,Chicago,Houston,1990,common,1.195,2.39,0.7475,1.495,0.653,1.306,6,2,24
+chi-hou,Chicago,Houston,1991,common,1.15,2.3,0.7475,1.495,0.653,1.306,6,2,25
+chi-hou,Chicago,Houston,1992,common,1.15,2.3,0.7,1.4,0.65,1.3,6,2,26
+chi-hou,Chicago,Houston,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,6,2,27
+chi-hou,Chicago,Houston,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,6,2,27
+chi-hou,Chicago,Houston,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,6,2,28
+chi-hou,Chicago,Houston,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,6,2,28
+chi-bos,Chicago,Boston,1950,common,2.45,4.45,,,1.85,3.35,6,3,1
+chi-bos,Chicago,Boston,1951,common,2.45,4.45,,,1.85,3.35,6,3,
+chi-bos,Chicago,Boston,1952,common,2.4,4.4,,,1.8,3.3,6,3,2
+chi-bos,Chicago,Boston,1953,common,2.5,4.75,,,2,3.75,6,3,3
+chi-bos,Chicago,Boston,1954,common,2.5,4.75,,,2,3.75,6,3,
+chi-bos,Chicago,Boston,1955,common,2.5,4.75,,,2,3.75,6,3,
+chi-bos,Chicago,Boston,1956,common,2.5,4.75,,,2,3.75,6,3,
+chi-bos,Chicago,Boston,1957,common,2.5,4.75,,,2,3.75,6,3,
+chi-bos,Chicago,Boston,1958,common,2.5,4.75,,,2,3.75,6,3,
+chi-bos,Chicago,Boston,1959,common,2.3,4.3,,,1.8,3.3,6,3,4
+chi-bos,Chicago,Boston,1960,common,2.3,4.3,,,1.8,3.3,6,3,
+chi-bos,Chicago,Boston,1961,common,2.3,4.3,,,1.8,3.3,6,3,
+chi-bos,Chicago,Boston,1962,common,2.3,4.3,,,1.8,3.3,6,3,
+chi-bos,Chicago,Boston,1963,common,2.3,4.3,1.8,3.3,1.15,2.15,6,3,5
+chi-bos,Chicago,Boston,1964,common,2.3,4.3,1.8,3.3,1.15,2.15,6,3,
+chi-bos,Chicago,Boston,1965,common,2.25,4.25,1.65,3.15,1.15,2.15,6,3,6
+chi-bos,Chicago,Boston,1966,common,2.25,4.25,1.65,3.15,1.15,2.15,6,3,
+chi-bos,Chicago,Boston,1967,common,2.1,3.85,1.4,2.65,1.1,2.1,6,3,7
+chi-bos,Chicago,Boston,1968,common,2,3.75,1.4,2.65,1.1,2.1,6,3,8
+chi-bos,Chicago,Boston,1969,common,2,3.75,1.4,2.65,1.1,2.1,6,3,
+chi-bos,Chicago,Boston,1970,common,1.75,3.5,1.05,2.05,0.8,1.55,6,3,9
+chi-bos,Chicago,Boston,1971,common,1.75,3.5,1.05,2.05,0.8,1.55,6,3,10
+chi-bos,Chicago,Boston,1972,common,1.75,3.5,1.05,2.05,0.8,1.55,6,3,
+chi-bos,Chicago,Boston,1973,common,1.85,3.6,1.05,2.05,0.8,1.55,6,3,11
+chi-bos,Chicago,Boston,1974,common,1.85,3.6,1.05,2.05,0.8,1.55,6,3,
+chi-bos,Chicago,Boston,1975,common,1.9,3.65,1.235,2.3725,0.76,1.46,6,3,12
+chi-bos,Chicago,Boston,1976,common,1.86,3.56,1.209,2.314,0.744,1.424,6,3,13
+chi-bos,Chicago,Boston,1977,common,1.86,3.56,1.209,2.314,0.744,1.424,6,3,14
+chi-bos,Chicago,Boston,1978,common,1.86,3.56,1.209,2.314,0.744,1.424,6,3,
+chi-bos,Chicago,Boston,1979,common,1.86,3.56,1.209,2.314,0.744,1.424,6,3,
+chi-bos,Chicago,Boston,1980,common,1.97,3.77,1.2805,2.4505,0.788,1.508,6,3,15
+chi-bos,Chicago,Boston,1981,common,2.29,4.39,1.4885,2.8535,0.916,1.756,6,3,16
+chi-bos,Chicago,Boston,1982,common,2.34,4.49,1.404,2.694,0.936,1.796,6,3,17
+chi-bos,Chicago,Boston,1983,common,2.34,4.49,1.404,2.694,0.936,1.796,6,3,
+chi-bos,Chicago,Boston,1984,common,2.18,4.18,1.308,2.508,0.872,1.672,6,3,18
+chi-bos,Chicago,Boston,1985,common,2.07,3.97,1.242,2.382,0.828,1.588,6,3,19
+chi-bos,Chicago,Boston,1986,common,1.79,3.44,1.074,2.064,0.7876,1.5136,6,3,20
+chi-bos,Chicago,Boston,1987,common,1.5,2.95,0.93,1.829,0.705,1.3865,6,3,21
+chi-bos,Chicago,Boston,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,6,3,22
+chi-bos,Chicago,Boston,1989,common,1.2,2.4,0.804,1.608,0.634,1.264,6,3,23
+chi-bos,Chicago,Boston,1990,common,1.195,2.39,0.7475,1.495,0.653,1.306,6,3,24
+chi-bos,Chicago,Boston,1991,common,1.15,2.3,0.7475,1.495,0.653,1.306,6,3,25
+chi-bos,Chicago,Boston,1992,common,1.15,2.3,0.7,1.4,0.65,1.3,6,3,26
+chi-bos,Chicago,Boston,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,6,3,27
+chi-bos,Chicago,Boston,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,6,3,27
+chi-bos,Chicago,Boston,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,6,3,28
+chi-bos,Chicago,Boston,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,6,3,28
+phi-det,Philadelphia,Detroit,1950,common,1.8,3.3,,,1.2,2.2,7,1,1
+phi-det,Philadelphia,Detroit,1951,common,1.8,3.3,,,1.2,2.2,7,1,
+phi-det,Philadelphia,Detroit,1952,common,1.8,3.3,,,1.2,2.2,7,1,2
+phi-det,Philadelphia,Detroit,1953,common,1.8,3.3,,,1.4,2.65,7,1,3
+phi-det,Philadelphia,Detroit,1954,common,1.8,3.3,,,1.4,2.65,7,1,
+phi-det,Philadelphia,Detroit,1955,common,1.8,3.3,,,1.4,2.65,7,1,
+phi-det,Philadelphia,Detroit,1956,common,1.8,3.3,,,1.4,2.65,7,1,
+phi-det,Philadelphia,Detroit,1957,common,1.8,3.3,,,1.4,2.65,7,1,
+phi-det,Philadelphia,Detroit,1958,common,1.8,3.3,,,1.4,2.65,7,1,
+phi-det,Philadelphia,Detroit,1959,common,1.8,3.3,,,1.4,2.65,7,1,4
+phi-det,Philadelphia,Detroit,1960,common,1.8,3.3,,,1.4,2.65,7,1,
+phi-det,Philadelphia,Detroit,1961,common,1.8,3.3,,,1.4,2.65,7,1,
+phi-det,Philadelphia,Detroit,1962,common,1.8,3.3,,,1.4,2.65,7,1,
+phi-det,Philadelphia,Detroit,1963,common,1.8,3.3,1.4,2.65,1.05,2.05,7,1,5
+phi-det,Philadelphia,Detroit,1964,common,1.8,3.3,1.4,2.65,1.05,2.05,7,1,
+phi-det,Philadelphia,Detroit,1965,common,1.8,3.3,1.35,2.6,1.05,2.05,7,1,6
+phi-det,Philadelphia,Detroit,1966,common,1.8,3.3,1.35,2.6,1.05,2.05,7,1,
+phi-det,Philadelphia,Detroit,1967,common,1.8,3.3,1.35,2.6,1.05,2.05,7,1,7
+phi-det,Philadelphia,Detroit,1968,common,1.8,3.3,1.35,2.6,1.05,2.05,7,1,8
+phi-det,Philadelphia,Detroit,1969,common,1.8,3.3,1.35,2.6,1.05,2.05,7,1,
+phi-det,Philadelphia,Detroit,1970,common,1.55,3.05,1,2,0.8,1.55,7,1,9
+phi-det,Philadelphia,Detroit,1971,common,1.6,3.1,1,2,0.8,1.55,7,1,10
+phi-det,Philadelphia,Detroit,1972,common,1.6,3.1,1,2,0.8,1.55,7,1,
+phi-det,Philadelphia,Detroit,1973,common,1.69,3.29,1,2,0.8,1.55,7,1,11
+phi-det,Philadelphia,Detroit,1974,common,1.69,3.29,1,2,0.8,1.55,7,1,
+phi-det,Philadelphia,Detroit,1975,common,1.85,3.55,1.2025,2.3075,0.74,1.42,7,1,12
+phi-det,Philadelphia,Detroit,1976,common,1.86,3.56,1.209,2.314,0.744,1.424,7,1,13
+phi-det,Philadelphia,Detroit,1977,common,1.86,3.56,1.209,2.314,0.744,1.424,7,1,14
+phi-det,Philadelphia,Detroit,1978,common,1.86,3.56,1.209,2.314,0.744,1.424,7,1,
+phi-det,Philadelphia,Detroit,1979,common,1.86,3.56,1.209,2.314,0.744,1.424,7,1,
+phi-det,Philadelphia,Detroit,1980,common,1.97,3.77,1.2805,2.4505,0.788,1.508,7,1,15
+phi-det,Philadelphia,Detroit,1981,common,2.29,4.39,1.4885,2.8535,0.916,1.756,7,1,16
+phi-det,Philadelphia,Detroit,1982,common,2.34,4.49,1.404,2.694,0.936,1.796,7,1,17
+phi-det,Philadelphia,Detroit,1983,common,2.34,4.49,1.404,2.694,0.936,1.796,7,1,
+phi-det,Philadelphia,Detroit,1984,common,2.18,4.18,1.308,2.508,0.872,1.672,7,1,18
+phi-det,Philadelphia,Detroit,1985,common,2.07,3.97,1.242,2.382,0.828,1.588,7,1,19
+phi-det,Philadelphia,Detroit,1986,common,1.79,3.44,1.074,2.064,0.7876,1.5136,7,1,20
+phi-det,Philadelphia,Detroit,1987,common,1.5,2.95,0.93,1.829,0.705,1.3865,7,1,21
+phi-det,Philadelphia,Detroit,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,7,1,22
+phi-det,Philadelphia,Detroit,1989,common,1.2,2.4,0.804,1.608,0.634,1.264,7,1,23
+phi-det,Philadelphia,Detroit,1990,common,1.195,2.39,0.7475,1.495,0.653,1.306,7,1,24
+phi-det,Philadelphia,Detroit,1991,common,1.15,2.3,0.7475,1.495,0.653,1.306,7,1,25
+phi-det,Philadelphia,Detroit,1992,common,1.15,2.3,0.7,1.4,0.65,1.3,7,1,26
+phi-det,Philadelphia,Detroit,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,7,1,27
+phi-det,Philadelphia,Detroit,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,7,1,27
+phi-det,Philadelphia,Detroit,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,7,1,28
+phi-det,Philadelphia,Detroit,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,7,1,28
+phi-sf,Philadelphia,San Francisco,1950,common,3.7,6.7,,,3,5.5,7,2,1
+phi-sf,Philadelphia,San Francisco,1951,common,3.7,6.7,,,3,5.5,7,2,
+phi-sf,Philadelphia,San Francisco,1952,common,3.7,6.7,,,3,5.5,7,2,2
+phi-sf,Philadelphia,San Francisco,1953,common,3.8,7.05,,,3.1,5.85,7,2,3
+phi-sf,Philadelphia,San Francisco,1954,common,3.8,7.05,,,3.1,5.85,7,2,
+phi-sf,Philadelphia,San Francisco,1955,common,3.8,7.05,,,3.1,5.85,7,2,
+phi-sf,Philadelphia,San Francisco,1956,common,3.8,7.05,,,3.1,5.85,7,2,
+phi-sf,Philadelphia,San Francisco,1957,common,3.8,7.05,,,3.1,5.85,7,2,
+phi-sf,Philadelphia,San Francisco,1958,common,3.8,7.05,,,3.1,5.85,7,2,
+phi-sf,Philadelphia,San Francisco,1959,common,3.45,6.45,,,2.65,4.9,7,2,4
+phi-sf,Philadelphia,San Francisco,1960,common,3.45,6.45,,,2.65,4.9,7,2,
+phi-sf,Philadelphia,San Francisco,1961,common,3.45,6.45,,,2.65,4.9,7,2,
+phi-sf,Philadelphia,San Francisco,1962,common,3.45,6.45,,,2.65,4.9,7,2,
+phi-sf,Philadelphia,San Francisco,1963,common,3.45,6.45,2.65,4.9,1.5,2.75,7,2,5
+phi-sf,Philadelphia,San Francisco,1964,common,3.45,6.45,2.65,4.9,1.5,2.75,7,2,
+phi-sf,Philadelphia,San Francisco,1965,common,3,5.5,2.3,4.3,1.5,2.75,7,2,6
+phi-sf,Philadelphia,San Francisco,1966,common,3,5.5,2.3,4.3,1.5,2.75,7,2,
+phi-sf,Philadelphia,San Francisco,1967,common,2.65,4.9,1.95,3.7,1.5,2.75,7,2,7
+phi-sf,Philadelphia,San Francisco,1968,common,2.6,4.85,1.95,3.7,1.5,2.75,7,2,8
+phi-sf,Philadelphia,San Francisco,1969,common,2.6,4.85,1.95,3.7,1.5,2.75,7,2,
+phi-sf,Philadelphia,San Francisco,1970,common,2.25,4.5,1.35,2.6,1.15,2.15,7,2,9
+phi-sf,Philadelphia,San Francisco,1971,common,2.25,4.5,1.35,2.6,1.15,2.15,7,2,10
+phi-sf,Philadelphia,San Francisco,1972,common,2.25,4.5,1.35,2.6,1.15,2.15,7,2,
+phi-sf,Philadelphia,San Francisco,1973,common,2.37,4.67,1.35,2.6,1.15,2.15,7,2,11
+phi-sf,Philadelphia,San Francisco,1974,common,2.37,4.67,1.35,2.6,1.15,2.15,7,2,
+phi-sf,Philadelphia,San Francisco,1975,common,2.16,4.16,1.404,2.704,0.864,1.664,7,2,12
+phi-sf,Philadelphia,San Francisco,1976,common,2.06,3.96,1.339,2.574,0.824,1.584,7,2,13
+phi-sf,Philadelphia,San Francisco,1977,common,2.06,3.96,1.339,2.574,0.824,1.584,7,2,14
+phi-sf,Philadelphia,San Francisco,1978,common,2.06,3.96,1.339,2.574,0.824,1.584,7,2,
+phi-sf,Philadelphia,San Francisco,1979,common,2.06,3.96,1.339,2.574,0.824,1.584,7,2,
+phi-sf,Philadelphia,San Francisco,1980,common,2.17,4.17,1.4105,2.7105,0.868,1.668,7,2,15
+phi-sf,Philadelphia,San Francisco,1981,common,2.5,4.8,1.625,3.12,1,1.92,7,2,16
+phi-sf,Philadelphia,San Francisco,1982,common,2.7,5.15,1.62,3.09,1.08,2.06,7,2,17
+phi-sf,Philadelphia,San Francisco,1983,common,2.7,5.15,1.62,3.09,1.08,2.06,7,2,
+phi-sf,Philadelphia,San Francisco,1984,common,2.53,4.83,1.518,2.898,1.012,1.932,7,2,18
+phi-sf,Philadelphia,San Francisco,1985,common,2.33,4.43,1.398,2.658,0.932,1.772,7,2,19
+phi-sf,Philadelphia,San Francisco,1986,common,1.99,3.79,1.194,2.274,0.8756,1.6676,7,2,20
+phi-sf,Philadelphia,San Francisco,1987,common,1.58,3.08,0.9796,1.9096,0.7426,1.4476,7,2,21
+phi-sf,Philadelphia,San Francisco,1988,common,1.4,2.75,0.91,1.7875,0.7,1.375,7,2,22
+phi-sf,Philadelphia,San Francisco,1989,common,1.25,2.5,0.8375,1.675,0.665,1.3275,7,2,23
+phi-sf,Philadelphia,San Francisco,1990,common,1.245,2.49,0.748,1.496,0.6785,1.357,7,2,24
+phi-sf,Philadelphia,San Francisco,1991,common,1.2295,2.459,0.748,1.496,0.6785,1.357,7,2,25
+phi-sf,Philadelphia,San Francisco,1992,common,1.25,2.5,0.75,1.5,0.65,1.3,7,2,26
+phi-sf,Philadelphia,San Francisco,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,7,2,27
+phi-sf,Philadelphia,San Francisco,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,7,2,27
+phi-sf,Philadelphia,San Francisco,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,7,2,28
+phi-sf,Philadelphia,San Francisco,1994,res,1.4,2.8,0.85,1.7,0.75,1.5,7,2,28
+phi-dal-hou,Philadelphia,Dallas / Houston,1950,common,3,5.5,,,2.4,4.4,7,3,1
+phi-dal-hou,Philadelphia,Dallas / Houston,1951,common,3,5.5,,,2.4,4.4,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1952,common,2.8,5.05,,,2.2,3.95,7,3,2
+phi-dal-hou,Philadelphia,Dallas / Houston,1953,common,2.9,5.4,,,2.3,4.3,7,3,3
+phi-dal-hou,Philadelphia,Dallas / Houston,1954,common,2.9,5.4,,,2.3,4.3,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1955,common,2.9,5.4,,,2.3,4.3,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1956,common,2.9,5.4,,,2.3,4.3,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1957,common,2.9,5.4,,,2.3,4.3,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1958,common,2.9,5.4,,,2.3,4.3,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1959,common,2.6,4.85,,,2,3.75,7,3,4
+phi-dal-hou,Philadelphia,Dallas / Houston,1960,common,2.6,4.85,,,2,3.75,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1961,common,2.6,4.85,,,2,3.75,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1962,common,2.6,4.85,,,2,3.75,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1963,common,2.6,4.85,2,3.75,1.2,2.2,7,3,5
+phi-dal-hou,Philadelphia,Dallas / Houston,1964,common,2.6,4.85,2,3.75,1.2,2.2,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1965,common,2.4,4.4,1.75,3.25,1.2,2.2,7,3,6
+phi-dal-hou,Philadelphia,Dallas / Houston,1966,common,2.4,4.4,1.75,3.25,1.2,2.2,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1967,common,2.3,4.3,1.5,2.75,1.15,2.15,7,3,7
+phi-dal-hou,Philadelphia,Dallas / Houston,1968,common,2.2,4.2,1.5,2.75,1.15,2.15,7,3,8
+phi-dal-hou,Philadelphia,Dallas / Houston,1969,common,2.2,4.2,1.5,2.75,1.15,2.15,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1970,common,1.85,3.6,1.1,2.1,1.05,2.05,7,3,9
+phi-dal-hou,Philadelphia,Dallas / Houston,1971,common,1.85,3.6,1.1,2.1,1.05,2.05,7,3,10
+phi-dal-hou,Philadelphia,Dallas / Houston,1972,common,1.85,3.6,1.1,2.1,1.05,2.05,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1973,common,2.03,3.98,1.1,2.1,1.05,2.05,7,3,11
+phi-dal-hou,Philadelphia,Dallas / Houston,1974,common,2.03,3.98,1.1,2.1,1.05,2.05,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1975,common,1.96,3.76,1.274,2.444,0.784,1.504,7,3,12
+phi-dal-hou,Philadelphia,Dallas / Houston,1976,common,1.96,3.76,1.274,2.444,0.784,1.504,7,3,13
+phi-dal-hou,Philadelphia,Dallas / Houston,1977,common,1.96,3.76,1.274,2.444,0.784,1.504,7,3,14
+phi-dal-hou,Philadelphia,Dallas / Houston,1978,common,1.96,3.76,1.274,2.444,0.784,1.504,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1979,common,1.96,3.76,1.274,2.444,0.784,1.504,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1980,common,2.07,3.97,1.3455,2.5805,0.828,1.588,7,3,15
+phi-dal-hou,Philadelphia,Dallas / Houston,1981,common,2.4,4.6,1.56,2.99,0.96,1.84,7,3,16
+phi-dal-hou,Philadelphia,Dallas / Houston,1982,common,2.4,4.6,1.44,2.76,0.96,1.84,7,3,17
+phi-dal-hou,Philadelphia,Dallas / Houston,1983,common,2.4,4.6,1.44,2.76,0.96,1.84,7,3,
+phi-dal-hou,Philadelphia,Dallas / Houston,1984,common,2.24,4.29,1.344,2.574,0.896,1.716,7,3,18
+phi-dal-hou,Philadelphia,Dallas / Houston,1985,common,2.12,4.07,1.272,2.442,0.848,1.628,7,3,19
+phi-dal-hou,Philadelphia,Dallas / Houston,1986,common,1.84,3.54,1.104,2.124,0.8096,1.5576,7,3,20
+phi-dal-hou,Philadelphia,Dallas / Houston,1987,common,1.51,2.96,0.9362,1.8352,0.7097,1.3912,7,3,21
+phi-dal-hou,Philadelphia,Dallas / Houston,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,7,3,22
+phi-dal-hou,Philadelphia,Dallas / Houston,1989,common,1.25,2.5,0.8375,1.675,0.6525,1.3025,7,3,23
+phi-dal-hou,Philadelphia,Dallas / Houston,1990,common,1.245,2.49,0.748,1.496,0.6655,1.331,7,3,24
+phi-dal-hou,Philadelphia,Dallas / Houston,1991,common,1.22,2.44,0.748,1.496,0.6655,1.331,7,3,25
+phi-dal-hou,Philadelphia,Dallas / Houston,1992,common,1.2,2.4,0.75,1.5,0.65,1.3,7,3,26
+phi-dal-hou,Philadelphia,Dallas / Houston,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,7,3,27
+phi-dal-hou,Philadelphia,Dallas / Houston,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,7,3,27
+phi-dal-hou,Philadelphia,Dallas / Houston,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,7,3,28
+phi-dal-hou,Philadelphia,Dallas / Houston,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,7,3,28
+det-sf,Detroit,San Francisco,1950,common,3.6,6.6,,,2.8,5.05,8,1,1
+det-sf,Detroit,San Francisco,1951,common,3.6,6.6,,,2.8,5.05,8,1,
+det-sf,Detroit,San Francisco,1952,common,3.55,6.55,,,2.75,5,8,1,2
+det-sf,Detroit,San Francisco,1953,common,3.55,6.55,,,2.9,5.4,8,1,3
+det-sf,Detroit,San Francisco,1954,common,3.55,6.55,,,2.9,5.4,8,1,
+det-sf,Detroit,San Francisco,1955,common,3.55,6.55,,,2.9,5.4,8,1,
+det-sf,Detroit,San Francisco,1956,common,3.55,6.55,,,2.9,5.4,8,1,
+det-sf,Detroit,San Francisco,1957,common,3.55,6.55,,,2.9,5.4,8,1,
+det-sf,Detroit,San Francisco,1958,common,3.55,6.55,,,2.9,5.4,8,1,
+det-sf,Detroit,San Francisco,1959,common,3.2,5.95,,,2.55,4.8,8,1,4
+det-sf,Detroit,San Francisco,1960,common,3.2,5.95,,,2.55,4.8,8,1,
+det-sf,Detroit,San Francisco,1961,common,3.2,5.95,,,2.55,4.8,8,1,
+det-sf,Detroit,San Francisco,1962,common,3.2,5.95,,,2.55,4.8,8,1,
+det-sf,Detroit,San Francisco,1963,common,3.2,5.95,2.55,4.8,1.5,2.75,8,1,5
+det-sf,Detroit,San Francisco,1964,common,3.2,5.95,2.55,4.8,1.5,2.75,8,1,
+det-sf,Detroit,San Francisco,1965,common,2.9,5.4,2.1,3.85,1.5,2.75,8,1,6
+det-sf,Detroit,San Francisco,1966,common,2.9,5.4,2.1,3.85,1.5,2.75,8,1,
+det-sf,Detroit,San Francisco,1967,common,2.65,4.9,1.95,3.7,1.5,2.75,8,1,7
+det-sf,Detroit,San Francisco,1968,common,2.6,4.85,1.95,3.7,1.5,2.75,8,1,8
+det-sf,Detroit,San Francisco,1969,common,2.6,4.85,1.95,3.7,1.5,2.75,8,1,
+det-sf,Detroit,San Francisco,1970,common,2.25,4.5,1.35,2.6,1.15,2.15,8,1,9
+det-sf,Detroit,San Francisco,1971,common,2.25,4.5,1.35,2.6,1.15,2.15,8,1,10
+det-sf,Detroit,San Francisco,1972,common,2.25,4.5,1.35,2.6,1.15,2.15,8,1,
+det-sf,Detroit,San Francisco,1973,common,2.37,4.67,1.35,2.6,1.15,2.15,8,1,11
+det-sf,Detroit,San Francisco,1974,common,2.37,4.67,1.35,2.6,1.15,2.15,8,1,
+det-sf,Detroit,San Francisco,1975,common,2.16,4.16,1.404,2.704,0.864,1.664,8,1,12
+det-sf,Detroit,San Francisco,1976,common,2.06,3.96,1.339,2.574,0.824,1.584,8,1,13
+det-sf,Detroit,San Francisco,1977,common,2.06,3.96,1.339,2.574,0.824,1.584,8,1,14
+det-sf,Detroit,San Francisco,1978,common,2.06,3.96,1.339,2.574,0.824,1.584,8,1,
+det-sf,Detroit,San Francisco,1979,common,2.06,3.96,1.339,2.574,0.824,1.584,8,1,
+det-sf,Detroit,San Francisco,1980,common,2.17,4.17,1.4105,2.7105,0.868,1.668,8,1,15
+det-sf,Detroit,San Francisco,1981,common,2.5,4.8,1.625,3.12,1,1.92,8,1,16
+det-sf,Detroit,San Francisco,1982,common,2.7,5.15,1.62,3.09,1.08,2.06,8,1,17
+det-sf,Detroit,San Francisco,1983,common,2.7,5.15,1.62,3.09,1.08,2.06,8,1,
+det-sf,Detroit,San Francisco,1984,common,2.53,4.83,1.518,2.898,1.012,1.932,8,1,18
+det-sf,Detroit,San Francisco,1985,common,2.33,4.43,1.398,2.658,0.932,1.772,8,1,19
+det-sf,Detroit,San Francisco,1986,common,1.99,3.79,1.194,2.274,0.8756,1.6676,8,1,20
+det-sf,Detroit,San Francisco,1987,common,1.58,3.08,0.9796,1.9096,0.7426,1.4476,8,1,21
+det-sf,Detroit,San Francisco,1988,common,1.4,2.75,0.91,1.7875,0.7,1.375,8,1,22
+det-sf,Detroit,San Francisco,1989,common,1.25,2.5,0.8375,1.675,0.665,1.3275,8,1,23
+det-sf,Detroit,San Francisco,1990,common,1.245,2.49,0.748,1.496,0.6785,1.357,8,1,24
+det-sf,Detroit,San Francisco,1991,common,1.2295,2.459,0.748,1.496,0.6785,1.357,8,1,25
+det-sf,Detroit,San Francisco,1992,common,1.25,2.5,0.75,1.5,0.65,1.3,8,1,26
+det-sf,Detroit,San Francisco,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,8,1,27
+det-sf,Detroit,San Francisco,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,8,1,27
+det-sf,Detroit,San Francisco,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,8,1,28
+det-sf,Detroit,San Francisco,1994,res,1.4,2.8,0.85,1.7,0.75,1.5,8,1,28
+det-dal,Detroit,Dallas,1950,common,2.65,4.9,,,2.05,3.8,8,2,1
+det-dal,Detroit,Dallas,1951,common,2.65,4.9,,,2.05,3.8,8,2,
+det-dal,Detroit,Dallas,1952,common,2.5,4.5,,,1.9,3.4,8,2,2
+det-dal,Detroit,Dallas,1953,common,2.6,4.85,,,2.05,3.8,8,2,3
+det-dal,Detroit,Dallas,1954,common,2.6,4.85,,,2.05,3.8,8,2,
+det-dal,Detroit,Dallas,1955,common,2.6,4.85,,,2.05,3.8,8,2,
+det-dal,Detroit,Dallas,1956,common,2.6,4.85,,,2.05,3.8,8,2,
+det-dal,Detroit,Dallas,1957,common,2.6,4.85,,,2.05,3.8,8,2,
+det-dal,Detroit,Dallas,1958,common,2.6,4.85,,,2.05,3.8,8,2,
+det-dal,Detroit,Dallas,1959,common,2.35,4.35,,,1.8,3.3,8,2,4
+det-dal,Detroit,Dallas,1960,common,2.35,4.35,,,1.8,3.3,8,2,
+det-dal,Detroit,Dallas,1961,common,2.35,4.35,,,1.8,3.3,8,2,
+det-dal,Detroit,Dallas,1962,common,2.35,4.35,,,1.8,3.3,8,2,
+det-dal,Detroit,Dallas,1963,common,2.35,4.35,1.8,3.3,1.15,2.15,8,2,5
+det-dal,Detroit,Dallas,1964,common,2.35,4.35,1.8,3.3,1.15,2.15,8,2,
+det-dal,Detroit,Dallas,1965,common,2.3,4.3,1.65,3.15,1.15,2.15,8,2,6
+det-dal,Detroit,Dallas,1966,common,2.3,4.3,1.65,3.15,1.15,2.15,8,2,
+det-dal,Detroit,Dallas,1967,common,2.3,4.3,1.5,2.75,1.15,2.15,8,2,7
+det-dal,Detroit,Dallas,1968,common,2.2,4.2,1.5,2.75,1.15,2.15,8,2,8
+det-dal,Detroit,Dallas,1969,common,2.2,4.2,1.5,2.75,1.15,2.15,8,2,
+det-dal,Detroit,Dallas,1970,common,1.85,3.6,1.1,2.1,1.05,2.05,8,2,9
+det-dal,Detroit,Dallas,1971,common,1.85,3.6,1.1,2.1,1.05,2.05,8,2,10
+det-dal,Detroit,Dallas,1972,common,1.85,3.6,1.1,2.1,1.05,2.05,8,2,
+det-dal,Detroit,Dallas,1973,common,2.03,3.98,1.1,2.1,1.05,2.05,8,2,11
+det-dal,Detroit,Dallas,1974,common,2.03,3.98,1.1,2.1,1.05,2.05,8,2,
+det-dal,Detroit,Dallas,1975,common,1.96,3.76,1.274,2.444,0.784,1.504,8,2,12
+det-dal,Detroit,Dallas,1976,common,1.96,3.76,1.274,2.444,0.784,1.504,8,2,13
+det-dal,Detroit,Dallas,1977,common,1.96,3.76,1.274,2.444,0.784,1.504,8,2,14
+det-dal,Detroit,Dallas,1978,common,1.96,3.76,1.274,2.444,0.784,1.504,8,2,
+det-dal,Detroit,Dallas,1979,common,1.96,3.76,1.274,2.444,0.784,1.504,8,2,
+det-dal,Detroit,Dallas,1980,common,2.07,3.97,1.3455,2.5805,0.828,1.588,8,2,15
+det-dal,Detroit,Dallas,1981,common,2.4,4.6,1.56,2.99,0.96,1.84,8,2,16
+det-dal,Detroit,Dallas,1982,common,2.4,4.6,1.44,2.76,0.96,1.84,8,2,17
+det-dal,Detroit,Dallas,1983,common,2.4,4.6,1.44,2.76,0.96,1.84,8,2,
+det-dal,Detroit,Dallas,1984,common,2.24,4.29,1.344,2.574,0.896,1.716,8,2,18
+det-dal,Detroit,Dallas,1985,common,2.12,4.07,1.272,2.442,0.848,1.628,8,2,19
+det-dal,Detroit,Dallas,1986,common,1.84,3.54,1.104,2.124,0.8096,1.5576,8,2,20
+det-dal,Detroit,Dallas,1987,common,1.51,2.96,0.9362,1.8352,0.7097,1.3912,8,2,21
+det-dal,Detroit,Dallas,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,8,2,22
+det-dal,Detroit,Dallas,1989,common,1.25,2.5,0.8375,1.675,0.6525,1.3025,8,2,23
+det-dal,Detroit,Dallas,1990,common,1.245,2.49,0.748,1.496,0.6655,1.331,8,2,24
+det-dal,Detroit,Dallas,1991,common,1.22,2.44,0.748,1.496,0.6655,1.331,8,2,25
+det-dal,Detroit,Dallas,1992,common,1.2,2.4,0.75,1.5,0.65,1.3,8,2,26
+det-dal,Detroit,Dallas,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,8,2,27
+det-dal,Detroit,Dallas,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,8,2,27
+det-dal,Detroit,Dallas,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,8,2,28
+det-dal,Detroit,Dallas,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,8,2,28
+det-hou,Detroit,Houston,1950,common,2.75,5,,,2.15,3.9,8,3,1
+det-hou,Detroit,Houston,1951,common,2.75,5,,,2.15,3.9,8,3,
+det-hou,Detroit,Houston,1952,common,2.7,4.95,,,2.1,3.85,8,3,2
+det-hou,Detroit,Houston,1953,common,2.8,5.3,,,2.25,4.25,8,3,3
+det-hou,Detroit,Houston,1954,common,2.8,5.3,,,2.25,4.25,8,3,
+det-hou,Detroit,Houston,1955,common,2.8,5.3,,,2.25,4.25,8,3,
+det-hou,Detroit,Houston,1956,common,2.8,5.3,,,2.25,4.25,8,3,
+det-hou,Detroit,Houston,1957,common,2.8,5.3,,,2.25,4.25,8,3,
+det-hou,Detroit,Houston,1958,common,2.8,5.3,,,2.25,4.25,8,3,
+det-hou,Detroit,Houston,1959,common,2.4,4.4,,,1.85,3.35,8,3,4
+det-hou,Detroit,Houston,1960,common,2.4,4.4,,,1.85,3.35,8,3,
+det-hou,Detroit,Houston,1961,common,2.4,4.4,,,1.85,3.35,8,3,
+det-hou,Detroit,Houston,1962,common,2.4,4.4,,,1.85,3.35,8,3,
+det-hou,Detroit,Houston,1963,common,2.4,4.4,1.85,3.35,1.2,2.2,8,3,5
+det-hou,Detroit,Houston,1964,common,2.4,4.4,1.85,3.35,1.2,2.2,8,3,
+det-hou,Detroit,Houston,1965,common,2.35,4.35,1.7,3.2,1.2,2.2,8,3,6
+det-hou,Detroit,Houston,1966,common,2.35,4.35,1.7,3.2,1.2,2.2,8,3,
+det-hou,Detroit,Houston,1967,common,2.3,4.3,1.5,2.75,1.15,2.15,8,3,7
+det-hou,Detroit,Houston,1968,common,2.2,4.2,1.5,2.75,1.15,2.15,8,3,8
+det-hou,Detroit,Houston,1969,common,2.2,4.2,1.5,2.75,1.15,2.15,8,3,
+det-hou,Detroit,Houston,1970,common,1.85,3.6,1.1,2.1,1.05,2.05,8,3,9
+det-hou,Detroit,Houston,1971,common,1.85,3.6,1.1,2.1,1.05,2.05,8,3,10
+det-hou,Detroit,Houston,1972,common,1.85,3.6,1.1,2.1,1.05,2.05,8,3,
+det-hou,Detroit,Houston,1973,common,2.03,3.98,1.1,2.1,1.05,2.05,8,3,11
+det-hou,Detroit,Houston,1974,common,2.03,3.98,1.1,2.1,1.05,2.05,8,3,
+det-hou,Detroit,Houston,1975,common,1.96,3.76,1.274,2.444,0.784,1.504,8,3,12
+det-hou,Detroit,Houston,1976,common,1.96,3.76,1.274,2.444,0.784,1.504,8,3,13
+det-hou,Detroit,Houston,1977,common,1.96,3.76,1.274,2.444,0.784,1.504,8,3,14
+det-hou,Detroit,Houston,1978,common,1.96,3.76,1.274,2.444,0.784,1.504,8,3,
+det-hou,Detroit,Houston,1979,common,1.96,3.76,1.274,2.444,0.784,1.504,8,3,
+det-hou,Detroit,Houston,1980,common,2.07,3.97,1.3455,2.5805,0.828,1.588,8,3,15
+det-hou,Detroit,Houston,1981,common,2.4,4.6,1.56,2.99,0.96,1.84,8,3,16
+det-hou,Detroit,Houston,1982,common,2.4,4.6,1.44,2.76,0.96,1.84,8,3,17
+det-hou,Detroit,Houston,1983,common,2.4,4.6,1.44,2.76,0.96,1.84,8,3,
+det-hou,Detroit,Houston,1984,common,2.24,4.29,1.344,2.574,0.896,1.716,8,3,18
+det-hou,Detroit,Houston,1985,common,2.12,4.07,1.272,2.442,0.848,1.628,8,3,19
+det-hou,Detroit,Houston,1986,common,1.84,3.54,1.104,2.124,0.8096,1.5576,8,3,20
+det-hou,Detroit,Houston,1987,common,1.51,2.96,0.9362,1.8352,0.7097,1.3912,8,3,21
+det-hou,Detroit,Houston,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,8,3,22
+det-hou,Detroit,Houston,1989,common,1.25,2.5,0.8375,1.675,0.6525,1.3025,8,3,23
+det-hou,Detroit,Houston,1990,common,1.245,2.49,0.748,1.496,0.6655,1.331,8,3,24
+det-hou,Detroit,Houston,1991,common,1.22,2.44,0.748,1.496,0.6655,1.331,8,3,25
+det-hou,Detroit,Houston,1992,common,1.2,2.4,0.75,1.5,0.65,1.3,8,3,26
+det-hou,Detroit,Houston,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,8,3,27
+det-hou,Detroit,Houston,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,8,3,27
+det-hou,Detroit,Houston,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,8,3,28
+det-hou,Detroit,Houston,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,8,3,28
+sf-dal,San Francisco,Dallas,1950,common,3.1,5.6,,,2.45,4.45,9,1,1
+sf-dal,San Francisco,Dallas,1951,common,3.1,5.6,,,2.45,4.45,9,1,
+sf-dal,San Francisco,Dallas,1952,common,3.05,5.55,,,2.45,4.45,9,1,2
+sf-dal,San Francisco,Dallas,1953,common,3.15,5.9,,,2.55,4.8,9,1,3
+sf-dal,San Francisco,Dallas,1954,common,3.15,5.9,,,2.55,4.8,9,1,
+sf-dal,San Francisco,Dallas,1955,common,3.15,5.9,,,2.55,4.8,9,1,
+sf-dal,San Francisco,Dallas,1956,common,3.15,5.9,,,2.55,4.8,9,1,
+sf-dal,San Francisco,Dallas,1957,common,3.15,5.9,,,2.55,4.8,9,1,
+sf-dal,San Francisco,Dallas,1958,common,3.15,5.9,,,2.55,4.8,9,1,
+sf-dal,San Francisco,Dallas,1959,common,2.7,4.95,,,2.1,3.85,9,1,4
+sf-dal,San Francisco,Dallas,1960,common,2.7,4.95,,,2.1,3.85,9,1,
+sf-dal,San Francisco,Dallas,1961,common,2.7,4.95,,,2.1,3.85,9,1,
+sf-dal,San Francisco,Dallas,1962,common,2.7,4.95,,,2.1,3.85,9,1,
+sf-dal,San Francisco,Dallas,1963,common,2.7,4.95,2.1,3.85,1.4,2.65,9,1,5
+sf-dal,San Francisco,Dallas,1964,common,2.7,4.95,2.1,3.85,1.4,2.65,9,1,
+sf-dal,San Francisco,Dallas,1965,common,2.6,4.85,1.8,3.3,1.4,2.65,9,1,6
+sf-dal,San Francisco,Dallas,1966,common,2.6,4.85,1.8,3.3,1.4,2.65,9,1,
+sf-dal,San Francisco,Dallas,1967,common,2.4,4.4,1.7,3.2,1.35,2.6,9,1,7
+sf-dal,San Francisco,Dallas,1968,common,2.35,4.35,1.7,3.2,1.35,2.6,9,1,8
+sf-dal,San Francisco,Dallas,1969,common,2.35,4.35,1.7,3.2,1.35,2.6,9,1,
+sf-dal,San Francisco,Dallas,1970,common,2.05,4.05,1.25,2.5,1.05,2.05,9,1,9
+sf-dal,San Francisco,Dallas,1971,common,2.05,4.05,1.25,2.5,1.05,2.05,9,1,10
+sf-dal,San Francisco,Dallas,1972,common,2.05,4.05,1.25,2.5,1.05,2.05,9,1,
+sf-dal,San Francisco,Dallas,1973,common,2.19,4.29,1.25,2.5,1.05,2.05,9,1,11
+sf-dal,San Francisco,Dallas,1974,common,2.19,4.29,1.25,2.5,1.05,2.05,9,1,
+sf-dal,San Francisco,Dallas,1975,common,2.06,3.96,1.339,2.574,0.824,1.584,9,1,12
+sf-dal,San Francisco,Dallas,1976,common,1.96,3.76,1.274,2.444,0.784,1.504,9,1,13
+sf-dal,San Francisco,Dallas,1977,common,1.96,3.76,1.274,2.444,0.784,1.504,9,1,14
+sf-dal,San Francisco,Dallas,1978,common,1.96,3.76,1.274,2.444,0.784,1.504,9,1,
+sf-dal,San Francisco,Dallas,1979,common,1.96,3.76,1.274,2.444,0.784,1.504,9,1,
+sf-dal,San Francisco,Dallas,1980,common,2.07,3.97,1.3455,2.5805,0.828,1.588,9,1,15
+sf-dal,San Francisco,Dallas,1981,common,2.4,4.6,1.56,2.99,0.96,1.84,9,1,16
+sf-dal,San Francisco,Dallas,1982,common,2.4,4.6,1.44,2.76,0.96,1.84,9,1,17
+sf-dal,San Francisco,Dallas,1983,common,2.4,4.6,1.44,2.76,0.96,1.84,9,1,
+sf-dal,San Francisco,Dallas,1984,common,2.24,4.29,1.344,2.574,0.896,1.716,9,1,18
+sf-dal,San Francisco,Dallas,1985,common,2.12,4.07,1.272,2.442,0.848,1.628,9,1,19
+sf-dal,San Francisco,Dallas,1986,common,1.84,3.54,1.104,2.124,0.8096,1.5576,9,1,20
+sf-dal,San Francisco,Dallas,1987,common,1.51,2.96,0.9362,1.8352,0.7097,1.3912,9,1,21
+sf-dal,San Francisco,Dallas,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,9,1,22
+sf-dal,San Francisco,Dallas,1989,common,1.25,2.5,0.8375,1.675,0.6525,1.3025,9,1,23
+sf-dal,San Francisco,Dallas,1990,common,1.245,2.49,0.748,1.496,0.6655,1.331,9,1,24
+sf-dal,San Francisco,Dallas,1991,common,1.22,2.44,0.748,1.496,0.6655,1.331,9,1,25
+sf-dal,San Francisco,Dallas,1992,common,1.2,2.4,0.75,1.5,0.65,1.3,9,1,26
+sf-dal,San Francisco,Dallas,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,9,1,27
+sf-dal,San Francisco,Dallas,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,9,1,27
+sf-dal,San Francisco,Dallas,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,9,1,28
+sf-dal,San Francisco,Dallas,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,9,1,28
+sf-hou,San Francisco,Houston,1950,common,3.3,6.05,,,2.65,4.9,9,2,1
+sf-hou,San Francisco,Houston,1951,common,3.3,6.05,,,2.65,4.9,9,2,
+sf-hou,San Francisco,Houston,1952,common,3.3,6.05,,,2.65,4.9,9,2,2
+sf-hou,San Francisco,Houston,1953,common,3.3,6.05,,,2.65,4.9,9,2,3
+sf-hou,San Francisco,Houston,1954,common,3.3,6.05,,,2.65,4.9,9,2,
+sf-hou,San Francisco,Houston,1955,common,3.3,6.05,,,2.65,4.9,9,2,
+sf-hou,San Francisco,Houston,1956,common,3.3,6.05,,,2.65,4.9,9,2,
+sf-hou,San Francisco,Houston,1957,common,3.3,6.05,,,2.65,4.9,9,2,
+sf-hou,San Francisco,Houston,1958,common,3.3,6.05,,,2.65,4.9,9,2,
+sf-hou,San Francisco,Houston,1959,common,2.95,5.45,,,2.3,4.3,9,2,4
+sf-hou,San Francisco,Houston,1960,common,2.95,5.45,,,2.3,4.3,9,2,
+sf-hou,San Francisco,Houston,1961,common,2.95,5.45,,,2.3,4.3,9,2,
+sf-hou,San Francisco,Houston,1962,common,2.95,5.45,,,2.3,4.3,9,2,
+sf-hou,San Francisco,Houston,1963,common,2.95,5.45,2.3,4.3,1.4,2.65,9,2,5
+sf-hou,San Francisco,Houston,1964,common,2.95,5.45,2.3,4.3,1.4,2.65,9,2,
+sf-hou,San Francisco,Houston,1965,common,2.7,4.95,2,3.75,1.4,2.65,9,2,6
+sf-hou,San Francisco,Houston,1966,common,2.7,4.95,2,3.75,1.4,2.65,9,2,
+sf-hou,San Francisco,Houston,1967,common,2.4,4.4,1.7,3.2,1.35,2.6,9,2,7
+sf-hou,San Francisco,Houston,1968,common,2.35,4.35,1.7,3.2,1.35,2.6,9,2,8
+sf-hou,San Francisco,Houston,1969,common,2.35,4.35,1.7,3.2,1.35,2.6,9,2,
+sf-hou,San Francisco,Houston,1970,common,2.05,4.05,1.25,2.5,1.05,2.05,9,2,9
+sf-hou,San Francisco,Houston,1971,common,2.05,4.05,1.25,2.5,1.05,2.05,9,2,10
+sf-hou,San Francisco,Houston,1972,common,2.05,4.05,1.25,2.5,1.05,2.05,9,2,
+sf-hou,San Francisco,Houston,1973,common,2.19,4.29,1.25,2.5,1.05,2.05,9,2,11
+sf-hou,San Francisco,Houston,1974,common,2.19,4.29,1.25,2.5,1.05,2.05,9,2,
+sf-hou,San Francisco,Houston,1975,common,2.06,3.96,1.339,2.574,0.824,1.584,9,2,12
+sf-hou,San Francisco,Houston,1976,common,1.96,3.76,1.274,2.444,0.784,1.504,9,2,13
+sf-hou,San Francisco,Houston,1977,common,1.96,3.76,1.274,2.444,0.784,1.504,9,2,14
+sf-hou,San Francisco,Houston,1978,common,1.96,3.76,1.274,2.444,0.784,1.504,9,2,
+sf-hou,San Francisco,Houston,1979,common,1.96,3.76,1.274,2.444,0.784,1.504,9,2,
+sf-hou,San Francisco,Houston,1980,common,2.07,3.97,1.3455,2.5805,0.828,1.588,9,2,15
+sf-hou,San Francisco,Houston,1981,common,2.4,4.6,1.56,2.99,0.96,1.84,9,2,16
+sf-hou,San Francisco,Houston,1982,common,2.4,4.6,1.44,2.76,0.96,1.84,9,2,17
+sf-hou,San Francisco,Houston,1983,common,2.4,4.6,1.44,2.76,0.96,1.84,9,2,
+sf-hou,San Francisco,Houston,1984,common,2.24,4.29,1.344,2.574,0.896,1.716,9,2,18
+sf-hou,San Francisco,Houston,1985,common,2.12,4.07,1.272,2.442,0.848,1.628,9,2,19
+sf-hou,San Francisco,Houston,1986,common,1.84,3.54,1.104,2.124,0.8096,1.5576,9,2,20
+sf-hou,San Francisco,Houston,1987,common,1.51,2.96,0.9362,1.8352,0.7097,1.3912,9,2,21
+sf-hou,San Francisco,Houston,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,9,2,22
+sf-hou,San Francisco,Houston,1989,common,1.25,2.5,0.8375,1.675,0.6525,1.3025,9,2,23
+sf-hou,San Francisco,Houston,1990,common,1.245,2.49,0.748,1.496,0.6655,1.331,9,2,24
+sf-hou,San Francisco,Houston,1991,common,1.22,2.44,0.748,1.496,0.6655,1.331,9,2,25
+sf-hou,San Francisco,Houston,1992,common,1.2,2.4,0.75,1.5,0.65,1.3,9,2,26
+sf-hou,San Francisco,Houston,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,9,2,27
+sf-hou,San Francisco,Houston,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,9,2,27
+sf-hou,San Francisco,Houston,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,9,2,28
+sf-hou,San Francisco,Houston,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,9,2,28
+sf-bos,San Francisco,Boston,1950,common,3.7,6.7,,,3,5.5,9,3,1
+sf-bos,San Francisco,Boston,1951,common,3.7,6.7,,,3,5.5,9,3,
+sf-bos,San Francisco,Boston,1952,common,3.7,6.7,,,3,5.5,9,3,2
+sf-bos,San Francisco,Boston,1953,common,3.8,7.05,,,3.1,5.85,9,3,3
+sf-bos,San Francisco,Boston,1954,common,3.8,7.05,,,3.1,5.85,9,3,
+sf-bos,San Francisco,Boston,1955,common,3.8,7.05,,,3.1,5.85,9,3,
+sf-bos,San Francisco,Boston,1956,common,3.8,7.05,,,3.1,5.85,9,3,
+sf-bos,San Francisco,Boston,1957,common,3.8,7.05,,,3.1,5.85,9,3,
+sf-bos,San Francisco,Boston,1958,common,3.8,7.05,,,3.1,5.85,9,3,
+sf-bos,San Francisco,Boston,1959,common,3.45,6.45,,,2.65,4.9,9,3,4
+sf-bos,San Francisco,Boston,1960,common,3.45,6.45,,,2.65,4.9,9,3,
+sf-bos,San Francisco,Boston,1961,common,3.45,6.45,,,2.65,4.9,9,3,
+sf-bos,San Francisco,Boston,1962,common,3.45,6.45,,,2.65,4.9,9,3,
+sf-bos,San Francisco,Boston,1963,common,3.45,6.45,2.65,4.9,1.5,2.75,9,3,5
+sf-bos,San Francisco,Boston,1964,common,3.45,6.45,2.65,4.9,1.5,2.75,9,3,
+sf-bos,San Francisco,Boston,1965,common,3,5.5,2.3,4.3,1.5,2.75,9,3,6
+sf-bos,San Francisco,Boston,1966,common,3,5.5,2.3,4.3,1.5,2.75,9,3,
+sf-bos,San Francisco,Boston,1967,common,2.65,4.9,1.95,3.7,1.5,2.75,9,3,7
+sf-bos,San Francisco,Boston,1968,common,2.6,4.85,1.95,3.7,1.5,2.75,9,3,8
+sf-bos,San Francisco,Boston,1969,common,2.6,4.85,1.95,3.7,1.5,2.75,9,3,
+sf-bos,San Francisco,Boston,1970,common,2.25,4.5,1.35,2.6,1.15,2.15,9,3,9
+sf-bos,San Francisco,Boston,1971,common,2.25,4.5,1.35,2.6,1.15,2.15,9,3,10
+sf-bos,San Francisco,Boston,1972,common,2.25,4.5,1.35,2.6,1.15,2.15,9,3,
+sf-bos,San Francisco,Boston,1973,common,2.37,4.67,1.35,2.6,1.15,2.15,9,3,11
+sf-bos,San Francisco,Boston,1974,common,2.37,4.67,1.35,2.6,1.15,2.15,9,3,
+sf-bos,San Francisco,Boston,1975,common,2.16,4.16,1.404,2.704,0.864,1.664,9,3,12
+sf-bos,San Francisco,Boston,1976,common,2.06,3.96,1.339,2.574,0.824,1.584,9,3,13
+sf-bos,San Francisco,Boston,1977,common,2.06,3.96,1.339,2.574,0.824,1.584,9,3,14
+sf-bos,San Francisco,Boston,1978,common,2.06,3.96,1.339,2.574,0.824,1.584,9,3,
+sf-bos,San Francisco,Boston,1979,common,2.06,3.96,1.339,2.574,0.824,1.584,9,3,
+sf-bos,San Francisco,Boston,1980,common,2.17,4.17,1.4105,2.7105,0.868,1.668,9,3,15
+sf-bos,San Francisco,Boston,1981,common,2.5,4.8,1.625,3.12,1,1.92,9,3,16
+sf-bos,San Francisco,Boston,1982,common,2.7,5.15,1.62,3.09,1.08,2.06,9,3,17
+sf-bos,San Francisco,Boston,1983,common,2.7,5.15,1.62,3.09,1.08,2.06,9,3,
+sf-bos,San Francisco,Boston,1984,common,2.53,4.83,1.518,2.898,1.012,1.932,9,3,18
+sf-bos,San Francisco,Boston,1985,common,2.33,4.43,1.398,2.658,0.932,1.772,9,3,19
+sf-bos,San Francisco,Boston,1986,common,1.99,3.79,1.194,2.274,0.8756,1.6676,9,3,20
+sf-bos,San Francisco,Boston,1987,common,1.58,3.08,0.9796,1.9096,0.7426,1.4476,9,3,21
+sf-bos,San Francisco,Boston,1988,common,1.4,2.75,0.91,1.7875,0.7,1.375,9,3,22
+sf-bos,San Francisco,Boston,1989,common,1.25,2.5,0.8375,1.675,0.665,1.3275,9,3,23
+sf-bos,San Francisco,Boston,1990,common,1.245,2.49,0.748,1.496,0.6785,1.357,9,3,24
+sf-bos,San Francisco,Boston,1991,common,1.2295,2.459,0.748,1.496,0.6785,1.357,9,3,25
+sf-bos,San Francisco,Boston,1992,common,1.25,2.5,0.75,1.5,0.65,1.3,9,3,26
+sf-bos,San Francisco,Boston,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,9,3,27
+sf-bos,San Francisco,Boston,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,9,3,27
+sf-bos,San Francisco,Boston,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,9,3,28
+sf-bos,San Francisco,Boston,1994,res,1.4,2.8,0.85,1.7,0.75,1.5,9,3,28
+dc-nyc,Washington DC,New York City,1950,common,1.2,2.2,,,0.7,1.2,10,1,1
+dc-nyc,Washington DC,New York City,1951,common,1.2,2.2,,,0.7,1.2,10,1,
+dc-nyc,Washington DC,New York City,1952,common,1.2,2.2,,,0.7,1.2,10,1,2
+dc-nyc,Washington DC,New York City,1953,common,1.2,2.2,,,0.9,1.65,10,1,3
+dc-nyc,Washington DC,New York City,1954,common,1.2,2.2,,,0.9,1.65,10,1,
+dc-nyc,Washington DC,New York City,1955,common,1.2,2.2,,,0.9,1.65,10,1,
+dc-nyc,Washington DC,New York City,1956,common,1.2,2.2,,,0.9,1.65,10,1,
+dc-nyc,Washington DC,New York City,1957,common,1.2,2.2,,,0.9,1.65,10,1,
+dc-nyc,Washington DC,New York City,1958,common,1.2,2.2,,,0.9,1.65,10,1,
+dc-nyc,Washington DC,New York City,1959,common,1.2,2.2,,,0.9,1.65,10,1,4
+dc-nyc,Washington DC,New York City,1960,common,1.2,2.2,,,0.9,1.65,10,1,
+dc-nyc,Washington DC,New York City,1961,common,1.2,2.2,,,0.9,1.65,10,1,
+dc-nyc,Washington DC,New York City,1962,common,1.2,2.2,,,0.9,1.65,10,1,
+dc-nyc,Washington DC,New York City,1963,common,1.2,2.2,0.9,1.65,0.9,1.65,10,1,5
+dc-nyc,Washington DC,New York City,1964,common,1.2,2.2,0.9,1.65,0.9,1.65,10,1,
+dc-nyc,Washington DC,New York City,1965,common,1.2,2.2,0.9,1.65,0.9,1.65,10,1,6
+dc-nyc,Washington DC,New York City,1966,common,1.2,2.2,0.9,1.65,0.9,1.65,10,1,
+dc-nyc,Washington DC,New York City,1967,common,1.2,2.2,0.9,1.65,0.9,1.65,10,1,7
+dc-nyc,Washington DC,New York City,1968,common,1.2,2.2,0.9,1.65,0.9,1.65,10,1,8
+dc-nyc,Washington DC,New York City,1969,common,1.2,2.2,0.9,1.65,0.9,1.65,10,1,
+dc-nyc,Washington DC,New York City,1970,common,1.1,2.1,0.85,1.6,0.8,1.55,10,1,9
+dc-nyc,Washington DC,New York City,1971,common,1.24,2.34,0.85,1.6,0.76,1.46,10,1,10
+dc-nyc,Washington DC,New York City,1972,common,1.24,2.34,0.85,1.6,0.76,1.46,10,1,
+dc-nyc,Washington DC,New York City,1973,common,1.28,2.48,0.85,1.6,0.76,1.46,10,1,11
+dc-nyc,Washington DC,New York City,1974,common,1.28,2.48,0.85,1.6,0.76,1.46,10,1,
+dc-nyc,Washington DC,New York City,1975,common,1.65,3.15,1.0725,2.0475,0.66,1.26,10,1,12
+dc-nyc,Washington DC,New York City,1976,common,1.7,3.25,1.105,2.1125,0.68,1.3,10,1,13
+dc-nyc,Washington DC,New York City,1977,common,1.74,3.34,1.131,2.171,0.696,1.336,10,1,14
+dc-nyc,Washington DC,New York City,1978,common,1.74,3.34,1.131,2.171,0.696,1.336,10,1,
+dc-nyc,Washington DC,New York City,1979,common,1.74,3.34,1.131,2.171,0.696,1.336,10,1,
+dc-nyc,Washington DC,New York City,1980,common,1.84,3.54,1.196,2.301,0.736,1.416,10,1,15
+dc-nyc,Washington DC,New York City,1981,common,1.84,3.54,1.196,2.301,0.736,1.416,10,1,16
+dc-nyc,Washington DC,New York City,1982,common,2.14,4.09,1.284,2.454,0.856,1.636,10,1,17
+dc-nyc,Washington DC,New York City,1983,common,2.14,4.09,1.284,2.454,0.856,1.636,10,1,
+dc-nyc,Washington DC,New York City,1984,common,2.02,3.87,1.212,2.322,0.808,1.548,10,1,18
+dc-nyc,Washington DC,New York City,1985,common,1.91,3.66,1.146,2.196,0.764,1.464,10,1,19
+dc-nyc,Washington DC,New York City,1986,common,1.64,3.14,0.984,1.884,0.7216,1.3816,10,1,20
+dc-nyc,Washington DC,New York City,1987,common,1.31,2.56,0.8122,1.5872,0.6157,1.2032,10,1,21
+dc-nyc,Washington DC,New York City,1988,common,1.19,2.34,0.7735,1.521,0.595,1.17,10,1,22
+dc-nyc,Washington DC,New York City,1989,common,1.15,2.3,0.7705,1.541,0.6075,1.215,10,1,23
+dc-nyc,Washington DC,New York City,1990,common,1.076,2.151,0.7285,1.457,0.6115,1.223,10,1,24
+dc-nyc,Washington DC,New York City,1991,common,1.05,2.1,0.725,1.45,0.6115,1.223,10,1,25
+dc-nyc,Washington DC,New York City,1992,common,1.1,2.2,0.7,1.4,0.65,1.3,10,1,26
+dc-nyc,Washington DC,New York City,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,10,1,27
+dc-nyc,Washington DC,New York City,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,10,1,27
+dc-nyc,Washington DC,New York City,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,10,1,28
+dc-nyc,Washington DC,New York City,1994,res,1.35,2.7,0.8,1.6,0.7,1.4,10,1,28
+dc-chi,Washington DC,Chicago,1950,common,2.1,3.85,,,1.5,2.75,10,2,1
+dc-chi,Washington DC,Chicago,1951,common,2.1,3.85,,,1.5,2.75,10,2,
+dc-chi,Washington DC,Chicago,1952,common,2.1,3.85,,,1.5,2.75,10,2,2
+dc-chi,Washington DC,Chicago,1953,common,2.05,3.8,,,1.65,3.15,10,2,3
+dc-chi,Washington DC,Chicago,1954,common,2.05,3.8,,,1.65,3.15,10,2,
+dc-chi,Washington DC,Chicago,1955,common,2.05,3.8,,,1.65,3.15,10,2,
+dc-chi,Washington DC,Chicago,1956,common,2.05,3.8,,,1.65,3.15,10,2,
+dc-chi,Washington DC,Chicago,1957,common,2.05,3.8,,,1.65,3.15,10,2,
+dc-chi,Washington DC,Chicago,1958,common,2.05,3.8,,,1.65,3.15,10,2,
+dc-chi,Washington DC,Chicago,1959,common,2.05,3.8,,,1.65,3.15,10,2,4
+dc-chi,Washington DC,Chicago,1960,common,2.05,3.8,,,1.65,3.15,10,2,
+dc-chi,Washington DC,Chicago,1961,common,2.05,3.8,,,1.65,3.15,10,2,
+dc-chi,Washington DC,Chicago,1962,common,2.05,3.8,,,1.65,3.15,10,2,
+dc-chi,Washington DC,Chicago,1963,common,2.05,3.8,1.65,3.15,1.05,2.05,10,2,5
+dc-chi,Washington DC,Chicago,1964,common,2.05,3.8,1.65,3.15,1.05,2.05,10,2,
+dc-chi,Washington DC,Chicago,1965,common,2.05,3.8,1.45,2.7,1.05,2.05,10,2,6
+dc-chi,Washington DC,Chicago,1966,common,2.05,3.8,1.45,2.7,1.05,2.05,10,2,
+dc-chi,Washington DC,Chicago,1967,common,2,3.75,1.35,2.6,1.05,2.05,10,2,7
+dc-chi,Washington DC,Chicago,1968,common,1.8,3.3,1.35,2.6,1.05,2.05,10,2,8
+dc-chi,Washington DC,Chicago,1969,common,1.8,3.3,1.35,2.6,1.05,2.05,10,2,
+dc-chi,Washington DC,Chicago,1970,common,1.55,3.05,1,2,0.8,1.55,10,2,9
+dc-chi,Washington DC,Chicago,1971,common,1.6,3.1,1,2,0.8,1.55,10,2,10
+dc-chi,Washington DC,Chicago,1972,common,1.6,3.1,1,2,0.8,1.55,10,2,
+dc-chi,Washington DC,Chicago,1973,common,1.69,3.29,1,2,0.8,1.55,10,2,11
+dc-chi,Washington DC,Chicago,1974,common,1.69,3.29,1,2,0.8,1.55,10,2,
+dc-chi,Washington DC,Chicago,1975,common,1.85,3.55,1.2025,2.3075,0.74,1.42,10,2,12
+dc-chi,Washington DC,Chicago,1976,common,1.86,3.56,1.209,2.314,0.744,1.424,10,2,13
+dc-chi,Washington DC,Chicago,1977,common,1.86,3.56,1.209,2.314,0.744,1.424,10,2,14
+dc-chi,Washington DC,Chicago,1978,common,1.86,3.56,1.209,2.314,0.744,1.424,10,2,
+dc-chi,Washington DC,Chicago,1979,common,1.86,3.56,1.209,2.314,0.744,1.424,10,2,
+dc-chi,Washington DC,Chicago,1980,common,1.89,3.59,1.2285,2.3335,0.756,1.436,10,2,15
+dc-chi,Washington DC,Chicago,1981,common,2.29,4.39,1.4885,2.8535,0.916,1.756,10,2,16
+dc-chi,Washington DC,Chicago,1982,common,2.34,4.49,1.404,2.694,0.936,1.796,10,2,17
+dc-chi,Washington DC,Chicago,1983,common,2.34,4.49,1.404,2.694,0.936,1.796,10,2,
+dc-chi,Washington DC,Chicago,1984,common,2.18,4.18,1.308,2.508,0.872,1.672,10,2,18
+dc-chi,Washington DC,Chicago,1985,common,2.07,3.97,1.242,2.382,0.828,1.588,10,2,19
+dc-chi,Washington DC,Chicago,1986,common,1.79,3.44,1.074,2.064,0.7876,1.5136,10,2,20
+dc-chi,Washington DC,Chicago,1987,common,1.5,2.95,0.93,1.829,0.705,1.3865,10,2,21
+dc-chi,Washington DC,Chicago,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,10,2,22
+dc-chi,Washington DC,Chicago,1989,common,1.2,2.4,0.804,1.608,0.634,1.264,10,2,23
+dc-chi,Washington DC,Chicago,1990,common,1.195,2.39,0.7475,1.495,0.653,1.306,10,2,24
+dc-chi,Washington DC,Chicago,1991,common,1.15,2.3,0.7475,1.495,0.653,1.306,10,2,25
+dc-chi,Washington DC,Chicago,1992,common,1.15,2.3,0.7,1.4,0.65,1.3,10,2,26
+dc-chi,Washington DC,Chicago,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,10,2,27
+dc-chi,Washington DC,Chicago,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,10,2,27
+dc-chi,Washington DC,Chicago,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,10,2,28
+dc-chi,Washington DC,Chicago,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,10,2,28
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1950,common,3.7,6.7,,,3,5.5,10,3,1
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1951,common,3.7,6.7,,,3,5.5,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1952,common,3.7,6.7,,,3,5.5,10,3,2
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1953,common,3.8,7.05,,,3.1,5.85,10,3,3
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1954,common,3.8,7.05,,,3.1,5.85,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1955,common,3.8,7.05,,,3.1,5.85,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1956,common,3.8,7.05,,,3.1,5.85,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1957,common,3.8,7.05,,,3.1,5.85,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1958,common,3.8,7.05,,,3.1,5.85,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1959,common,3.45,6.45,,,2.65,4.9,10,3,4
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1960,common,3.45,6.45,,,2.65,4.9,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1961,common,3.45,6.45,,,2.65,4.9,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1962,common,3.45,6.45,,,2.65,4.9,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1963,common,3.45,6.45,2.65,4.9,1.5,2.75,10,3,5
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1964,common,3.45,6.45,2.65,4.9,1.5,2.75,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1965,common,3,5.5,2.3,4.3,1.5,2.75,10,3,6
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1966,common,3,5.5,2.3,4.3,1.5,2.75,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1967,common,2.65,4.9,1.95,3.7,1.5,2.75,10,3,7
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1968,common,2.6,4.85,1.95,3.7,1.5,2.75,10,3,8
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1969,common,2.6,4.85,1.95,3.7,1.5,2.75,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1970,common,2.25,4.5,1.35,2.6,1.15,2.15,10,3,9
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1971,common,2.25,4.5,1.35,2.6,1.15,2.15,10,3,10
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1972,common,2.25,4.5,1.35,2.6,1.15,2.15,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1973,common,2.37,4.67,1.35,2.6,1.15,2.15,10,3,11
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1974,common,2.37,4.67,1.35,2.6,1.15,2.15,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1975,common,2.16,4.16,1.404,2.704,0.864,1.664,10,3,12
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1976,common,2.06,3.96,1.339,2.574,0.824,1.584,10,3,13
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1977,common,2.06,3.96,1.339,2.574,0.824,1.584,10,3,14
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1978,common,2.06,3.96,1.339,2.574,0.824,1.584,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1979,common,2.06,3.96,1.339,2.574,0.824,1.584,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1980,common,2.17,4.17,1.4105,2.7105,0.868,1.668,10,3,15
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1981,common,2.5,4.8,1.625,3.12,1,1.92,10,3,16
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1982,common,2.7,5.15,1.62,3.09,1.08,2.06,10,3,17
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1983,common,2.7,5.15,1.62,3.09,1.08,2.06,10,3,
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1984,common,2.53,4.83,1.518,2.898,1.012,1.932,10,3,18
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1985,common,2.33,4.43,1.398,2.658,0.932,1.772,10,3,19
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1986,common,1.99,3.79,1.194,2.274,0.8756,1.6676,10,3,20
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1987,common,1.58,3.08,0.9796,1.9096,0.7426,1.4476,10,3,21
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1988,common,1.4,2.75,0.91,1.7875,0.7,1.375,10,3,22
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1989,common,1.25,2.5,0.8375,1.675,0.665,1.3275,10,3,23
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1990,common,1.245,2.49,0.748,1.496,0.6785,1.357,10,3,24
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1991,common,1.2295,2.459,0.748,1.496,0.6785,1.357,10,3,25
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1992,common,1.25,2.5,0.75,1.5,0.65,1.3,10,3,26
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,10,3,27
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,10,3,27
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,10,3,28
+dc-sf-la,Washington DC,San Francisco / Los Angeles,1994,res,1.4,2.8,0.85,1.7,0.75,1.5,10,3,28
+dc-phi,Washington DC,Philadelphia,1950,common,0.9,1.65,,,0.6,1.1,11,1,1
+dc-phi,Washington DC,Philadelphia,1951,common,0.9,1.65,,,0.6,1.1,11,1,
+dc-phi,Washington DC,Philadelphia,1952,common,0.95,1.7,,,0.6,1.1,11,1,2
+dc-phi,Washington DC,Philadelphia,1953,common,1.05,2.05,,,0.8,1.55,11,1,3
+dc-phi,Washington DC,Philadelphia,1954,common,1.05,2.05,,,0.8,1.55,11,1,
+dc-phi,Washington DC,Philadelphia,1955,common,1.05,2.05,,,0.8,1.55,11,1,
+dc-phi,Washington DC,Philadelphia,1956,common,1.05,2.05,,,0.8,1.55,11,1,
+dc-phi,Washington DC,Philadelphia,1957,common,1.05,2.05,,,0.8,1.55,11,1,
+dc-phi,Washington DC,Philadelphia,1958,common,1.05,2.05,,,0.8,1.55,11,1,
+dc-phi,Washington DC,Philadelphia,1959,common,1.05,2.05,,,0.8,1.55,11,1,4
+dc-phi,Washington DC,Philadelphia,1960,common,1.05,2.05,,,0.8,1.55,11,1,
+dc-phi,Washington DC,Philadelphia,1961,common,1.05,2.05,,,0.8,1.55,11,1,
+dc-phi,Washington DC,Philadelphia,1962,common,1.05,2.05,,,0.8,1.55,11,1,
+dc-phi,Washington DC,Philadelphia,1963,common,1.05,2.05,0.8,1.55,0.8,1.55,11,1,5
+dc-phi,Washington DC,Philadelphia,1964,common,1.05,2.05,0.8,1.55,0.8,1.55,11,1,
+dc-phi,Washington DC,Philadelphia,1965,common,1.05,2.05,0.8,1.55,0.8,1.55,11,1,6
+dc-phi,Washington DC,Philadelphia,1966,common,1.05,2.05,0.8,1.55,0.8,1.55,11,1,
+dc-phi,Washington DC,Philadelphia,1967,common,1.05,2.05,0.8,1.55,0.8,1.55,11,1,7
+dc-phi,Washington DC,Philadelphia,1968,common,1.05,2.05,0.8,1.55,0.8,1.55,11,1,8
+dc-phi,Washington DC,Philadelphia,1969,common,1.05,2.05,0.8,1.55,0.8,1.55,11,1,
+dc-phi,Washington DC,Philadelphia,1970,common,1.05,2.05,0.8,1.55,0.8,1.55,11,1,9
+dc-phi,Washington DC,Philadelphia,1971,common,1.1,2.1,0.8,1.55,0.72,1.37,11,1,10
+dc-phi,Washington DC,Philadelphia,1972,common,1.1,2.1,0.8,1.55,0.72,1.37,11,1,
+dc-phi,Washington DC,Philadelphia,1973,common,1.19,2.29,0.8,1.55,0.72,1.37,11,1,11
+dc-phi,Washington DC,Philadelphia,1974,common,1.19,2.29,0.8,1.55,0.72,1.37,11,1,
+dc-phi,Washington DC,Philadelphia,1975,common,1.55,2.95,1.0075,1.9175,0.62,1.18,11,1,12
+dc-phi,Washington DC,Philadelphia,1976,common,1.6,3.05,1.04,1.9825,0.64,1.22,11,1,13
+dc-phi,Washington DC,Philadelphia,1977,common,1.64,3.14,1.066,2.041,0.656,1.256,11,1,14
+dc-phi,Washington DC,Philadelphia,1978,common,1.64,3.14,1.066,2.041,0.656,1.256,11,1,
+dc-phi,Washington DC,Philadelphia,1979,common,1.64,3.14,1.066,2.041,0.656,1.256,11,1,
+dc-phi,Washington DC,Philadelphia,1980,common,1.74,3.34,1.131,2.171,0.696,1.336,11,1,15
+dc-phi,Washington DC,Philadelphia,1981,common,2.01,3.86,1.3065,2.509,0.804,1.544,11,1,16
+dc-phi,Washington DC,Philadelphia,1982,common,2.14,4.09,1.284,2.454,0.856,1.636,11,1,17
+dc-phi,Washington DC,Philadelphia,1983,common,2.14,4.09,1.284,2.454,0.856,1.636,11,1,
+dc-phi,Washington DC,Philadelphia,1984,common,2.02,3.87,1.212,2.322,0.808,1.548,11,1,18
+dc-phi,Washington DC,Philadelphia,1985,common,1.91,3.66,1.146,2.196,0.764,1.464,11,1,19
+dc-phi,Washington DC,Philadelphia,1986,common,1.64,3.14,0.984,1.884,0.7216,1.3816,11,1,20
+dc-phi,Washington DC,Philadelphia,1987,common,1.31,2.56,0.8122,1.5872,0.6157,1.2032,11,1,21
+dc-phi,Washington DC,Philadelphia,1988,common,1.19,2.34,0.7735,1.521,0.595,1.17,11,1,22
+dc-phi,Washington DC,Philadelphia,1989,common,1.15,2.3,0.7705,1.541,0.6075,1.215,11,1,23
+dc-phi,Washington DC,Philadelphia,1990,common,1.076,2.151,0.7285,1.457,0.6115,1.223,11,1,24
+dc-phi,Washington DC,Philadelphia,1991,common,1.05,2.1,0.725,1.45,0.6115,1.223,11,1,25
+dc-phi,Washington DC,Philadelphia,1992,common,1.1,2.2,0.7,1.4,0.65,1.3,11,1,26
+dc-phi,Washington DC,Philadelphia,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,11,1,27
+dc-phi,Washington DC,Philadelphia,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,11,1,27
+dc-phi,Washington DC,Philadelphia,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,11,1,28
+dc-phi,Washington DC,Philadelphia,1994,res,1.35,2.7,0.8,1.6,0.7,1.4,11,1,28
+dc-det,Washington DC,Detroit,1950,common,1.6,2.85,,,1.15,2.15,11,2,1
+dc-det,Washington DC,Detroit,1951,common,1.6,2.85,,,1.15,2.15,11,2,
+dc-det,Washington DC,Detroit,1952,common,1.6,2.85,,,1.15,2.15,11,2,2
+dc-det,Washington DC,Detroit,1953,common,1.7,3.2,,,1.35,2.6,11,2,3
+dc-det,Washington DC,Detroit,1954,common,1.7,3.2,,,1.35,2.6,11,2,
+dc-det,Washington DC,Detroit,1955,common,1.7,3.2,,,1.35,2.6,11,2,
+dc-det,Washington DC,Detroit,1956,common,1.7,3.2,,,1.35,2.6,11,2,
+dc-det,Washington DC,Detroit,1957,common,1.7,3.2,,,1.35,2.6,11,2,
+dc-det,Washington DC,Detroit,1958,common,1.7,3.2,,,1.35,2.6,11,2,
+dc-det,Washington DC,Detroit,1959,common,1.7,3.2,,,1.35,2.6,11,2,4
+dc-det,Washington DC,Detroit,1960,common,1.7,3.2,,,1.35,2.6,11,2,
+dc-det,Washington DC,Detroit,1961,common,1.7,3.2,,,1.35,2.6,11,2,
+dc-det,Washington DC,Detroit,1962,common,1.7,3.2,,,1.35,2.6,11,2,
+dc-det,Washington DC,Detroit,1963,common,1.7,3.2,1.35,2.6,1.05,2.05,11,2,5
+dc-det,Washington DC,Detroit,1964,common,1.7,3.2,1.35,2.6,1.05,2.05,11,2,
+dc-det,Washington DC,Detroit,1965,common,1.7,3.2,1.35,2.6,1.05,2.05,11,2,6
+dc-det,Washington DC,Detroit,1966,common,1.7,3.2,1.35,2.6,1.05,2.05,11,2,
+dc-det,Washington DC,Detroit,1967,common,1.7,3.2,1.35,2.6,1.05,2.05,11,2,7
+dc-det,Washington DC,Detroit,1968,common,1.7,3.2,1.35,2.6,1.05,2.05,11,2,8
+dc-det,Washington DC,Detroit,1969,common,1.7,3.2,1.35,2.6,1.05,2.05,11,2,
+dc-det,Washington DC,Detroit,1970,common,1.35,2.6,1,2,0.8,1.55,11,2,9
+dc-det,Washington DC,Detroit,1971,common,1.45,2.7,1,2,0.8,1.55,11,2,10
+dc-det,Washington DC,Detroit,1972,common,1.45,2.7,1,2,0.8,1.55,11,2,
+dc-det,Washington DC,Detroit,1973,common,1.53,2.98,1,2,0.8,1.55,11,2,11
+dc-det,Washington DC,Detroit,1974,common,1.53,2.98,1,2,0.8,1.55,11,2,
+dc-det,Washington DC,Detroit,1975,common,1.8,3.45,1.17,2.2425,0.72,1.38,11,2,12
+dc-det,Washington DC,Detroit,1976,common,1.8,3.45,1.17,2.2425,0.72,1.38,11,2,13
+dc-det,Washington DC,Detroit,1977,common,1.84,3.54,1.196,2.301,0.736,1.416,11,2,14
+dc-det,Washington DC,Detroit,1978,common,1.84,3.54,1.196,2.301,0.736,1.416,11,2,
+dc-det,Washington DC,Detroit,1979,common,1.84,3.54,1.196,2.301,0.736,1.416,11,2,
+dc-det,Washington DC,Detroit,1980,common,1.94,3.74,1.261,2.431,0.776,1.496,11,2,15
+dc-det,Washington DC,Detroit,1981,common,2.26,4.36,1.469,2.834,0.904,1.744,11,2,16
+dc-det,Washington DC,Detroit,1982,common,2.27,4.37,1.362,2.622,0.908,1.748,11,2,17
+dc-det,Washington DC,Detroit,1983,common,2.27,4.37,1.362,2.622,0.908,1.748,11,2,
+dc-det,Washington DC,Detroit,1984,common,2.11,4.06,1.266,2.436,0.844,1.624,11,2,18
+dc-det,Washington DC,Detroit,1985,common,2,3.85,1.2,2.31,0.8,1.54,11,2,19
+dc-det,Washington DC,Detroit,1986,common,1.73,3.33,1.038,1.998,0.7612,1.4652,11,2,20
+dc-det,Washington DC,Detroit,1987,common,1.4,2.75,0.868,1.705,0.658,1.2925,11,2,21
+dc-det,Washington DC,Detroit,1988,common,1.23,2.43,0.7995,1.5795,0.615,1.215,11,2,22
+dc-det,Washington DC,Detroit,1989,common,1.16,2.31,0.7772,1.5477,0.615,1.2275,11,2,23
+dc-det,Washington DC,Detroit,1990,common,1.15,2.3,0.7285,1.457,0.628,1.256,11,2,24
+dc-det,Washington DC,Detroit,1991,common,1.15,2.3,0.7285,1.457,0.628,1.256,11,2,25
+dc-det,Washington DC,Detroit,1992,common,1.15,2.3,0.7,1.4,0.65,1.3,11,2,26
+dc-det,Washington DC,Detroit,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,11,2,27
+dc-det,Washington DC,Detroit,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,11,2,27
+dc-det,Washington DC,Detroit,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,11,2,28
+dc-det,Washington DC,Detroit,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,11,2,28
+dc-dal-hou,Washington DC,Dallas / Houston,1950,common,2.8,5.05,,,2.2,3.95,11,3,1
+dc-dal-hou,Washington DC,Dallas / Houston,1951,common,2.8,5.05,,,2.2,3.95,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1952,common,2.8,5.05,,,2.2,3.95,11,3,2
+dc-dal-hou,Washington DC,Dallas / Houston,1953,common,2.9,5.4,,,2.3,4.3,11,3,3
+dc-dal-hou,Washington DC,Dallas / Houston,1954,common,2.9,5.4,,,2.3,4.3,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1955,common,2.9,5.4,,,2.3,4.3,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1956,common,2.9,5.4,,,2.3,4.3,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1957,common,2.9,5.4,,,2.3,4.3,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1958,common,2.9,5.4,,,2.3,4.3,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1959,common,2.6,4.85,,,2,3.75,11,3,4
+dc-dal-hou,Washington DC,Dallas / Houston,1960,common,2.6,4.85,,,2,3.75,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1961,common,2.6,4.85,,,2,3.75,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1962,common,2.6,4.85,,,2,3.75,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1963,common,2.6,4.85,2,3.75,1.2,2.2,11,3,5
+dc-dal-hou,Washington DC,Dallas / Houston,1964,common,2.6,4.85,2,3.75,1.2,2.2,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1965,common,2.4,4.4,1.75,3.25,1.2,2.2,11,3,6
+dc-dal-hou,Washington DC,Dallas / Houston,1966,common,2.4,4.4,1.75,3.25,1.2,2.2,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1967,common,2.3,4.3,1.5,2.75,1.15,2.15,11,3,7
+dc-dal-hou,Washington DC,Dallas / Houston,1968,common,2.2,4.2,1.5,2.75,1.15,2.15,11,3,8
+dc-dal-hou,Washington DC,Dallas / Houston,1969,common,2.2,4.2,1.5,2.75,1.15,2.15,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1970,common,1.85,3.6,1.1,2.1,1.05,2.05,11,3,9
+dc-dal-hou,Washington DC,Dallas / Houston,1971,common,1.85,3.6,1.1,2.1,1.05,2.05,11,3,10
+dc-dal-hou,Washington DC,Dallas / Houston,1972,common,1.85,3.6,1.1,2.1,1.05,2.05,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1973,common,2.03,3.98,1.1,2.1,1.05,2.05,11,3,11
+dc-dal-hou,Washington DC,Dallas / Houston,1974,common,2.03,3.98,1.1,2.1,1.05,2.05,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1975,common,1.96,3.76,1.274,2.444,0.784,1.504,11,3,12
+dc-dal-hou,Washington DC,Dallas / Houston,1976,common,1.96,3.76,1.274,2.444,0.784,1.504,11,3,13
+dc-dal-hou,Washington DC,Dallas / Houston,1977,common,1.96,3.76,1.274,2.444,0.784,1.504,11,3,14
+dc-dal-hou,Washington DC,Dallas / Houston,1978,common,1.96,3.76,1.274,2.444,0.784,1.504,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1979,common,1.96,3.76,1.274,2.444,0.784,1.504,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1980,common,2.07,3.97,1.3455,2.5805,0.828,1.588,11,3,15
+dc-dal-hou,Washington DC,Dallas / Houston,1981,common,2.4,4.6,1.56,2.99,0.96,1.84,11,3,16
+dc-dal-hou,Washington DC,Dallas / Houston,1982,common,2.4,4.6,1.44,2.76,0.96,1.84,11,3,17
+dc-dal-hou,Washington DC,Dallas / Houston,1983,common,2.4,4.6,1.44,2.76,0.96,1.84,11,3,
+dc-dal-hou,Washington DC,Dallas / Houston,1984,common,2.24,4.29,1.344,2.574,0.896,1.716,11,3,18
+dc-dal-hou,Washington DC,Dallas / Houston,1985,common,2.12,4.07,1.272,2.442,0.848,1.628,11,3,19
+dc-dal-hou,Washington DC,Dallas / Houston,1986,common,1.84,3.54,1.104,2.124,0.8096,1.5576,11,3,20
+dc-dal-hou,Washington DC,Dallas / Houston,1987,common,1.51,2.96,0.9362,1.8352,0.7097,1.3912,11,3,21
+dc-dal-hou,Washington DC,Dallas / Houston,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,11,3,22
+dc-dal-hou,Washington DC,Dallas / Houston,1989,common,1.25,2.5,0.8375,1.675,0.6525,1.3025,11,3,23
+dc-dal-hou,Washington DC,Dallas / Houston,1990,common,1.245,2.49,0.748,1.496,0.6655,1.331,11,3,24
+dc-dal-hou,Washington DC,Dallas / Houston,1991,common,1.22,2.44,0.748,1.496,0.6655,1.331,11,3,25
+dc-dal-hou,Washington DC,Dallas / Houston,1992,common,1.2,2.4,0.75,1.5,0.65,1.3,11,3,26
+dc-dal-hou,Washington DC,Dallas / Houston,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,11,3,27
+dc-dal-hou,Washington DC,Dallas / Houston,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,11,3,27
+dc-dal-hou,Washington DC,Dallas / Houston,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,11,3,28
+dc-dal-hou,Washington DC,Dallas / Houston,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,11,3,28
+bos-det,Boston,Detroit,1950,common,2.1,3.85,,,1.5,2.75,12,1,1
+bos-det,Boston,Detroit,1951,common,2.1,3.85,,,1.5,2.75,12,1,
+bos-det,Boston,Detroit,1952,common,2.1,3.85,,,1.5,2.75,12,1,2
+bos-det,Boston,Detroit,1953,common,2.2,4.2,,,1.7,3.2,12,1,3
+bos-det,Boston,Detroit,1954,common,2.2,4.2,,,1.7,3.2,12,1,
+bos-det,Boston,Detroit,1955,common,2.2,4.2,,,1.7,3.2,12,1,
+bos-det,Boston,Detroit,1956,common,2.2,4.2,,,1.7,3.2,12,1,
+bos-det,Boston,Detroit,1957,common,2.2,4.2,,,1.7,3.2,12,1,
+bos-det,Boston,Detroit,1958,common,2.2,4.2,,,1.7,3.2,12,1,
+bos-det,Boston,Detroit,1959,common,2.1,3.85,,,1.7,3.2,12,1,4
+bos-det,Boston,Detroit,1960,common,2.1,3.85,,,1.7,3.2,12,1,
+bos-det,Boston,Detroit,1961,common,2.1,3.85,,,1.7,3.2,12,1,
+bos-det,Boston,Detroit,1962,common,2.1,3.85,,,1.7,3.2,12,1,
+bos-det,Boston,Detroit,1963,common,2.1,3.85,1.7,3.2,1.1,2.1,12,1,5
+bos-det,Boston,Detroit,1964,common,2.1,3.85,1.7,3.2,1.1,2.1,12,1,
+bos-det,Boston,Detroit,1965,common,2.05,3.8,1.45,2.7,1.05,2.05,12,1,6
+bos-det,Boston,Detroit,1966,common,2.05,3.8,1.45,2.7,1.05,2.05,12,1,
+bos-det,Boston,Detroit,1967,common,2,3.75,1.35,2.6,1.05,2.05,12,1,7
+bos-det,Boston,Detroit,1968,common,1.8,3.3,1.35,2.6,1.05,2.05,12,1,8
+bos-det,Boston,Detroit,1969,common,1.8,3.3,1.35,2.6,1.05,2.05,12,1,
+bos-det,Boston,Detroit,1970,common,1.55,3.05,1,2,0.8,1.55,12,1,9
+bos-det,Boston,Detroit,1971,common,1.6,3.1,1,2,0.8,1.55,12,1,10
+bos-det,Boston,Detroit,1972,common,1.6,3.1,1,2,0.8,1.55,12,1,
+bos-det,Boston,Detroit,1973,common,1.69,3.29,1,2,0.8,1.55,12,1,11
+bos-det,Boston,Detroit,1974,common,1.69,3.29,1,2,0.8,1.55,12,1,
+bos-det,Boston,Detroit,1975,common,1.85,3.55,1.2025,2.3075,0.74,1.42,12,1,12
+bos-det,Boston,Detroit,1976,common,1.86,3.56,1.209,2.314,0.744,1.424,12,1,13
+bos-det,Boston,Detroit,1977,common,1.86,3.56,1.209,2.314,0.744,1.424,12,1,14
+bos-det,Boston,Detroit,1978,common,1.86,3.56,1.209,2.314,0.744,1.424,12,1,
+bos-det,Boston,Detroit,1979,common,1.86,3.56,1.209,2.314,0.744,1.424,12,1,
+bos-det,Boston,Detroit,1980,common,1.97,3.77,1.2805,2.4505,0.788,1.508,12,1,15
+bos-det,Boston,Detroit,1981,common,2.29,4.39,1.4885,2.8535,0.916,1.756,12,1,16
+bos-det,Boston,Detroit,1982,common,2.34,4.49,1.404,2.694,0.936,1.796,12,1,17
+bos-det,Boston,Detroit,1983,common,2.34,4.49,1.404,2.694,0.936,1.796,12,1,
+bos-det,Boston,Detroit,1984,common,2.18,4.18,1.308,2.508,0.872,1.672,12,1,18
+bos-det,Boston,Detroit,1985,common,2.07,3.97,1.242,2.382,0.828,1.588,12,1,19
+bos-det,Boston,Detroit,1986,common,1.79,3.44,1.074,2.064,0.7876,1.5136,12,1,20
+bos-det,Boston,Detroit,1987,common,1.5,2.95,0.93,1.829,0.705,1.3865,12,1,21
+bos-det,Boston,Detroit,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,12,1,22
+bos-det,Boston,Detroit,1989,common,1.2,2.4,0.804,1.608,0.634,1.264,12,1,23
+bos-det,Boston,Detroit,1990,common,1.195,2.39,0.7475,1.495,0.653,1.306,12,1,24
+bos-det,Boston,Detroit,1991,common,1.15,2.3,0.7475,1.495,0.653,1.306,12,1,25
+bos-det,Boston,Detroit,1992,common,1.15,2.3,0.7,1.4,0.65,1.3,12,1,26
+bos-det,Boston,Detroit,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,12,1,27
+bos-det,Boston,Detroit,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,12,1,27
+bos-det,Boston,Detroit,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,12,1,28
+bos-det,Boston,Detroit,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,12,1,28
+bos-dc,Boston,Washington DC,1950,common,1.75,3.25,,,1.15,2.15,12,2,1
+bos-dc,Boston,Washington DC,1951,common,1.75,3.25,,,1.15,2.15,12,2,
+bos-dc,Boston,Washington DC,1952,common,1.75,3.25,,,1.15,2.15,12,2,2
+bos-dc,Boston,Washington DC,1953,common,1.75,3.25,,,1.35,2.6,12,2,3
+bos-dc,Boston,Washington DC,1954,common,1.75,3.25,,,1.35,2.6,12,2,
+bos-dc,Boston,Washington DC,1955,common,1.75,3.25,,,1.35,2.6,12,2,
+bos-dc,Boston,Washington DC,1956,common,1.75,3.25,,,1.35,2.6,12,2,
+bos-dc,Boston,Washington DC,1957,common,1.75,3.25,,,1.35,2.6,12,2,
+bos-dc,Boston,Washington DC,1958,common,1.75,3.25,,,1.35,2.6,12,2,
+bos-dc,Boston,Washington DC,1959,common,1.75,3.25,,,1.35,2.6,12,2,4
+bos-dc,Boston,Washington DC,1960,common,1.75,3.25,,,1.35,2.6,12,2,
+bos-dc,Boston,Washington DC,1961,common,1.75,3.25,,,1.35,2.6,12,2,
+bos-dc,Boston,Washington DC,1962,common,1.75,3.25,,,1.35,2.6,12,2,
+bos-dc,Boston,Washington DC,1963,common,1.75,3.25,1.35,2.6,1.05,2.05,12,2,5
+bos-dc,Boston,Washington DC,1964,common,1.75,3.25,1.35,2.6,1.05,2.05,12,2,
+bos-dc,Boston,Washington DC,1965,common,1.75,3.25,1.35,2.6,1.05,2.05,12,2,6
+bos-dc,Boston,Washington DC,1966,common,1.75,3.25,1.35,2.6,1.05,2.05,12,2,
+bos-dc,Boston,Washington DC,1967,common,1.75,3.25,1.35,2.6,1.05,2.05,12,2,7
+bos-dc,Boston,Washington DC,1968,common,1.75,3.25,1.35,2.6,1.05,2.05,12,2,8
+bos-dc,Boston,Washington DC,1969,common,1.75,3.25,1.35,2.6,1.05,2.05,12,2,
+bos-dc,Boston,Washington DC,1970,common,1.35,2.6,1,2,0.8,1.55,12,2,9
+bos-dc,Boston,Washington DC,1971,common,1.45,2.7,1,2,0.8,1.55,12,2,10
+bos-dc,Boston,Washington DC,1972,common,1.45,2.7,1,2,0.8,1.55,12,2,
+bos-dc,Boston,Washington DC,1973,common,1.53,2.98,1,2,0.8,1.55,12,2,11
+bos-dc,Boston,Washington DC,1974,common,1.53,2.98,1,2,0.8,1.55,12,2,
+bos-dc,Boston,Washington DC,1975,common,1.8,3.45,1.17,2.2425,0.72,1.38,12,2,12
+bos-dc,Boston,Washington DC,1976,common,1.8,3.45,1.17,2.2425,0.72,1.38,12,2,13
+bos-dc,Boston,Washington DC,1977,common,1.84,3.54,1.196,2.301,0.736,1.416,12,2,14
+bos-dc,Boston,Washington DC,1978,common,1.84,3.54,1.196,2.301,0.736,1.416,12,2,
+bos-dc,Boston,Washington DC,1979,common,1.84,3.54,1.196,2.301,0.736,1.416,12,2,
+bos-dc,Boston,Washington DC,1980,common,1.94,3.74,1.261,2.431,0.776,1.496,12,2,15
+bos-dc,Boston,Washington DC,1981,common,2.26,4.36,1.469,2.834,0.904,1.744,12,2,16
+bos-dc,Boston,Washington DC,1982,common,2.27,4.37,1.362,2.622,0.908,1.748,12,2,17
+bos-dc,Boston,Washington DC,1983,common,2.27,4.37,1.362,2.622,0.908,1.748,12,2,
+bos-dc,Boston,Washington DC,1984,common,2.11,4.06,1.266,2.436,0.844,1.624,12,2,18
+bos-dc,Boston,Washington DC,1985,common,2,3.85,1.2,2.31,0.8,1.54,12,2,19
+bos-dc,Boston,Washington DC,1986,common,1.73,3.33,1.038,1.998,0.7612,1.4652,12,2,20
+bos-dc,Boston,Washington DC,1987,common,1.4,2.75,0.868,1.705,0.658,1.2925,12,2,21
+bos-dc,Boston,Washington DC,1988,common,1.23,2.43,0.7995,1.5795,0.615,1.215,12,2,22
+bos-dc,Boston,Washington DC,1989,common,1.16,2.31,0.7772,1.5477,0.615,1.2275,12,2,23
+bos-dc,Boston,Washington DC,1990,common,1.15,2.3,0.7285,1.457,0.628,1.256,12,2,24
+bos-dc,Boston,Washington DC,1991,common,1.15,2.3,0.7285,1.457,0.628,1.256,12,2,25
+bos-dc,Boston,Washington DC,1992,common,1.15,2.3,0.7,1.4,0.65,1.3,12,2,26
+bos-dc,Boston,Washington DC,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,12,2,27
+bos-dc,Boston,Washington DC,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,12,2,27
+bos-dc,Boston,Washington DC,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,12,2,28
+bos-dc,Boston,Washington DC,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,12,2,28
+bos-phi,Boston,Philadelphia,1950,common,1.45,2.7,,,0.9,1.65,12,3,1
+bos-phi,Boston,Philadelphia,1951,common,1.45,2.7,,,0.9,1.65,12,3,
+bos-phi,Boston,Philadelphia,1952,common,1.45,2.7,,,0.9,1.65,12,3,2
+bos-phi,Boston,Philadelphia,1953,common,1.45,2.7,,,1.1,2.1,12,3,3
+bos-phi,Boston,Philadelphia,1954,common,1.45,2.7,,,1.1,2.1,12,3,
+bos-phi,Boston,Philadelphia,1955,common,1.45,2.7,,,1.1,2.1,12,3,
+bos-phi,Boston,Philadelphia,1956,common,1.45,2.7,,,1.1,2.1,12,3,
+bos-phi,Boston,Philadelphia,1957,common,1.45,2.7,,,1.1,2.1,12,3,
+bos-phi,Boston,Philadelphia,1958,common,1.45,2.7,,,1.1,2.1,12,3,
+bos-phi,Boston,Philadelphia,1959,common,1.45,2.7,,,1.1,2.1,12,3,4
+bos-phi,Boston,Philadelphia,1960,common,1.45,2.7,,,1.1,2.1,12,3,
+bos-phi,Boston,Philadelphia,1961,common,1.45,2.7,,,1.1,2.1,12,3,
+bos-phi,Boston,Philadelphia,1962,common,1.45,2.7,,,1.1,2.1,12,3,
+bos-phi,Boston,Philadelphia,1963,common,1.45,2.7,1.1,2.1,0.9,1.65,12,3,5
+bos-phi,Boston,Philadelphia,1964,common,1.45,2.7,1.1,2.1,0.9,1.65,12,3,
+bos-phi,Boston,Philadelphia,1965,common,1.45,2.7,1.1,2.1,0.9,1.65,12,3,6
+bos-phi,Boston,Philadelphia,1966,common,1.45,2.7,1.1,2.1,0.9,1.65,12,3,
+bos-phi,Boston,Philadelphia,1967,common,1.45,2.7,1.1,2.1,0.9,1.65,12,3,7
+bos-phi,Boston,Philadelphia,1968,common,1.45,2.7,1.1,2.1,0.9,1.65,12,3,8
+bos-phi,Boston,Philadelphia,1969,common,1.45,2.7,1.1,2.1,0.9,1.65,12,3,
+bos-phi,Boston,Philadelphia,1970,common,1.25,2.5,0.85,1.6,0.8,1.55,12,3,9
+bos-phi,Boston,Philadelphia,1971,common,1.35,2.6,0.85,1.6,0.8,1.55,12,3,10
+bos-phi,Boston,Philadelphia,1972,common,1.35,2.6,0.85,1.6,0.8,1.55,12,3,
+bos-phi,Boston,Philadelphia,1973,common,1.35,2.6,0.85,1.6,0.8,1.55,12,3,11
+bos-phi,Boston,Philadelphia,1974,common,1.35,2.6,0.85,1.6,0.8,1.55,12,3,
+bos-phi,Boston,Philadelphia,1975,common,1.7,3.25,1.105,2.1125,0.68,1.3,12,3,12
+bos-phi,Boston,Philadelphia,1976,common,1.7,3.25,1.105,2.1125,0.68,1.3,12,3,13
+bos-phi,Boston,Philadelphia,1977,common,1.74,3.34,1.131,2.171,0.696,1.336,12,3,14
+bos-phi,Boston,Philadelphia,1978,common,1.74,3.34,1.131,2.171,0.696,1.336,12,3,
+bos-phi,Boston,Philadelphia,1979,common,1.74,3.34,1.131,2.171,0.696,1.336,12,3,
+bos-phi,Boston,Philadelphia,1980,common,1.84,3.54,1.196,2.301,0.736,1.416,12,3,15
+bos-phi,Boston,Philadelphia,1981,common,2.12,4.07,1.378,2.6455,0.848,1.628,12,3,16
+bos-phi,Boston,Philadelphia,1982,common,2.14,4.09,1.284,2.454,0.856,1.636,12,3,17
+bos-phi,Boston,Philadelphia,1983,common,2.14,4.09,1.284,2.454,0.856,1.636,12,3,
+bos-phi,Boston,Philadelphia,1984,common,2.02,3.87,1.212,2.322,0.808,1.548,12,3,18
+bos-phi,Boston,Philadelphia,1985,common,1.91,3.66,1.146,2.196,0.764,1.464,12,3,19
+bos-phi,Boston,Philadelphia,1986,common,1.64,3.14,0.984,1.884,0.7216,1.3816,12,3,20
+bos-phi,Boston,Philadelphia,1987,common,1.31,2.56,0.8122,1.5872,0.6157,1.2032,12,3,21
+bos-phi,Boston,Philadelphia,1988,common,1.19,2.34,0.7735,1.521,0.595,1.17,12,3,22
+bos-phi,Boston,Philadelphia,1989,common,1.15,2.3,0.7705,1.541,0.6075,1.215,12,3,23
+bos-phi,Boston,Philadelphia,1990,common,1.076,2.151,0.7285,1.457,0.6115,1.223,12,3,24
+bos-phi,Boston,Philadelphia,1991,common,1.05,2.1,0.725,1.45,0.6115,1.223,12,3,25
+bos-phi,Boston,Philadelphia,1992,common,1.1,2.2,0.7,1.4,0.65,1.3,12,3,26
+bos-phi,Boston,Philadelphia,1993,bus,1.2,2.4,0.75,1.5,0.75,1.5,12,3,27
+bos-phi,Boston,Philadelphia,1993,res,1.2,2.4,0.75,1.5,0.65,1.3,12,3,27
+bos-phi,Boston,Philadelphia,1994,bus,1.384,2.768,0.865,1.73,0.865,1.73,12,3,28
+bos-phi,Boston,Philadelphia,1994,res,1.35,2.7,0.8,1.6,0.7,1.4,12,3,28
+bos-dal,Boston,Dallas,1950,common,3.25,6,,,2.5,4.5,13,1,1
+bos-dal,Boston,Dallas,1951,common,3.25,6,,,2.5,4.5,13,1,
+bos-dal,Boston,Dallas,1952,common,3.05,5.55,,,2.45,4.45,13,1,2
+bos-dal,Boston,Dallas,1953,common,3.15,5.9,,,2.55,4.8,13,1,3
+bos-dal,Boston,Dallas,1954,common,3.15,5.9,,,2.55,4.8,13,1,
+bos-dal,Boston,Dallas,1955,common,3.15,5.9,,,2.55,4.8,13,1,
+bos-dal,Boston,Dallas,1956,common,3.15,5.9,,,2.55,4.8,13,1,
+bos-dal,Boston,Dallas,1957,common,3.15,5.9,,,2.55,4.8,13,1,
+bos-dal,Boston,Dallas,1958,common,3.15,5.9,,,2.55,4.8,13,1,
+bos-dal,Boston,Dallas,1959,common,2.7,4.95,,,2.1,3.85,13,1,4
+bos-dal,Boston,Dallas,1960,common,2.7,4.95,,,2.1,3.85,13,1,
+bos-dal,Boston,Dallas,1961,common,2.7,4.95,,,2.1,3.85,13,1,
+bos-dal,Boston,Dallas,1962,common,2.7,4.95,,,2.1,3.85,13,1,
+bos-dal,Boston,Dallas,1963,common,2.7,4.95,2.1,3.85,1.4,2.65,13,1,5
+bos-dal,Boston,Dallas,1964,common,2.7,4.95,2.1,3.85,1.4,2.65,13,1,
+bos-dal,Boston,Dallas,1965,common,2.6,4.85,1.8,3.3,1.4,2.65,13,1,6
+bos-dal,Boston,Dallas,1966,common,2.6,4.85,1.8,3.3,1.4,2.65,13,1,
+bos-dal,Boston,Dallas,1967,common,2.4,4.4,1.7,3.2,1.35,2.6,13,1,7
+bos-dal,Boston,Dallas,1968,common,2.35,4.35,1.7,3.2,1.35,2.6,13,1,8
+bos-dal,Boston,Dallas,1969,common,2.35,4.35,1.7,3.2,1.35,2.6,13,1,
+bos-dal,Boston,Dallas,1970,common,2.05,4.05,1.25,2.5,1.05,2.05,13,1,9
+bos-dal,Boston,Dallas,1971,common,2.05,4.05,1.25,2.5,1.05,2.05,13,1,10
+bos-dal,Boston,Dallas,1972,common,2.05,4.05,1.25,2.5,1.05,2.05,13,1,
+bos-dal,Boston,Dallas,1973,common,2.19,4.29,1.25,2.5,1.05,2.05,13,1,11
+bos-dal,Boston,Dallas,1974,common,2.19,4.29,1.25,2.5,1.05,2.05,13,1,
+bos-dal,Boston,Dallas,1975,common,2.06,3.96,1.339,2.574,0.824,1.584,13,1,12
+bos-dal,Boston,Dallas,1976,common,1.96,3.76,1.274,2.444,0.784,1.504,13,1,13
+bos-dal,Boston,Dallas,1977,common,1.96,3.76,1.274,2.444,0.784,1.504,13,1,14
+bos-dal,Boston,Dallas,1978,common,1.96,3.76,1.274,2.444,0.784,1.504,13,1,
+bos-dal,Boston,Dallas,1979,common,1.96,3.76,1.274,2.444,0.784,1.504,13,1,
+bos-dal,Boston,Dallas,1980,common,2.07,3.97,1.3455,2.5805,0.828,1.588,13,1,15
+bos-dal,Boston,Dallas,1981,common,2.4,4.6,1.56,2.99,0.96,1.84,13,1,16
+bos-dal,Boston,Dallas,1982,common,2.4,4.6,1.44,2.76,0.96,1.84,13,1,17
+bos-dal,Boston,Dallas,1983,common,2.4,4.6,1.44,2.76,0.96,1.84,13,1,
+bos-dal,Boston,Dallas,1984,common,2.24,4.29,1.344,2.574,0.896,1.716,13,1,18
+bos-dal,Boston,Dallas,1985,common,2.12,4.07,1.272,2.442,0.848,1.628,13,1,19
+bos-dal,Boston,Dallas,1986,common,1.84,3.54,1.104,2.124,0.8096,1.5576,13,1,20
+bos-dal,Boston,Dallas,1987,common,1.51,2.96,0.9362,1.8352,0.7097,1.3912,13,1,21
+bos-dal,Boston,Dallas,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,13,1,22
+bos-dal,Boston,Dallas,1989,common,1.25,2.5,0.8375,1.675,0.6525,1.3025,13,1,23
+bos-dal,Boston,Dallas,1990,common,1.245,2.49,0.748,1.496,0.6655,1.331,13,1,24
+bos-dal,Boston,Dallas,1991,common,1.22,2.44,0.748,1.496,0.6655,1.331,13,1,25
+bos-dal,Boston,Dallas,1992,common,1.2,2.4,0.75,1.5,0.65,1.3,13,1,26
+bos-dal,Boston,Dallas,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,13,1,27
+bos-dal,Boston,Dallas,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,13,1,27
+bos-dal,Boston,Dallas,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,13,1,28
+bos-dal,Boston,Dallas,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,13,1,28
+bos-hou,Boston,Houston,1950,common,3.3,6.05,,,2.65,4.9,13,2,1
+bos-hou,Boston,Houston,1951,common,3.3,6.05,,,2.65,4.9,13,2,
+bos-hou,Boston,Houston,1952,common,3.3,6.05,,,2.65,4.9,13,2,2
+bos-hou,Boston,Houston,1953,common,3.3,6.05,,,2.65,4.9,13,2,3
+bos-hou,Boston,Houston,1954,common,3.3,6.05,,,2.65,4.9,13,2,
+bos-hou,Boston,Houston,1955,common,3.3,6.05,,,2.65,4.9,13,2,
+bos-hou,Boston,Houston,1956,common,3.3,6.05,,,2.65,4.9,13,2,
+bos-hou,Boston,Houston,1957,common,3.3,6.05,,,2.65,4.9,13,2,
+bos-hou,Boston,Houston,1958,common,3.3,6.05,,,2.65,4.9,13,2,
+bos-hou,Boston,Houston,1959,common,2.95,5.45,,,2.3,4.3,13,2,4
+bos-hou,Boston,Houston,1960,common,2.95,5.45,,,2.3,4.3,13,2,
+bos-hou,Boston,Houston,1961,common,2.95,5.45,,,2.3,4.3,13,2,
+bos-hou,Boston,Houston,1962,common,2.95,5.45,,,2.3,4.3,13,2,
+bos-hou,Boston,Houston,1963,common,2.95,5.45,2.3,4.3,1.4,2.65,13,2,5
+bos-hou,Boston,Houston,1964,common,2.95,5.45,2.3,4.3,1.4,2.65,13,2,
+bos-hou,Boston,Houston,1965,common,2.7,4.95,2,3.75,1.4,2.65,13,2,6
+bos-hou,Boston,Houston,1966,common,2.7,4.95,2,3.75,1.4,2.65,13,2,
+bos-hou,Boston,Houston,1967,common,2.4,4.4,1.7,3.2,1.35,2.6,13,2,7
+bos-hou,Boston,Houston,1968,common,2.35,4.35,1.7,3.2,1.35,2.6,13,2,8
+bos-hou,Boston,Houston,1969,common,2.35,4.35,1.7,3.2,1.35,2.6,13,2,
+bos-hou,Boston,Houston,1970,common,2.05,4.05,1.25,2.5,1.05,2.05,13,2,9
+bos-hou,Boston,Houston,1971,common,2.05,4.05,1.25,2.5,1.05,2.05,13,2,10
+bos-hou,Boston,Houston,1972,common,2.05,4.05,1.25,2.5,1.05,2.05,13,2,
+bos-hou,Boston,Houston,1973,common,2.19,4.29,1.25,2.5,1.05,2.05,13,2,11
+bos-hou,Boston,Houston,1974,common,2.19,4.29,1.25,2.5,1.05,2.05,13,2,
+bos-hou,Boston,Houston,1975,common,2.06,3.96,1.339,2.574,0.824,1.584,13,2,12
+bos-hou,Boston,Houston,1976,common,1.96,3.76,1.274,2.444,0.784,1.504,13,2,13
+bos-hou,Boston,Houston,1977,common,1.96,3.76,1.274,2.444,0.784,1.504,13,2,14
+bos-hou,Boston,Houston,1978,common,1.96,3.76,1.274,2.444,0.784,1.504,13,2,
+bos-hou,Boston,Houston,1979,common,1.96,3.76,1.274,2.444,0.784,1.504,13,2,
+bos-hou,Boston,Houston,1980,common,2.07,3.97,1.3455,2.5805,0.828,1.588,13,2,15
+bos-hou,Boston,Houston,1981,common,2.4,4.6,1.56,2.99,0.96,1.84,13,2,16
+bos-hou,Boston,Houston,1982,common,2.4,4.6,1.44,2.76,0.96,1.84,13,2,17
+bos-hou,Boston,Houston,1983,common,2.4,4.6,1.44,2.76,0.96,1.84,13,2,
+bos-hou,Boston,Houston,1984,common,2.24,4.29,1.344,2.574,0.896,1.716,13,2,18
+bos-hou,Boston,Houston,1985,common,2.12,4.07,1.272,2.442,0.848,1.628,13,2,19
+bos-hou,Boston,Houston,1986,common,1.84,3.54,1.104,2.124,0.8096,1.5576,13,2,20
+bos-hou,Boston,Houston,1987,common,1.51,2.96,0.9362,1.8352,0.7097,1.3912,13,2,21
+bos-hou,Boston,Houston,1988,common,1.34,2.64,0.871,1.716,0.67,1.32,13,2,22
+bos-hou,Boston,Houston,1989,common,1.25,2.5,0.8375,1.675,0.6525,1.3025,13,2,23
+bos-hou,Boston,Houston,1990,common,1.245,2.49,0.748,1.496,0.6655,1.331,13,2,24
+bos-hou,Boston,Houston,1991,common,1.22,2.44,0.748,1.496,0.6655,1.331,13,2,25
+bos-hou,Boston,Houston,1992,common,1.2,2.4,0.75,1.5,0.65,1.3,13,2,26
+bos-hou,Boston,Houston,1993,bus,1.29,2.58,0.8,1.6,0.8,1.6,13,2,27
+bos-hou,Boston,Houston,1993,res,1.25,2.5,0.75,1.5,0.65,1.3,13,2,27
+bos-hou,Boston,Houston,1994,bus,1.4875,2.975,0.9225,1.845,0.9225,1.845,13,2,28
+bos-hou,Boston,Houston,1994,res,1.35,2.7,0.85,1.7,0.7,1.4,13,2,28

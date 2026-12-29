@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102b36">
+  <meta name="description" content="Look up 5- and 10-minute AT&T calls on 38 US routes from 1950 to 1994. See when waiting until night paid off, compare rates and guess the cheaper call.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; img-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-src 'self'">
+  <link rel="canonical" href="https://coolcode.ca/telecompulse/long-distance/">
+  <link rel="icon" type="image/svg+xml" href="./phone.svg">
+  <title>Long Distance · US telephone rates, 1950–1994 · Telecom Pulse</title>
+  <link rel="stylesheet" href="./calls.css">
+  <script type="module" src="./calls.mjs"></script>
+  <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
+</head>
+<body data-tool-id="telecompulse" data-no-coolcode-discovery>
+<a class="skip" href="#call-receipt">Skip to the price</a>
+<main class="calls">
+  <header>
+    <a href="../"><img src="./phone.svg" alt="" width="38" height="38"> Telecom Pulse</a>
+    <span>Long Distance · 1950–94</span>
+  </header>
+  <h1>What did a <span>long-distance</span> call cost?</h1>
+  <p class="intro">US calls · AT&amp;T · Free, no account or ads.</p>
+  <div class="console">
+    <section id="call-receipt" tabindex="-1" aria-label="Call price">
+      <div class="slip" aria-live="polite" aria-atomic="true">
+        <div class="meta"><span id="stamp">31 DEC 1950</span><span id="minutes-label">10 MIN · DAY</span></div>
+        <p id="journey">New York City to San Francisco or Los Angeles</p>
+        <div class="cost"><span id="price">$6.70</span> <span id="unit">USD</span></div>
+        <p id="discount">Wait until night and save $1.20.</p>
+      </div>
+      <div id="keypad" hidden>
+        <label for="route">Call between</label>
+        <select id="route"></select>
+        <div class="picker">
+          <label>Year<select id="year"></select></label>
+          <label>Duration<select id="minutes"><option value="5">5 minutes</option><option value="10" selected>10 minutes</option></select></label>
+          <label id="line-label" hidden>Line<select id="line"><option value="res">Residential</option><option value="bus">Business</option></select></label>
+        </div>
+        <fieldset>
+          <legend>Pick a calling time</legend>
+          <div class="keys">
+            <button data-period="day">Day<strong>$6.70</strong></button>
+            <button data-period="evening">Evening<strong>—</strong></button>
+            <button data-period="night">Night<strong>$5.50</strong></button>
+          </div>
+        </fieldset>
+        <p id="period-detail"></p>
+      </div>
+      <p id="load-state" role="status">In 1950, ten minutes cost $6.70 by day and $5.50 at night. The evening column starts in 1963.</p>
+      <p class="fine">Year-end rates in US dollars of the time. No inflation adjustment. <a href="#source">FCC Table 7.1</a></p>
+    </section>
+    <section id="rate-history" aria-labelledby="history-heading" hidden>
+      <div class="history-head">
+        <h2 id="history-heading">The same call over time</h2>
+        <button id="copy">Copy link</button>
+      </div>
+      <p id="shared" role="status"></p>
+      <p id="comparison"></p>
+      <div class="legend">
+        <span class="day">Day</span><span class="evening">Evening</span><span class="night">Night</span>
+      </div>
+      <svg id="trend" role="img" aria-labelledby="chart-desc"></svg>
+      <p class="sr" id="chart-desc"></p>
+      <div class="slider">
+        <label for="dial">Dial a year <strong id="current"></strong></label>
+        <input type="range" id="dial" min="1950" max="1994" step="1" value="1950">
+      </div>
+      <div class="jumps" aria-label="Jump to a change in rates" role="group">
+        <button data-jump="1963">1963 · After 9</button>
+        <button data-jump="1970">1970 · Direct dial</button>
+        <button data-jump="1994">1994 · Last year</button>
+      </div>
+      <p id="era"></p>
+      <a id="show-row" href="#rows">See the source row ↓</a>
+    </section>
+  </div>
+  <section class="game" id="quiz" hidden>
+    <div>
+      <p class="eyebrow">Two calls · one question</p>
+      <h2>Which call cost less?</h2>
+      <p id="challenge"></p>
+    </div>
+    <div>
+      <div id="choices"><button></button><button></button></div>
+      <div id="reveal" role="status"></div>
+      <button id="next" hidden>Another pair →</button>
+    </div>
+  </section>
+  <section id="source" aria-labelledby="source-heading">
+    <h2 id="source-heading">Check the rates</h2>
+    <p id="reference">Table 7.1, first panel. New York City to San Francisco or Los Angeles, December 31, 1950, Day, Ten.</p>
+    <details id="rows" hidden>
+      <summary>All prices for this route</summary>
+      <p>Amounts in USD. The highlighted row is your selection. A dash means the FCC lists no separate rate. Each year opens that call.</p>
+      <div tabindex="0" role="region" aria-label="Rates for the selected route" class="scroller">
+        <table>
+          <caption></caption>
+          <thead><tr><th scope="col" rowspan="2">Year</th><th colspan="2" scope="colgroup">Day</th><th colspan="2" scope="colgroup">Evening</th><th colspan="2" scope="colgroup">Night¹</th></tr>
+          <tr><th scope="col">5 min</th><th scope="col">10 min</th><th scope="col">5 min</th><th scope="col">10 min</th><th scope="col">5 min</th><th scope="col">10 min</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p>¹ The FCC labels this column “Night/Weekend”. In 1970–74 the figures are for night calls only. RES means residential and BUS means business.</p>
+    </details>
+    <p class="exports"><a href="./rates.csv" download>All routes CSV</a> <a id="selected" hidden download>Selected route CSV</a> <a href="./notes.txt">FCC rate notes</a></p>
+    <p>These rates come from the Federal Communications Commission’s <cite>Statistics of Communications Common Carriers</cite>, 1994, Table 7.1. These are AT&amp;T’s year-end rates for 38 groups of US city pairs. Where the FCC grouped two destinations, the price applies to either one.</p>
+    <p>These are published tariffs. Rounding, special calling plans and service charges could change a bill. The table switches from operator-assisted calls to direct dialling in 1970. Residential and business prices first appear separately in 1993.</p>
+    <details>
+      <summary>How to read the chart and reproduce a price</summary>
+      <p>Choose two cities from the route menu, a year, five or ten minutes and a time band. The price is a single cell in the FCC table. For example, find the first route in the first panel and read across the 1950 row to Day, Ten for $6.70. Night, Ten is $5.50. Subtracting gives $1.20.</p>
+      <p>The chart joins December 31 observations for the chosen route and duration. Evening begins in 1963. The business option uses the same historical series through 1992 and the business rows thereafter. On older dates the table gives one shared rate. The labels for day, evening and night follow the hours in force that year.</p>
+      <p>The CSV retains up to four decimals. Prices on the dial are rounded to the nearest cent. Differences use the original cells before rounding. For a quiz, the two choices differ by at least one displayed cent and the lower published rate wins.</p>
+      <p>The local transcription follows the 13 panels in the FCC’s archived <code>947-all.zip</code>. Group numbers count from the left on each panel. The note numbers match the original table. <a href="https://docs.fcc.gov/public/attachments/DOC-301504A1.pdf">FCC background on the report series (PDF)</a> · <a href="https://github.com/jsdyer/telecompulse/blob/main/scripts/import_long_distance.py">See the import code</a>.</p>
+    </details>
+  </section>
+  <nav class="related" aria-label="More history">
+    <a href="/tariffbench/bc-hydro-history/">What did electricity cost in BC? →</a>
+    <a href="/marketshadows/robintrack/">Explore Robintrack’s archive →</a>
+    <a href="../lastpayphone/">Where did Canada’s payphones go? →</a>
+  </nav>
+  <footer>By Jeffrey Dyer · <a href="../">Telecom Pulse</a> · <a href="/">CoolCode</a></footer>
+</main>
+</body>
+</html>
