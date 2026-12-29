@@ -9,11 +9,11 @@
   <link rel="canonical" href="https://coolcode.ca/telecompulse/long-distance/">
   <link rel="icon" type="image/svg+xml" href="./phone.svg">
   <title>Long Distance · US telephone rates, 1950–1994 · Telecom Pulse</title>
-  <link rel="stylesheet" href="./calls.css">
-  <script type="module" src="./calls.mjs"></script>
+  <link rel="stylesheet" href="./calls.css?v=2">
+  <script type="module" src="./calls.mjs?v=d59209eeed9f3d04"></script>
   <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 </head>
-<body data-tool-id="telecompulse" data-no-coolcode-discovery>
+<body data-tool-id="telecompulse">
 <a class="skip" href="#call-receipt">Skip to the price</a>
 <main class="calls">
   <header>
@@ -73,9 +73,38 @@
         <button data-jump="1994">1994 · Last year</button>
       </div>
       <p id="era"></p>
-      <a id="show-row" href="#rows">See the source row ↓</a>
+      <a id="show-row" href="#rows">See the source row ↓</a> <a href="#carriers" id="compare-link">Compare carriers ↓</a>
     </section>
   </div>
+  <section id="carriers" aria-labelledby="carrier-heading">
+    <div>
+      <p class="eyebrow">1980–94 · AT&amp;T, MCI and Sprint</p>
+      <h2 id="carrier-heading">Who charged less?</h2>
+      <p id="carrier-preview">Before 1980 only the AT&amp;T dial is available. Here’s the first comparison year.</p>
+      <div class="carrier-controls" id="carrier-inputs" hidden>
+        <label>Year<select id="carrier-year"></select></label>
+        <label>Time<select id="carrier-period"><option value="day">Day</option><option value="evening">Evening</option><option value="night">Night</option></select></label>
+        <label>Length<select id="carrier-duration"><option value="5">5 min</option><option value="10">10 min</option></select></label>
+        <label id="carrier-category" hidden>Line<select id="carrier-line"><option value="res">Residential</option><option value="bus">Business</option></select></label>
+      </div>
+      <p id="carrier-help" hidden>Changes update the dial above. <a id="edit-route" href="#call-receipt">Change route ↑</a></p>
+    </div>
+    <div>
+      <p id="carrier-route">New York City to San Francisco or Los Angeles · 1980 · 10 minutes by day · USD</p>
+      <p id="carrier-lead" aria-live="polite">Sprint cost $3.30, MCI $3.81 and AT&amp;T $4.17.</p>
+      <table id="carrier-table" aria-labelledby="carrier-route carrier-source" hidden>
+        <thead><tr><th scope="col">Carrier</th><th scope="col">Price</th><th scope="col">vs lowest</th></tr></thead>
+        <tbody id="carrier-results"></tbody>
+      </table>
+      <p id="carrier-note"></p>
+      <p><span id="carrier-source">FCC Table 7.4 · panel 1, group 1</span> · <a href="./carriers.csv" download>Carrier CSV</a></p>
+    </div>
+    <details>
+      <summary>Why are some prices different?</summary>
+      <p>Each comparison uses one block of FCC Table 7.4, with 33 route groups. The dial and quiz use Table 7.1, with 38. Both show year-end charges. Table 7.4 combines Dallas and Houston on five extra routes. The two AT&amp;T columns sometimes differ by more than rounding can explain. Each stays as published.</p>
+      <p>Subtract the lowest listed price from each available price, retaining up to five decimals. A tie means equal published rates. Service plans, discounts and the hours covered by a time band could vary by carrier. MCI has no evening figure for 1980, and Sprint has none for 1980 or 1981.</p>
+    </details>
+  </section>
   <section class="game" id="quiz" hidden>
     <div>
       <p class="eyebrow">Two calls · one question</p>
@@ -105,13 +134,13 @@
       <p>¹ The FCC labels this column “Night/Weekend”. In 1970–74 the figures are for night calls only. RES means residential and BUS means business.</p>
     </details>
     <p class="exports"><a href="./rates.csv" download>All routes CSV</a> <a id="selected" hidden download>Selected route CSV</a> <a href="./notes.txt">FCC rate notes</a></p>
-    <p>These rates come from the Federal Communications Commission’s <cite>Statistics of Communications Common Carriers</cite>, 1994, Table 7.1. These are AT&amp;T’s year-end rates for 38 groups of US city pairs. Where the FCC grouped two destinations, the price applies to either one.</p>
+    <p>These rates come from the Federal Communications Commission’s <cite>Statistics of Communications Common Carriers</cite>, 1994, Tables 7.1 and 7.4. Table 7.1 gives AT&amp;T’s year-end rates for 38 groups of US city pairs. Where the FCC grouped two destinations, the price applies to either one.</p>
     <p>These are published tariffs. Rounding, special calling plans and service charges could change a bill. The table switches from operator-assisted calls to direct dialling in 1970. Residential and business prices first appear separately in 1993.</p>
     <details>
       <summary>How to read the chart and reproduce a price</summary>
       <p>Choose two cities from the route menu, a year, five or ten minutes and a time band. The price is a single cell in the FCC table. For example, find the first route in the first panel and read across the 1950 row to Day, Ten for $6.70. Night, Ten is $5.50. Subtracting gives $1.20.</p>
       <p>The chart joins December 31 observations for the chosen route and duration. Evening begins in 1963. The business option uses the same historical series through 1992 and the business rows thereafter. On older dates the table gives one shared rate. The labels for day, evening and night follow the hours in force that year.</p>
-      <p>The CSV retains up to four decimals. Prices on the dial are rounded to the nearest cent. Differences use the original cells before rounding. For a quiz, the two choices differ by at least one displayed cent and the lower published rate wins.</p>
+      <p>The AT&amp;T dial CSV retains up to four decimals. Prices on the dial are rounded to the nearest cent. Differences use the original cells before rounding. For a quiz, the two choices differ by at least one displayed cent and the lower published rate wins.</p>
       <p>The local transcription follows the 13 panels in the FCC’s archived <code>947-all.zip</code>. Group numbers count from the left on each panel. The note numbers match the original table. <a href="https://docs.fcc.gov/public/attachments/DOC-301504A1.pdf">FCC background on the report series (PDF)</a> · <a href="https://github.com/jsdyer/telecompulse/blob/main/scripts/import_long_distance.py">See the import code</a>.</p>
     </details>
   </section>

@@ -6,7 +6,7 @@ const buttons = [...document.querySelectorAll('[data-period]')]
 const name = value => value[0].toUpperCase()+value.slice(1)
 const journey = route => route.from+' to '+route.to.replace(' / ',' or ')
 const marker = row => row.category==='common' ? row.year : row.year+' '+row.category.toUpperCase()
-let routes, state, currentCSV, years
+let routes, state, currentCSV, years, updateComparison
 
 function draw() {
   const svg = $('trend')
@@ -128,6 +128,7 @@ function render() {
   if ($('rows').open) { showTable(); showYear() }
   text('shared','')
   draw()
+  updateComparison?.(state)
 }
 
 function change(fields) {
@@ -173,6 +174,32 @@ function playAgain() {
       $('next').focus({preventScroll:true})
     }
   })
+}
+
+async function loadComparison() {
+  const [response,carriers] = await Promise.all([fetch('./carriers.csv'),import('./carriers.mjs')])
+  if (!response.ok) throw Error('Comparison unavailable')
+  const groups=carriers.parseCarriers(await response.text())
+  for (const year of years.filter(year=>year>=1980)) $('carrier-year').add(new Option(year,year))
+  for (const id of ['carrier-year','carrier-period','carrier-duration','carrier-line']) {
+    $(id).onchange=()=>change({
+      year:Number($('carrier-year').value),period:$('carrier-period').value,
+      minutes:Number($('carrier-duration').value),line:$('carrier-line').value
+    })
+  }
+  $('compare-link').onclick=e=>{
+    e.preventDefault()
+    $('carrier-year').focus({preventScroll:true})
+    $('carriers').scrollIntoView({block:'start'})
+  }
+  $('edit-route').onclick=e=>{
+    e.preventDefault()
+    $('route').focus({preventScroll:true})
+    $('call-receipt').scrollIntoView({block:'start'})
+  }
+  updateComparison=call=>carriers.paint(groups,call)
+  updateComparison(state)
+  for(const id of ['carrier-inputs','carrier-table','carrier-help']) $(id).hidden=false
 }
 
 async function start() {
@@ -237,6 +264,10 @@ async function start() {
   render()
   playAgain()
   $('load-state').hidden=true
+  loadComparison().catch(()=>{
+    updateComparison=null
+    text('carrier-preview','The comparison could not load. The fixed 1980 example and CSV are still available.')
+  })
   new ResizeObserver(draw).observe($('trend'))
 }
 start().catch(()=>{
